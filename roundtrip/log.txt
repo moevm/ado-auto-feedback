@@ -1,0 +1,59 @@
+False: Non-zero return code, probably a syntax error occurred\ntime=1795905031.6241724 gym-duckietown 2019.0.0
+
+time=1795905031.707179 Registering gym environment id: Duckietown-4way-v0
+time=1795905031.707269 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1795905031.7072985 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1795905031.7073233 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1795905031.7073452 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1795905031.7073915 Registering gym environment id: Duckietown-loop_empty-v0
+time=1795905031.7074633 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1795905031.707536 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1795905031.707561 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1795905031.707596 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1795905031.7076302 Registering gym environment id: Duckietown-small_loop-v0
+time=1795905031.707651 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1795905031.707671 Registering gym environment id: Duckietown-straight_road-v0
+time=1795905031.707691 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1795905031.7077117 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1795905031.707732 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1795905031.7077518 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1795905031.7077713 Registering gym environment id: Duckietown-udem1-v0
+time=1795905031.7078366 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1795905032.940524 Falling back to non-multisampled frame buffer
+time=1795905032.9424286 Falling back to non-multisampled frame buffer
+time=1795905032.9451883 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_10_tiles_no_start_tile.yaml"
+time=1795905032.953353 loading mesh "duckiebot.obj"
+time=1795905032.9534893 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1795905033.160748 loading texture "straight_1.png"
+time=1795905033.1724658 using user tile start: [4, 0]
+time=1795905033.1729724 tile: {'coords': (4, 0), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[2.34   , 0.     , 0.4095 ],
+        [2.48625, 0.     , 0.4095 ],
+        [2.77875, 0.     , 0.4095 ],
+        [2.925  , 0.     , 0.4095 ]],
+
+       [[2.925  , 0.     , 0.1755 ],
+        [2.77875, 0.     , 0.1755 ],
+        [2.48625, 0.     , 0.1755 ],
+        [2.34   , 0.     , 0.1755 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x74da152b6070>, 'color': array([1, 1, 1])}
+time=1795905033.1742585 road_tile_size=0.585
+time=1795905033.1744752 Starting at [2.58458784 0.         0.40582675] 3.9119403660430727
+time=1795905033.1746986 Pos: [2.58458784 0.         0.40582675] angle 3.9119403660430727
+time=1795905033.2779307 using DuckietownEnv
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/roundtrip/checker.py", line 26, in <module>
+    verdict = SolutionEvaluator(
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 52, in evaluate_solution
+    verdict = self.run_solution(generated_task)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 62, in run_solution
+    solution = self.solution_class(generated_task_copy)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/roundtrip/solutions/solution.py", line 24, in __init__
+    self.sim = generated_task.env        # duckietown Simulator
+AttributeError: 'dict' object has no attribute 'env'
+0.585
+2.5845878390981416 0.4058267522283369
+0.585
+2.5845878390981416 0.4058267522283369
