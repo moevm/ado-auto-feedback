@@ -1,0 +1,72 @@
+False: Incorrect solution execution: unhashable type: 'dict'
+time=1795976550.588115 gym-duckietown 2019.0.0
+
+time=1795976550.6718986 Registering gym environment id: Duckietown-4way-v0
+time=1795976550.6719897 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1795976550.67202 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1795976550.6720448 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1795976550.6720932 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1795976550.6721342 Registering gym environment id: Duckietown-loop_empty-v0
+time=1795976550.6722057 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1795976550.6722755 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1795976550.672338 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1795976550.6723795 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1795976550.6724217 Registering gym environment id: Duckietown-small_loop-v0
+time=1795976550.67247 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1795976550.6725063 Registering gym environment id: Duckietown-straight_road-v0
+time=1795976550.672552 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1795976550.6725984 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1795976550.6726403 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1795976550.6726797 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1795976550.6727245 Registering gym environment id: Duckietown-udem1-v0
+time=1795976550.6727726 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1795976551.9145823 Falling back to non-multisampled frame buffer
+time=1795976551.9165444 Falling back to non-multisampled frame buffer
+time=1795976551.9193485 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1795976551.9258163 loading mesh "duckiebot.obj"
+time=1795976551.9259727 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1795976552.149891 loading texture "floor_1.png"
+time=1795976552.2202528 loading texture "curve_right_1.png"
+time=1795976552.2263503 loading texture "straight_1.png"
+time=1795976552.231895 loading texture "curve_left_1.png"
+time=1795976552.239096 loading texture "3way_left_1.png"
+time=1795976552.3951373 loading texture "4way_1.png"
+time=1795976552.5538545 using user tile start: (2, 6)
+time=1795976552.554677 tile: {'coords': (2, 6), 'kind': '3way_left', 'angle': 1, 'drivable': True, 'curves': array([[[1.17   , 0.     , 3.9195 ],
+        [1.31625, 0.     , 3.9195 ],
+        [1.60875, 0.     , 3.9195 ],
+        [1.755  , 0.     , 3.9195 ]],
+
+       [[1.17   , 0.     , 3.9195 ],
+        [1.4625 , 0.     , 3.9195 ],
+        [1.5795 , 0.     , 3.8025 ],
+        [1.5795 , 0.     , 3.51   ]],
+
+       [[1.755  , 0.     , 3.6855 ],
+        [1.60875, 0.     , 3.6855 ],
+        [1.31625, 0.     , 3.6855 ],
+        [1.17   , 0.     , 3.6855 ]],
+
+       [[1.3455 , 0.     , 3.51   ],
+        [1.3455 , 0.     , 3.627  ],
+        [1.3455 , 0.     , 3.6855 ],
+        [1.17   , 0.     , 3.6855 ]],
+
+       [[1.755  , 0.     , 3.6855 ],
+        [1.5795 , 0.     , 3.6855 ],
+        [1.5795 , 0.     , 3.627  ],
+        [1.5795 , 0.     , 3.51   ]],
+
+       [[1.3455 , 0.     , 3.51   ],
+        [1.3455 , 0.     , 3.627  ],
+        [1.4625 , 0.     , 3.9195 ],
+        [1.755  , 0.     , 3.9195 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x7f734ee83040>, 'color': array([1, 1, 1])}
+time=1795976552.5555344 road_tile_size=0.585
+time=1795976552.5556772 Starting at [1.45245284 0.         3.82332289] 6.1365959366728084
+time=1795976552.5558577 Pos: [1.45245284 0.         3.82332289] angle 6.1365959366728084
+time=1795976552.677756 using DuckietownEnv
+time=1795976552.6784456 Target tile: (0, 1)
+0.585
+1.4524528440254336 3.823322889047455
+total reward =  0
+False: Incorrect solution execution: unhashable type: 'dict'
