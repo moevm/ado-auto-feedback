@@ -1,0 +1,73 @@
+False: Incorrect solution execution: name 'frac' is not defined
+time=1796038420.162317 gym-duckietown 2019.0.0
+
+time=1796038420.245284 Registering gym environment id: Duckietown-4way-v0
+time=1796038420.2453763 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796038420.2454057 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796038420.2454305 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796038420.2455058 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796038420.2455916 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796038420.2456686 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796038420.2457128 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796038420.24578 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796038420.2458417 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796038420.2458813 Registering gym environment id: Duckietown-small_loop-v0
+time=1796038420.245925 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796038420.2459638 Registering gym environment id: Duckietown-straight_road-v0
+time=1796038420.2459984 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796038420.2460387 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796038420.2460742 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796038420.2461088 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796038420.2461436 Registering gym environment id: Duckietown-udem1-v0
+time=1796038420.2461767 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796038421.470832 Falling back to non-multisampled frame buffer
+time=1796038421.472889 Falling back to non-multisampled frame buffer
+time=1796038421.4758005 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_with_side_floor.yaml"
+time=1796038421.482103 loading mesh "duckiebot.obj"
+time=1796038421.4822142 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796038421.6931736 loading texture "floor_1.png"
+time=1796038421.7662907 loading texture "straight_1.png"
+time=1796038421.778657 road_tile_size=0.585
+time=1796038421.7789712 Starting at [0.2925 0.     0.8775] 0
+time=1796038421.7791457 Pos: [0.2925 0.     0.8775] angle 0
+time=1796038421.9016635 using DuckietownEnv
+time=1796038422.071409 Pos: [0.2925 0.     0.8775] angle -0.1397624039133473
+time=1796038422.2664487 Pos: [0.2925 0.     0.8775] angle -0.2795248078266946
+time=1796038422.344504 Pos: [0.2925 0.     0.8775] angle -0.4192872117400419
+time=1796038422.405977 Pos: [0.2925 0.     0.8775] angle -0.5590496156533892
+time=1796038422.4651954 Pos: [0.2925 0.     0.8775] angle -0.6976018700845519
+time=1796038422.5193267 Pos: [0.2925 0.     0.8775] angle -0.8167897283688016
+time=1796038422.5712376 Pos: [0.2925 0.     0.8775] angle -0.9193196050619612
+time=1796038422.6263547 Pos: [0.2925 0.     0.8775] angle -1.0075196597155458
+time=1796038422.6849892 Pos: [0.2925 0.     0.8775] angle -1.0833926627054566
+time=1796038422.7384894 Pos: [0.2925 0.     0.8775] angle -1.148661472405373
+time=1796038422.7899904 Pos: [0.2925 0.     0.8775] angle -1.2048081563610662
+time=1796038422.8409789 Pos: [0.2925 0.     0.8775] angle -1.2531076447953489
+time=1796038422.8948834 Pos: [0.2925 0.     0.8775] angle -1.2946566806182713
+time=1796038422.9512544 Pos: [0.2925 0.     0.8775] angle -1.3303987233143002
+time=1796038423.003764 Pos: [0.2925 0.     0.8775] angle -1.3611453722023588
+time=1796038423.055974 Pos: [0.2925 0.     0.8775] angle -1.3875947955295425
+time=1796038423.1073189 Pos: [0.2925 0.     0.8775] angle -1.4103475838703972
+time=1796038423.1603212 Pos: [0.2925 0.     0.8775] angle -1.4299203878170026
+time=1796038423.2127762 Pos: [0.2925 0.     0.8775] angle -1.4467576496327057
+time=1796038423.2644095 Pos: [0.2925 0.     0.8775] angle -1.4612416952617278
+time=1796038423.3167312 Pos: [0.2925 0.     0.8775] angle -1.473701415855247
+time=1796038423.371634 Pos: [0.2925 0.     0.8775] angle -1.4844197359465274
+time=1796038423.422721 Pos: [0.2925 0.     0.8775] angle -1.4936400378559378
+time=1796038423.474236 Pos: [0.2925 0.     0.8775] angle -1.5015716882056822
+time=1796038423.527222 Pos: [0.2925 0.     0.8775] angle -1.508394792035546
+time=1796038423.5931973 Pos: [0.2925 0.     0.8775] angle -1.5142642824719978
+time=1796038423.6467333 Pos: [0.2925 0.     0.8775] angle -1.5193134388153047
+time=1796038423.697711 Pos: [0.2925 0.     0.8775] angle -1.5236569129303368
+time=1796038423.7510688 Pos: [0.2925 0.     0.8775] angle -1.5273933326617164
+time=1796038423.804654 Pos: [0.2925 0.     0.8775] angle -1.5306075413894091
+time=1796038423.8547604 Pos: [0.2925 0.     0.8775] angle -1.5333725245786403
+time=1796038423.9098682 Pos: [0.2925 0.     0.8775] angle -1.5357510670705645
+time=1796038423.9625232 Pos: [0.2925 0.     0.8775] angle -1.5377971787460074
+time=1796038424.0153856 Pos: [0.2925 0.     0.8775] angle -1.5395573209350153
+time=1796038424.066737 Pos: [0.2925 0.     0.8775] angle -1.5410714614204581
+time=1796038424.1160977 Pos: [0.29368882 0.         0.91748233] angle -1.5410714614204581
+0.585
+0.2925 0.8775
+total reward =  -44.745582969080424
+False: Incorrect solution execution: name 'frac' is not defined
