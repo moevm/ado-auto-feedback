@@ -1,0 +1,3043 @@
+False: Accepted
+time=1796132363.3310685 gym-duckietown 2019.0.0
+
+time=1796132363.4146183 Registering gym environment id: Duckietown-4way-v0
+time=1796132363.4147084 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796132363.414741 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796132363.414766 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796132363.4148228 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796132363.4148765 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796132363.414929 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796132363.4149678 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796132363.4149978 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796132363.4150302 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796132363.4150672 Registering gym environment id: Duckietown-small_loop-v0
+time=1796132363.4151087 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796132363.4151495 Registering gym environment id: Duckietown-straight_road-v0
+time=1796132363.4151905 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796132363.4152386 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796132363.4152813 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796132363.4153273 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796132363.4153743 Registering gym environment id: Duckietown-udem1-v0
+time=1796132363.4154205 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796132364.6145873 Falling back to non-multisampled frame buffer
+time=1796132364.616554 Falling back to non-multisampled frame buffer
+time=1796132364.6193156 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_with_side_floor.yaml"
+time=1796132364.6260393 loading mesh "duckiebot.obj"
+time=1796132364.6261525 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796132364.8251321 loading texture "floor_1.png"
+time=1796132364.8965616 loading texture "straight_1.png"
+time=1796132364.9087324 road_tile_size=0.585
+time=1796132364.9090931 Starting at [0.2925 0.     0.8775] 0
+time=1796132364.9092686 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.0313234 using DuckietownEnv
+time=1796132365.1960926 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.3861449 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.4604123 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.5244915 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.5849829 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.6512723 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.712489 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.7722037 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.830078 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.8897336 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132365.9506483 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.0134535 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.07412 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.1335876 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.1917896 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.2501104 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.308767 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.3689933 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.4306135 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.4899979 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.5489726 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.6079006 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.6670818 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.7278278 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.7880843 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.8472028 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.9077625 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132366.966707 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.0268102 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.085609 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.1434693 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.2063966 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.270166 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.3300595 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.390396 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.4499304 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.5065322 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.5649765 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.6323273 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.6920388 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.749333 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.8056757 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.863297 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.9216905 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132367.9806674 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.041704 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.101437 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.161532 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.2191236 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.2808626 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.340273 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.4003837 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.4611762 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.525134 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.5972927 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.656584 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.7161992 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.7752366 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.8325348 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.89222 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132368.949922 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.0114357 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.0693486 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.1258817 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.1835198 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.244488 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.3062155 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.3662436 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.4264727 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.4837568 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.5409446 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.6003284 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.6613054 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.7196057 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.7775664 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.835644 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.8965266 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132369.953599 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.0191617 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.0786116 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.1373975 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.1950653 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.253209 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.3124146 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.3687162 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.4273462 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.4840307 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.541269 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.6006453 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.6579196 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.7145212 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.7707698 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.828204 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.889778 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132370.9499943 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.0115707 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.084232 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.1427486 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.1997862 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.2601964 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.3168855 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.375819 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.434678 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.4936018 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.5510938 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.6126432 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.6739564 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.7311609 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.7904341 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.8489838 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.906214 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132371.9630163 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.0255244 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.0987425 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.1562407 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.2129157 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.272864 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.3331835 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.3942447 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.4543726 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.5119479 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.5704699 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.6311955 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.6941345 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.7542658 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.811543 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.8707893 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.929486 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132372.989148 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.0463145 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.1029327 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.159498 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.2152412 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.2737443 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.331092 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.3893752 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.4535773 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.5142016 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.5779626 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.64171 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.6990294 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.7573762 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.813602 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.870399 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.9290311 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132373.9892128 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.050327 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.1110497 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.1726613 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.2315135 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.29073 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.3492153 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.404878 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.4633126 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.5199656 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.5774066 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.636311 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.6933358 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.752311 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.8081377 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.8656893 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.9240978 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132374.9814303 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.0399961 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.10151 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.1591284 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.215212 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.2723713 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.3343842 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.3942876 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.4534557 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.5090723 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.5650427 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.622273 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.679507 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.735394 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.79413 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.8502197 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.9070914 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132375.9654887 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.0264924 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.0837495 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.1405597 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.1966574 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.257583 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.3196867 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.3771152 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.4337635 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.48919 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.5452254 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.6034336 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.6596234 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.7151859 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.7725003 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.8297396 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.8862832 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132376.9445057 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.010549 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.0682025 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.1243095 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.18082 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.2380176 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.295654 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.351957 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.4101107 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.4674478 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.5252864 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.5825636 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.649256 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.707963 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.7636073 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.8200674 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.8771913 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.937436 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132377.9969525 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.0559547 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.1116433 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.1693873 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.226033 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.284076 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.3411245 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.3971155 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.4539676 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.5146112 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.573274 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.6360633 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.6986613 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.7548118 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.812625 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.8704445 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.9275422 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132378.989561 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.0571227 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.1146717 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.1726978 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.2304752 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.2897134 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.3613977 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.4365697 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.510641 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.5812933 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.6581452 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.72909 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.7854762 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.8419776 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.9005191 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132379.9573476 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.0187259 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.0751228 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.134645 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.1917272 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.2576292 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.320917 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.3792956 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.437221 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.4930944 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.5504327 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.609541 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.665821 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.7215824 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.7777069 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.834744 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.8949225 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132380.9527879 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.0144634 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.0733926 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.1307714 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.186697 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.2438526 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.2998672 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.3568616 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.4142082 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.4707522 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.5356078 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.6143508 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.6732953 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.732746 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.7913299 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.8495824 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.90685 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132381.9685018 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.0320415 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.0892534 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.1463416 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.203013 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.261294 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.342671 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.399724 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.4568546 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.5142245 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.5708857 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.630188 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.6865175 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.7444196 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.8022034 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.8584833 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.9154449 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132382.973988 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.032013 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.0875711 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.1436605 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.2006807 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.257815 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.314226 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.3716102 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.4314275 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.4914584 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.5479848 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.619902 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.6797826 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.7467372 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.8060777 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.866061 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.932473 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132383.9899445 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.0529966 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.1095443 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.166446 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.22601 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.2829685 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.3416388 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.3990912 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.4570718 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.5147505 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.5727334 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.6324615 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.6930425 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.752558 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.8166962 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.876669 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.935102 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132384.9968734 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.0590355 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.1197727 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.1788871 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.2373445 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.2956238 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.355214 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.4127693 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.4705994 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.5288565 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.588588 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.6508439 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.7090123 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.7658176 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.8215096 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.8804078 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.938637 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132385.9975555 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.0597582 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.116561 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.174051 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.2324405 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.3087249 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.3706944 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.4308777 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.4892614 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.5460088 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.6061473 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.664749 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.7220078 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.7803905 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.8379104 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.8977118 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132386.954559 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.014029 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.0737903 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.1324549 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.1905856 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.2523704 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.3106763 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.3693137 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.4253783 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.482851 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.5388644 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.5956488 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.6664064 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.7244163 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.7811809 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.8377354 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.8957207 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132387.9557822 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.0143087 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.072341 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.130212 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.189486 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.2521343 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.3154545 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.3726225 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.4319673 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.4898963 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.5464706 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.604448 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.661316 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.717281 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.7770283 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.8400266 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.9013991 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132388.958649 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.0169818 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.0756729 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.1322472 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.1883805 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.2457666 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.304137 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.3605766 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.419706 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.4785109 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.5360212 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.5972393 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.655185 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.7113552 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.7684426 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.8239155 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.8832247 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132389.942679 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.0206642 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.087567 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.145492 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.2053416 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.2621458 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.3214252 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.3783798 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.4355476 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.491909 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.5494113 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.617187 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.673623 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.7303877 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.7863955 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.8437443 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.900479 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132390.9574907 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.016543 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.0738518 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.1304054 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.1868083 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.2434409 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.2998264 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.3563788 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.4121628 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.4702134 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.5272863 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.5841382 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.6460872 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.7042847 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.7604587 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.8165805 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.8751469 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132391.9359176 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.00076 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.0592499 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.115163 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.172443 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.2306006 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.2876282 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.34987 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.4104354 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.4674656 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.523522 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.5812838 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.641018 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.7010896 Pos: [0.2925 0.     0.8775] angle 0
+0.585
+0.2925 0.8775
+Initial position: [0.2925 0.     0.8775]
+Initial angle: 0
+Road tile size: 0.585
+Lane position: LanePosition(dist=-0.11699999999999999, dot_dir=1, angle_deg=-0.0, angle_rad=-0.0)
+Red pixels: 72565
+Largest red area: 78103.5
+Bounding box: (104, 135, 427, 317)
+Red pixels: 72565
+Red pixels: 57491
+Red pixels: 46711
+Red pixels: 38685
+Red pixels: 32413
+Red pixels: 27576
+Red pixels: 26767
+Red pixels: 25944
+Red pixels: 25177
+Red pixels: 24447
+Red pixels: 23774
+Red pixels: 23138
+Red pixels: 22571
+Red pixels: 22002
+Red pixels: 21473
+Red pixels: 20957
+Red pixels: 20515
+Red pixels: 20059
+Red pixels: 19628
+Red pixels: 19170
+Red pixels: 18809
+Red pixels: 18356
+Red pixels: 17939
+Red pixels: 17537
+Red pixels: 17168
+Red pixels: 16784
+Red pixels: 16445
+Red pixels: 16075
+Red pixels: 15788
+Red pixels: 15416
+Red pixels: 15082
+Red pixels: 14811
+Red pixels: 14463
+Red pixels: 14199
+Red pixels: 13928
+Red pixels: 13641
+Red pixels: 13385
+Red pixels: 13107
+Red pixels: 12856
+Red pixels: 12621
+Red pixels: 12367
+Red pixels: 12151
+Red pixels: 11927
+Red pixels: 11706
+Red pixels: 11472
+Red pixels: 11281
+Red pixels: 11053
+Red pixels: 10906
+Red pixels: 10668
+Red pixels: 10453
+Red pixels: 10319
+Red pixels: 10104
+Red pixels: 9931
+Red pixels: 9759
+Red pixels: 9594
+Red pixels: 9385
+Red pixels: 9222
+Red pixels: 9006
+Red pixels: 8810
+Red pixels: 8663
+Red pixels: 8482
+Red pixels: 8331
+Red pixels: 8161
+Red pixels: 8056
+Red pixels: 7836
+Red pixels: 7703
+Red pixels: 7595
+Red pixels: 7401
+Red pixels: 7265
+Red pixels: 7204
+Red pixels: 7151
+Red pixels: 7017
+Red pixels: 6945
+Red pixels: 6844
+Red pixels: 6772
+Red pixels: 6685
+Red pixels: 6620
+Red pixels: 6483
+Red pixels: 6425
+Red pixels: 6416
+Red pixels: 6312
+Red pixels: 6207
+Red pixels: 6118
+Red pixels: 6029
+Red pixels: 5966
+Red pixels: 5906
+Red pixels: 5842
+Red pixels: 5806
+Red pixels: 5753
+Red pixels: 5723
+Red pixels: 5661
+Red pixels: 5642
+Red pixels: 5524
+Red pixels: 5470
+Red pixels: 5384
+Red pixels: 5363
+Red pixels: 5285
+Red pixels: 5224
+Red pixels: 5174
+Red pixels: 5123
+Red pixels: 5052
+Red pixels: 4936
+Red pixels: 4895
+Red pixels: 4841
+Red pixels: 4764
+Red pixels: 4734
+Red pixels: 4659
+Red pixels: 4609
+Red pixels: 4582
+Red pixels: 4482
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+time=1796132392.7573183 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.8129568 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.8691967 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.9258401 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132392.9825163 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.0439806 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.1035655 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.1632457 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.221279 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.2786334 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.3381295 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.396462 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.4532185 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.5095437 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.5654416 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.6240885 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.6860073 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.7451723 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.8042073 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.8722627 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.9344025 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132393.9924803 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.05005 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.1062996 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.1628654 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.223087 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.2870467 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.344619 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.400675 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.4598203 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.5193799 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.5794744 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.6381323 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.6952026 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.7517474 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.8078516 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.8657355 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.9252036 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132394.9822114 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.040428 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.0961058 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.1536994 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.2138214 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.2723389 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.3398736 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.3993554 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.4562862 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.5123208 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.5710618 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.630966 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.68984 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.7472029 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.802988 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.8602338 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.9182422 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132395.9764664 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.0491145 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.1102073 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.179257 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.245904 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.3178778 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.385592 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.4487443 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.5221171 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.5987656 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.659126 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.7277625 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.7890809 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.848632 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.908583 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132396.9669585 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.027181 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.0865784 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.1462777 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.2041965 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.262642 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.3259327 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.3866804 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.4536655 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.5166972 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.5769303 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.6436803 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.7027895 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.7606914 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.8177693 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.8751278 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.9336698 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132397.992109 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.0541215 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.133146 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.21101 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.2707777 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.3355908 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.3974054 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.456475 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.5157073 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.572778 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.6336834 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.6897378 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.745629 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.8020363 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.8620527 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.930448 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132398.9878163 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.049014 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.1055787 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.1686757 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.2275193 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.2857094 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.3457162 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.4024935 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.460356 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.5216813 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.583339 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.6436014 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.702376 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.764964 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.8216863 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.8808627 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132399.9472508 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.0113122 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.0763476 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.1364973 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.200202 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.2599618 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.3254871 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.3848326 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.4416094 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.5004537 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.5573738 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.6159077 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.6763432 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.7359605 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.7968318 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.8594217 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.9220004 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132400.9861686 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.0583885 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.1171699 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.181786 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.2471988 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.3132544 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.374667 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.4441624 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.520509 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.641118 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.7191718 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.7899516 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.8693051 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.9312763 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132401.9931028 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.0665345 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.1368852 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.2059853 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.2893727 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.3504674 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.4102693 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.4704633 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.5376666 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.6028388 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.6623595 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.7263675 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.7902505 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.8528292 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.9141715 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132402.9773583 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.0387328 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.0997493 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.1592839 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.2220473 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.2833023 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.3437514 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.4048789 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.4657202 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.5292923 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.591865 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.6627128 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.7268727 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.7886806 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.848505 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.911481 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132403.9932683 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.0560794 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.1157436 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.1779354 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.2386627 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.302354 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.3632221 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.4235246 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.4845161 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.5447636 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.6065154 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.6661413 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.7265897 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.7865088 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.8482845 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.9082258 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132404.9736207 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.0373912 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.0981064 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.1579766 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.218129 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.2836692 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.345118 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.4055173 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.4676523 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.5306516 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.595823 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.663754 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.725566 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.7878654 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.8658493 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.9306002 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132405.9916368 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.0535083 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.1536036 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.2197878 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.2819688 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.3434992 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.4057112 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.469187 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.531846 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.5973537 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.6628728 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.7227237 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.7835033 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.8453357 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.9071162 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132406.9695692 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.0375566 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.10339 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.1853757 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.243038 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.3071368 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.368512 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.428716 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.488225 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.5448773 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.6027257 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.6613927 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.7172992 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.7737577 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.8312073 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.8910332 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132407.951777 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.011005 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.069884 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.1295812 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.1868587 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.2481337 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.3156123 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.3735433 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.4329586 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.4943898 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.5546167 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.6153405 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.6719549 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.7381542 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.8042574 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.861223 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132408.9377065 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.009365 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.0722213 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.1326425 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.1904392 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.249168 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.3067358 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.3644013 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.4220517 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.4813652 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.5424922 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.602606 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.6605039 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.7173228 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.77812 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.8372269 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.892614 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132409.9499917 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.0085354 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.065548 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.1227126 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.1887438 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.2501554 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.3163676 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.3753777 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.4328876 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.4924192 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.5526755 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.6182477 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.6762636 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.73231 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.7900221 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.8482864 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.9063392 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132410.9667401 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.0263083 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.0822952 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.1456635 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.2170174 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.2785838 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.334978 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.391369 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.4482393 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.5043688 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.5605283 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.6259725 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.694467 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.7535799 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.8103685 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.866911 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.9241712 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132411.9846413 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.0422862 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.0977466 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.15378 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.2105048 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.2699034 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.3305557 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.3950655 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.4561121 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.5119548 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.5685022 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.6252115 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.6815116 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.7379255 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.7965631 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.8534784 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.9098737 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132412.9669557 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.026372 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.0863059 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.1426287 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.1994996 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.2581837 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.315118 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.3763802 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.4340572 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.4928901 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.5507684 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.6097038 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.6756992 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.7328756 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.7898767 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.8474927 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.9048579 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132413.9616065 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.0235453 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.0845664 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.141179 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.1969898 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.254943 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.3161492 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.3729188 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.4298303 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.4870844 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.5462377 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.6052344 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.6623604 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.7183022 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.775527 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.832815 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.890347 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132414.9477222 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.004489 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.0645413 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.1202414 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.1805775 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.2380333 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.2994378 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.3571782 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.4178936 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.4746518 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.5340962 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.593316 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.6539602 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.7110438 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.7673423 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.8229089 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.8821256 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132415.9415932 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.0103061 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.068722 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.1253848 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.185457 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.2431834 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.316703 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.3745027 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.434471 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.4916167 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.5501866 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.6184285 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.6766403 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.733507 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.7941372 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.8512204 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.910306 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132416.9704664 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.0355728 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.0953634 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.153266 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.2111208 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.268515 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.327213 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.38481 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.441145 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.4974852 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.553946 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.6181245 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.6762755 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.734514 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.7920396 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.8497596 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.9078546 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132417.9670544 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.032359 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.0919409 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.1515927 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.2103465 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.2685368 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.337138 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.3946953 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.453789 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.5134685 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.569906 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.6274562 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.6861646 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.7445855 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.8022344 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.8586552 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.9153566 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132418.972715 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.0319421 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.096284 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.157529 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.2163703 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.2736688 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.3302004 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.3913317 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.4507554 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.5105314 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.5676284 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.6329312 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.6894712 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.7454262 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.8013248 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.8594787 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.9181604 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132419.9753788 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.0334616 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.0907202 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.150487 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.209244 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.270669 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.3338137 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.3912632 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.4529362 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.510868 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.5679107 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.6260457 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.6816545 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.738049 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.7983909 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.857378 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.916333 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132420.9743452 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.0321367 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.088316 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.1466942 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.204322 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.2610807 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.3166316 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.3733919 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.4322226 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.4877422 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.5492506 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.6103034 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.6696618 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.7260063 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.7831922 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.8398933 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132421.8955216 Pos: [0.2925 0.     0.8775] angle 0
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: time=1796132421.9524837 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.010355 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.067826 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.1243446 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.1844735 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.2451358 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.304525 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.3629882 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.4205537 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.4773319 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.5360012 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.5963545 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.65386 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.7100723 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.7695386 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.8266172 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.8856177 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132422.9441767 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.0028746 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.0590634 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.1190825 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.1776896 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.2380722 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.2982774 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.3594775 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.4168136 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.4731011 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.5293324 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.5949087 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.6565459 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.7148263 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.7755744 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.8345523 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.8929605 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132423.9497244 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.0069385 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.0640469 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.1251247 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.1894426 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.2464414 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.307728 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.3659995 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.4230478 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.4788702 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.536229 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.5978148 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.6547241 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.7104237 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.7667787 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.8333912 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.8959548 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132424.9552207 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.0137174 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.0724733 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.1294014 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.1876416 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.2480721 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.3083625 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.3678832 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.4246922 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.480821 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.540577 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.604256 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.6677 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.724115 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.7817183 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.8383393 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.896617 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132425.954026 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.014533 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.072118 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.1338613 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.195133 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.2544475 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.3137894 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.3747344 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.4312243 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.488271 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.5456975 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.6040905 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.6607385 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.716378 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.7730548 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.8294463 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.8864105 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132426.943463 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.0018373 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.0590568 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.1169386 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.1753185 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.2324626 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.289186 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.3472676 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.4056008 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.4668574 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.5225825 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.5812495 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.6423793 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.70251 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.7603676 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.8170571 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.8757627 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.9327283 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132427.9890528 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.047974 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.1063883 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.1633112 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.2211988 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.2797542 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.3382478 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.3957064 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.4548738 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.5118709 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.5733016 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.6316571 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.6878915 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.7464602 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.8057904 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.8649378 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.921904 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132428.9791944 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.0399556 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.0969737 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.1601381 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.223912 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.2864387 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.343238 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.399569 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.4592714 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.5170233 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.577113 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.6363177 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.6926458 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.7513554 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.8074358 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.8681831 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.9277706 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132429.9873848 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.0523348 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.1091113 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.1680984 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.2285733 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.2891955 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.3492358 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.4053211 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.462306 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.518689 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.5760863 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.6337895 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.694706 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.7546117 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.8138635 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.8817153 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.9412546 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132430.9973881 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.067847 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.125832 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.1821728 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.2402074 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.2977695 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.3533628 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.411335 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.4675694 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.5231419 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.5808954 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.639094 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.697261 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.7543504 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.811458 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.8675535 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.92368 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132431.980197 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.0371993 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.1135886 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.1707156 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.227339 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.287317 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.3455293 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.4042764 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.4618132 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.5181813 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.575152 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.633182 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.6901407 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.7466922 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.8133595 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.8759992 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.9338682 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132432.9941707 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.0534031 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.1122344 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.1741743 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.2323909 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.2889419 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.3483157 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.4072664 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.4650447 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.525264 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.582299 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.6424613 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.7011614 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.7581606 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.821144 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.8776152 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.9341106 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132433.9923477 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.050657 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.1070445 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.1637046 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.2277725 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.2946208 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.352648 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.4089987 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.4677296 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.525155 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.5888472 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.6482747 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.7038813 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.7603698 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.8173163 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.885457 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132434.9470437 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.006421 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.0673223 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.123994 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.180424 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.2382965 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.299921 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.3599453 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.4162176 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.471872 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.5283978 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.5851705 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.6452043 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.7051675 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.7626202 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.8184376 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.8748612 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.9334366 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132435.9902613 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.0573866 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.1138613 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.1731768 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.232133 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.2918296 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.3512897 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.4106529 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.4690506 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.5260968 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.584316 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.6422448 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.6993942 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.7597144 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.8184583 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.876173 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.93536 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132436.9926584 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.0527549 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.111403 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.168035 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.2281494 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.287575 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.3449829 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.4010742 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.457431 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.5136907 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.573554 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.63499 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.6932344 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.7522883 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.8095968 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.8663309 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.9231374 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132437.9808939 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.0422096 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.0987704 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.1562562 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.2126877 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.2742672 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.331735 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.3889823 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.446984 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.5036461 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.5617235 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.6193852 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.6762884 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.733629 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.7919552 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.84934 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.905121 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132438.963243 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.02364 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.079233 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.138215 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.195466 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.2561421 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.3284078 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.388334 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.4466796 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.502836 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.5593445 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.6195264 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.6764913 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.7321823 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.7877657 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.8453271 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.901467 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132439.959074 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.018049 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.0745556 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.1318848 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.1919217 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.2530472 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.318162 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.3756645 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.4335988 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.4934394 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.5537019 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.6122148 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.6691036 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.725097 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.7853942 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.8451324 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.9012604 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132440.9588675 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.0199754 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.0791318 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.1385207 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.1951976 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.2534678 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.3116944 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.3674545 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.4240482 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.479914 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.5358412 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.5926316 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.6507792 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.7068229 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.7638545 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.8202474 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.8765113 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.9347324 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132441.9923022 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.0532851 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.1103146 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.1675925 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.2242303 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.2820923 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.340823 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.3976655 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.4539924 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.5102386 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.5671358 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.6257849 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.6817236 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.7406285 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.7980342 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.8556144 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.9116673 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132442.9691272 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.031152 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.0882716 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.1462402 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.204179 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.263886 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.3230531 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.380395 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.4403808 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.4993 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.5595548 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.6248727 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.6851313 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.744219 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.80209 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.859341 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.9173179 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132443.978209 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.037882 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.094483 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.1542792 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.2122033 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.2697055 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.3355548 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.4007874 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.4609857 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.5175743 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.5787814 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.636627 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.6935008 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.7520814 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.8110082 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.8715956 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.9290318 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132444.9863644 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.0462408 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.1035154 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.1639206 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.2234583 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.2845693 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.3424134 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.404281 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.4644167 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.5244792 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.5829594 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.6426923 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.7029054 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.7594604 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.8153586 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.8722377 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.9307442 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132445.9904795 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.0493634 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.1067579 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.1682603 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.2298625 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.2888231 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.3487737 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.4057581 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.4626846 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.518697 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.5768008 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.6345305 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.693584 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.7505963 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.811521 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.8709376 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.9303973 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132446.9866393 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.047576 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.1041028 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.1636941 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.2200773 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.2796557 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.336191 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.3939936 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.4529014 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.5095482 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.5685382 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.6296587 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.688281 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.7459147 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.8033726 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.8629878 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.9221845 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132447.982032 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.0416598 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.101598 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.1598535 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.218069 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.2800105 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.344824 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.406227 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.4659503 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.5243742 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.5832446 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.6406398 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.6969948 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.7534413 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.8119807 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.8696163 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.928323 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132448.9875112 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.046256 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.1029873 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.160363 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.2166789 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.2733972 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.3296647 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.4017727 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.4650483 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.5209453 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.5809565 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.645556 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.7052922 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.7617266 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.818202 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.8760104 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.932725 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132449.994177 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.0553493 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.1131914 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.170581 Pos: [0.2925 0.     0.8775] angle 0
+4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+time=1796132450.2312155 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.2951996 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.3527443 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.4153032 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.4730666 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.5300946 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.5929887 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.6512966 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.7111158 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.7705095 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.831179 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.8884344 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132450.945846 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.003696 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.0625243 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.1215248 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.1782482 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.2385406 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.295888 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.353275 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.4105687 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.4683037 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.5246282 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.5839434 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.6476827 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.705202 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.7644324 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.8243825 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.8827333 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.9395642 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132451.9979103 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.0597684 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.1172552 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.1764493 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.2363217 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.2941923 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.3529847 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.4139404 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.4756346 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.534267 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.593731 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.6531785 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.7091794 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.765818 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.8239558 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.8834908 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.94113 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132452.9973826 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.0543723 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.112816 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.1694093 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.2274704 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.2851422 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.3412793 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.397735 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.4567218 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.5128565 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.5718565 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.646567 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.7092705 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.7706342 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.8269024 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.8870394 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132453.9515276 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.01145 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.069857 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.1260772 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.1854787 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.2444 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.3039415 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.3607419 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.41877 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.484094 Pos: [0.2925 0.     0.8775] angle 0
+time=1796132454.5432248 Stopping the simulator because we reached max_steps = 1500
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+Red pixels: 4445
+total reward =  -1756.7714894861447
+False: Accepted
