@@ -1,0 +1,46 @@
+False: Incorrect solution execution: 'LanePosition' object has no attribute 'angle'
+time=1796207142.4793196 gym-duckietown 2019.0.0
+
+time=1796207142.5629296 Registering gym environment id: Duckietown-4way-v0
+time=1796207142.5630221 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796207142.5630531 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796207142.5630782 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796207142.5631006 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796207142.5631285 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796207142.5632355 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796207142.5633013 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796207142.5633674 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796207142.5634162 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796207142.5634644 Registering gym environment id: Duckietown-small_loop-v0
+time=1796207142.563506 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796207142.563539 Registering gym environment id: Duckietown-straight_road-v0
+time=1796207142.563562 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796207142.5635843 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796207142.5636055 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796207142.5636265 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796207142.5636475 Registering gym environment id: Duckietown-udem1-v0
+time=1796207142.5636685 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796207143.9733944 Falling back to non-multisampled frame buffer
+time=1796207143.9753642 Falling back to non-multisampled frame buffer
+time=1796207143.9782398 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_with_side_floor.yaml"
+time=1796207143.9847221 loading mesh "duckiebot.obj"
+time=1796207143.984855 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796207144.224002 loading texture "floor_1.png"
+time=1796207144.29385 loading texture "straight_1.png"
+time=1796207144.3055398 road_tile_size=0.585
+time=1796207144.3058524 Starting at [0.2925 0.     0.8775] 0
+time=1796207144.306075 Pos: [0.2925 0.     0.8775] angle 0
+time=1796207144.433558 using DuckietownEnv
+time=1796207144.6028535 Pos: [0.2925 0.     0.8775] angle 0
+0.585
+0.2925 0.8775
+Initial position: [0.2925 0.     0.8775]
+Initial angle: 0
+Road tile size: 0.585
+Lane position: LanePosition(dist=-0.11699999999999999, dot_dir=1, angle_deg=-0.0, angle_rad=-0.0)
+Red pixels: 72565
+Largest red area: 78103.5
+Bounding box: (104, 135, 427, 317)
+Red pixels: 72565
+total reward =  -2.9266496865122296
+False: Incorrect solution execution: 'LanePosition' object has no attribute 'angle'
