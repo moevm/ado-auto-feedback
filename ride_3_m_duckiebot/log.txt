@@ -1,0 +1,332 @@
+False: Incorrect solution execution: Stopping the simulator because we are at an invalid pose.
+time=1796206403.8317816 gym-duckietown 2019.0.0
+
+time=1796206403.915573 Registering gym environment id: Duckietown-4way-v0
+time=1796206403.9156637 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796206403.9157064 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796206403.9157636 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796206403.9158094 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796206403.9158592 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796206403.9159017 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796206403.9159412 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796206403.9160051 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796206403.916045 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796206403.9160829 Registering gym environment id: Duckietown-small_loop-v0
+time=1796206403.9161198 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796206403.9161568 Registering gym environment id: Duckietown-straight_road-v0
+time=1796206403.9161942 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796206403.916232 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796206403.9162693 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796206403.9163063 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796206403.9163432 Registering gym environment id: Duckietown-udem1-v0
+time=1796206403.91638 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796206405.4181943 Falling back to non-multisampled frame buffer
+time=1796206405.420361 Falling back to non-multisampled frame buffer
+time=1796206405.423111 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_with_side_floor.yaml"
+time=1796206405.4298494 loading mesh "duckiebot.obj"
+time=1796206405.430021 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796206405.64049 loading texture "floor_1.png"
+time=1796206405.7105887 loading texture "straight_1.png"
+time=1796206405.72232 road_tile_size=0.585
+time=1796206405.7226305 Starting at [0.2925 0.     0.8775] 0
+time=1796206405.722862 Pos: [0.2925 0.     0.8775] angle 0
+time=1796206405.8443325 using DuckietownEnv
+time=1796206406.0116186 Pos: [0.2925 0.     0.8775] angle 0
+time=1796206406.200599 Pos: [0.29715875 0.         0.8775    ] angle 0
+time=1796206406.2788541 Pos: [0.30181749 0.         0.8775    ] angle 0
+time=1796206406.3441956 Pos: [0.30647624 0.         0.8775    ] angle 0
+time=1796206406.4044638 Pos: [0.31113499 0.         0.8775    ] angle 0
+time=1796206406.4642234 Pos: [0.31579373 0.         0.8775    ] angle 0
+time=1796206406.5279703 Pos: [0.32045248 0.         0.8775    ] angle 0
+time=1796206406.5893128 Pos: [0.32511123 0.         0.8775    ] angle 0
+time=1796206406.6491845 Pos: [0.32976997 0.         0.8775    ] angle 0
+time=1796206406.708281 Pos: [0.33442872 0.         0.8775    ] angle 0
+time=1796206406.7680178 Pos: [0.33908747 0.         0.8775    ] angle 0
+time=1796206406.8295155 Pos: [0.34374621 0.         0.8775    ] angle 0
+time=1796206406.8902123 Pos: [0.34840496 0.         0.8775    ] angle 0
+time=1796206406.9510107 Pos: [0.35306371 0.         0.8775    ] angle 0
+time=1796206407.0118542 Pos: [0.35772246 0.         0.8775    ] angle 0
+time=1796206407.0722506 Pos: [0.3623812 0.        0.8775   ] angle 0
+time=1796206407.1301212 Pos: [0.36703995 0.         0.8775    ] angle 0
+time=1796206407.1902487 Pos: [0.3716987 0.        0.8775   ] angle 0
+time=1796206407.251544 Pos: [0.37635744 0.         0.8775    ] angle 0
+time=1796206407.3137186 Pos: [0.38101619 0.         0.8775    ] angle 0
+time=1796206407.3765357 Pos: [0.38567494 0.         0.8775    ] angle 0
+time=1796206407.4374986 Pos: [0.39033368 0.         0.8775    ] angle 0
+time=1796206407.4955535 Pos: [0.39499243 0.         0.8775    ] angle 0
+time=1796206407.5547667 Pos: [0.39965118 0.         0.8775    ] angle 0
+time=1796206407.6168144 Pos: [0.40430992 0.         0.8775    ] angle 0
+time=1796206407.6762147 Pos: [0.40896867 0.         0.8775    ] angle 0
+time=1796206407.7373655 Pos: [0.41362742 0.         0.8775    ] angle 0
+time=1796206407.7985227 Pos: [0.41828616 0.         0.8775    ] angle 0
+time=1796206407.859331 Pos: [0.42294491 0.         0.8775    ] angle 0
+time=1796206407.9209423 Pos: [0.42760366 0.         0.8775    ] angle 0
+time=1796206407.985042 Pos: [0.4322624 0.        0.8775   ] angle 0
+time=1796206408.0484738 Pos: [0.43692115 0.         0.8775    ] angle 0
+time=1796206408.107512 Pos: [0.4415799 0.        0.8775   ] angle 0
+time=1796206408.1682768 Pos: [0.44623864 0.         0.8775    ] angle 0
+time=1796206408.2298453 Pos: [0.45089739 0.         0.8775    ] angle 0
+time=1796206408.293376 Pos: [0.45555614 0.         0.8775    ] angle 0
+time=1796206408.3547635 Pos: [0.46021488 0.         0.8775    ] angle 0
+time=1796206408.4151263 Pos: [0.46487363 0.         0.8775    ] angle 0
+time=1796206408.4738083 Pos: [0.46953238 0.         0.8775    ] angle 0
+time=1796206408.532567 Pos: [0.47419113 0.         0.8775    ] angle 0
+time=1796206408.5947595 Pos: [0.47884987 0.         0.8775    ] angle 0
+time=1796206408.6549335 Pos: [0.48350862 0.         0.8775    ] angle 0
+time=1796206408.7136452 Pos: [0.48816737 0.         0.8775    ] angle 0
+time=1796206408.7739317 Pos: [0.49282611 0.         0.8775    ] angle 0
+time=1796206408.8334453 Pos: [0.49748486 0.         0.8775    ] angle 0
+time=1796206408.8953524 Pos: [0.50214361 0.         0.8775    ] angle 0
+time=1796206408.9545026 Pos: [0.50680235 0.         0.8775    ] angle 0
+time=1796206409.0172963 Pos: [0.5114611 0.        0.8775   ] angle 0
+time=1796206409.0781837 Pos: [0.51611985 0.         0.8775    ] angle 0
+time=1796206409.1395028 Pos: [0.52077859 0.         0.8775    ] angle 0
+time=1796206409.200942 Pos: [0.52543734 0.         0.8775    ] angle 0
+time=1796206409.2607512 Pos: [0.53009609 0.         0.8775    ] angle 0
+time=1796206409.3195395 Pos: [0.53475483 0.         0.8775    ] angle 0
+time=1796206409.3785992 Pos: [0.53941358 0.         0.8775    ] angle 0
+time=1796206409.43781 Pos: [0.54407233 0.         0.8775    ] angle 0
+time=1796206409.4995418 Pos: [0.54873107 0.         0.8775    ] angle 0
+time=1796206409.566582 Pos: [0.55338982 0.         0.8775    ] angle 0
+time=1796206409.6308396 Pos: [0.55804857 0.         0.8775    ] angle 0
+time=1796206409.6910431 Pos: [0.56270731 0.         0.8775    ] angle 0
+time=1796206409.763441 Pos: [0.56736606 0.         0.8775    ] angle 0
+time=1796206409.8235137 Pos: [0.57202481 0.         0.8775    ] angle 0
+time=1796206409.883553 Pos: [0.57668355 0.         0.8775    ] angle 0
+time=1796206409.9444637 Pos: [0.5813423 0.        0.8775   ] angle 0
+time=1796206410.01044 Pos: [0.58600105 0.         0.8775    ] angle 0
+time=1796206410.074635 Pos: [0.5906598 0.        0.8775   ] angle 0
+time=1796206410.1345437 Pos: [0.59531854 0.         0.8775    ] angle 0
+time=1796206410.196501 Pos: [0.59997729 0.         0.8775    ] angle 0
+time=1796206410.2567792 Pos: [0.60463604 0.         0.8775    ] angle 0
+time=1796206410.3210702 Pos: [0.60929478 0.         0.8775    ] angle 0
+time=1796206410.3849726 Pos: [0.61395353 0.         0.8775    ] angle 0
+time=1796206410.4782512 Pos: [0.61861228 0.         0.8775    ] angle 0
+time=1796206410.556041 Pos: [0.62327102 0.         0.8775    ] angle 0
+time=1796206410.6311762 Pos: [0.62792977 0.         0.8775    ] angle 0
+time=1796206410.6940627 Pos: [0.63258852 0.         0.8775    ] angle 0
+time=1796206410.7632284 Pos: [0.63724726 0.         0.8775    ] angle 0
+time=1796206410.8333216 Pos: [0.64190601 0.         0.8775    ] angle 0
+time=1796206410.896847 Pos: [0.64656476 0.         0.8775    ] angle 0
+time=1796206410.9578056 Pos: [0.6512235 0.        0.8775   ] angle 0
+time=1796206411.0214217 Pos: [0.65588225 0.         0.8775    ] angle 0
+time=1796206411.0904586 Pos: [0.660541 0.       0.8775  ] angle 0
+time=1796206411.1497707 Pos: [0.66519974 0.         0.8775    ] angle 0
+time=1796206411.2100363 Pos: [0.66985849 0.         0.8775    ] angle 0
+time=1796206411.2733507 Pos: [0.67451724 0.         0.8775    ] angle 0
+time=1796206411.3364542 Pos: [0.67917598 0.         0.8775    ] angle 0
+time=1796206411.4014158 Pos: [0.68383473 0.         0.8775    ] angle 0
+time=1796206411.462017 Pos: [0.68849348 0.         0.8775    ] angle 0
+time=1796206411.524884 Pos: [0.69315222 0.         0.8775    ] angle 0
+time=1796206411.5853057 Pos: [0.69781097 0.         0.8775    ] angle 0
+time=1796206411.6472585 Pos: [0.70246972 0.         0.8775    ] angle 0
+time=1796206411.70955 Pos: [0.70712846 0.         0.8775    ] angle 0
+time=1796206411.772035 Pos: [0.71178721 0.         0.8775    ] angle 0
+time=1796206411.8327427 Pos: [0.71644596 0.         0.8775    ] angle 0
+time=1796206411.8941114 Pos: [0.72110471 0.         0.8775    ] angle 0
+time=1796206411.9565437 Pos: [0.72576345 0.         0.8775    ] angle 0
+time=1796206412.0217786 Pos: [0.7304222 0.        0.8775   ] angle 0
+time=1796206412.084335 Pos: [0.73508095 0.         0.8775    ] angle 0
+time=1796206412.1465812 Pos: [0.73973969 0.         0.8775    ] angle 0
+time=1796206412.215452 Pos: [0.74439844 0.         0.8775    ] angle 0
+time=1796206412.2748544 Pos: [0.74905719 0.         0.8775    ] angle 0
+time=1796206412.3365552 Pos: [0.75371593 0.         0.8775    ] angle 0
+time=1796206412.3956223 Pos: [0.75837468 0.         0.8775    ] angle 0
+time=1796206412.456625 Pos: [0.76303343 0.         0.8775    ] angle 0
+time=1796206412.5175915 Pos: [0.76769217 0.         0.8775    ] angle 0
+time=1796206412.577897 Pos: [0.77235092 0.         0.8775    ] angle 0
+time=1796206412.637975 Pos: [0.77700967 0.         0.8775    ] angle 0
+time=1796206412.697585 Pos: [0.78166841 0.         0.8775    ] angle 0
+time=1796206412.756787 Pos: [0.78632716 0.         0.8775    ] angle 0
+time=1796206412.820467 Pos: [0.79098591 0.         0.8775    ] angle 0
+time=1796206412.8822162 Pos: [0.79564465 0.         0.8775    ] angle 0
+time=1796206412.9453752 Pos: [0.8003034 0.        0.8775   ] angle 0
+time=1796206413.0077202 Pos: [0.80496215 0.         0.8775    ] angle 0
+time=1796206413.0695739 Pos: [0.80962089 0.         0.8775    ] angle 0
+time=1796206413.128224 Pos: [0.81427964 0.         0.8775    ] angle 0
+time=1796206413.2020874 Pos: [0.81893839 0.         0.8775    ] angle 0
+time=1796206413.2635832 Pos: [0.82359713 0.         0.8775    ] angle 0
+time=1796206413.322011 Pos: [0.82825588 0.         0.8775    ] angle 0
+time=1796206413.3817875 Pos: [0.83291463 0.         0.8775    ] angle 0
+time=1796206413.441645 Pos: [0.83757338 0.         0.8775    ] angle 0
+time=1796206413.505541 Pos: [0.84223212 0.         0.8775    ] angle 0
+time=1796206413.5654366 Pos: [0.84689087 0.         0.8775    ] angle 0
+time=1796206413.629056 Pos: [0.85154962 0.         0.8775    ] angle 0
+time=1796206413.6923294 Pos: [0.85620836 0.         0.8775    ] angle 0
+time=1796206413.7520773 Pos: [0.86086711 0.         0.8775    ] angle 0
+time=1796206413.8117123 Pos: [0.86552586 0.         0.8775    ] angle 0
+time=1796206413.8756955 Pos: [0.8701846 0.        0.8775   ] angle 0
+time=1796206413.9380755 Pos: [0.87484335 0.         0.8775    ] angle 0
+time=1796206413.998955 Pos: [0.8795021 0.        0.8775   ] angle 0
+time=1796206414.062728 Pos: [0.88416084 0.         0.8775    ] angle 0
+time=1796206414.122542 Pos: [0.88881959 0.         0.8775    ] angle 0
+time=1796206414.1843643 Pos: [0.89347834 0.         0.8775    ] angle 0
+time=1796206414.2445216 Pos: [0.89813708 0.         0.8775    ] angle 0
+time=1796206414.3091958 Pos: [0.90279583 0.         0.8775    ] angle 0
+time=1796206414.3707988 Pos: [0.90745458 0.         0.8775    ] angle 0
+time=1796206414.4300141 Pos: [0.91211332 0.         0.8775    ] angle 0
+time=1796206414.4952393 Pos: [0.91677207 0.         0.8775    ] angle 0
+time=1796206414.5571349 Pos: [0.92143082 0.         0.8775    ] angle 0
+time=1796206414.61964 Pos: [0.92608956 0.         0.8775    ] angle 0
+time=1796206414.6823628 Pos: [0.93074831 0.         0.8775    ] angle 0
+time=1796206414.7413595 Pos: [0.93540706 0.         0.8775    ] angle 0
+time=1796206414.809309 Pos: [0.9400658 0.        0.8775   ] angle 0
+time=1796206414.869998 Invalid pose. Collision free: False On drivable area: True
+time=1796206414.8700733 safety_factor: 1.0
+time=1796206414.8702986 pos: [0.92072455 0.         0.8775    ]
+time=1796206414.8705409 l_pos: [0.92072455 0.         0.8025    ]
+time=1796206414.8706737 r_pos: [0.92072455 0.         0.9525    ]
+time=1796206414.8709085 f_pos: [1.01072455 0.         0.8775    ]
+time=1796206414.8709626 Stopping the simulator because we are at an invalid pose.
+time=1796206414.8711221 Pos: [0.94472455 0.         0.8775    ] angle 0
+0.585
+0.2925 0.8775
+Initial position: [0.2925 0.     0.8775]
+Initial angle: 0
+Road tile size: 0.585
+Lane position: LanePosition(dist=-0.11699999999999999, dot_dir=1, angle_deg=-0.0, angle_rad=-0.0)
+Red pixels: 72565
+Largest red area: 78103.5
+Bounding box: (104, 135, 427, 317)
+Red pixels: 72565
+Red pixels: 60641
+Red pixels: 51469
+Red pixels: 44211
+Red pixels: 38395
+Red pixels: 33544
+Red pixels: 29530
+Red pixels: 26317
+Red pixels: 26441
+Red pixels: 26592
+Red pixels: 26720
+Red pixels: 26890
+Red pixels: 27043
+Red pixels: 27242
+Red pixels: 27463
+Red pixels: 27647
+Red pixels: 27857
+Red pixels: 28049
+Red pixels: 28239
+Red pixels: 28484
+Red pixels: 28707
+Red pixels: 25813
+Red pixels: 25992
+Red pixels: 26170
+Red pixels: 26357
+Red pixels: 26556
+Red pixels: 26699
+Red pixels: 26929
+Red pixels: 27118
+Red pixels: 27260
+Red pixels: 27488
+Red pixels: 27707
+Red pixels: 27907
+Red pixels: 28118
+Red pixels: 28339
+Red pixels: 28522
+Red pixels: 28767
+Red pixels: 29030
+Red pixels: 26056
+Red pixels: 26247
+Red pixels: 26412
+Red pixels: 26624
+Red pixels: 26835
+Red pixels: 26993
+Red pixels: 27276
+Red pixels: 27560
+Red pixels: 27818
+Red pixels: 28093
+Red pixels: 28352
+Red pixels: 28581
+Red pixels: 28862
+Red pixels: 29091
+Red pixels: 29321
+Red pixels: 29574
+Red pixels: 29823
+Red pixels: 30039
+Red pixels: 30272
+Red pixels: 30477
+Red pixels: 27074
+Red pixels: 27229
+Red pixels: 27394
+Red pixels: 27556
+Red pixels: 27772
+Red pixels: 27957
+Red pixels: 28096
+Red pixels: 28412
+Red pixels: 28567
+Red pixels: 28731
+Red pixels: 28903
+Red pixels: 29090
+Red pixels: 29245
+Red pixels: 29439
+Red pixels: 29685
+Red pixels: 29908
+Red pixels: 30171
+Red pixels: 30429
+Red pixels: 30708
+Red pixels: 27468
+Red pixels: 27678
+Red pixels: 27915
+Red pixels: 28196
+Red pixels: 28416
+Red pixels: 28628
+Red pixels: 28878
+Red pixels: 29111
+Red pixels: 29315
+Red pixels: 29529
+Red pixels: 29724
+Red pixels: 29917
+Red pixels: 30132
+Red pixels: 30331
+Red pixels: 27115
+Red pixels: 27276
+Red pixels: 27440
+Red pixels: 27609
+Red pixels: 27800
+Red pixels: 27966
+Red pixels: 28169
+Red pixels: 28340
+Red pixels: 28521
+Red pixels: 28700
+Red pixels: 28884
+Red pixels: 29073
+Red pixels: 29272
+Red pixels: 26189
+Red pixels: 26361
+Red pixels: 26519
+Red pixels: 26678
+Red pixels: 26850
+Red pixels: 27021
+Red pixels: 27200
+Red pixels: 27355
+Red pixels: 27549
+Red pixels: 27712
+Red pixels: 27885
+Red pixels: 28091
+Red pixels: 28275
+Red pixels: 25379
+Red pixels: 25530
+Red pixels: 25691
+Red pixels: 25837
+Red pixels: 26024
+Red pixels: 26192
+Red pixels: 26388
+Red pixels: 26612
+Red pixels: 26774
+Red pixels: 26944
+Red pixels: 27154
+Red pixels: 27326
+Red pixels: 27542
+Red pixels: 27754
+Red pixels: 27990
+Red pixels: 25203
+Red pixels: 25417
+Red pixels: 25602
+Red pixels: 25784
+Red pixels: 25973
+Red pixels: 26146
+Red pixels: 26351
+Red pixels: 26562
+total reward =  -147.87356218257872
+False: Incorrect solution execution: Stopping the simulator because we are at an invalid pose.
