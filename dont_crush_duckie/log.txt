@@ -1,0 +1,189 @@
+False: Accepted
+time=1796221180.3173788 gym-duckietown 2019.0.0
+
+time=1796221181.423462 Registering gym environment id: Duckietown-4way-v0
+time=1796221181.4235528 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796221181.423599 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796221181.423652 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796221181.423709 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796221181.4237523 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796221181.4238129 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796221181.4238596 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796221181.4239001 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796221181.4239423 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796221181.4239874 Registering gym environment id: Duckietown-small_loop-v0
+time=1796221181.424025 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796221181.4240632 Registering gym environment id: Duckietown-straight_road-v0
+time=1796221181.4241004 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796221181.4241421 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796221181.4241822 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796221181.424223 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796221181.4242592 Registering gym environment id: Duckietown-udem1-v0
+time=1796221181.4242961 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796221188.5592403 Falling back to non-multisampled frame buffer
+time=1796221188.5617285 Falling back to non-multisampled frame buffer
+time=1796221188.5653327 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road.yaml"
+time=1796221188.6065836 loading mesh "duckiebot.obj"
+time=1796221188.6067262 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796221188.885248 loading texture "straight_1.png"
+time=1796221189.269099 road_tile_size=0.585
+time=1796221189.2696054 Starting at [0.2925  0.      0.43875] 0
+time=1796221189.2699008 Pos: [0.2925  0.      0.43875] angle 0
+time=1796221189.395655 using DuckietownEnv
+time=1796221189.396432 loading mesh "duckie.obj"
+time=1796221189.4355958 loading texture "duckie.png"
+time=1796221190.2461922 Pos: [0.30647624 0.         0.43875   ] angle 0
+time=1796221190.4278233 Pos: [0.32045248 0.         0.43875   ] angle 0
+time=1796221190.4799578 Pos: [0.33442872 0.         0.43875   ] angle 0
+time=1796221190.5189016 Pos: [0.34840496 0.         0.43875   ] angle 0
+time=1796221190.5596077 Pos: [0.3623812 0.        0.43875  ] angle 0
+time=1796221190.601509 Pos: [0.37635744 0.         0.43875   ] angle 0
+time=1796221190.6406636 Pos: [0.39033368 0.         0.43875   ] angle 0
+time=1796221190.6818185 Pos: [0.40430992 0.         0.43875   ] angle 0
+time=1796221190.7195292 Pos: [0.41828616 0.         0.43875   ] angle 0
+time=1796221190.7573068 Pos: [0.4322624 0.        0.43875  ] angle 0
+time=1796221190.7943795 Pos: [0.44623864 0.         0.43875   ] angle 0
+time=1796221190.8340662 Pos: [0.46021488 0.         0.43875   ] angle 0
+time=1796221190.8737154 Pos: [0.47419113 0.         0.43875   ] angle 0
+time=1796221190.9127836 Pos: [0.48816737 0.         0.43875   ] angle 0
+time=1796221190.9497845 Pos: [0.50214361 0.         0.43875   ] angle 0
+time=1796221190.9863243 Pos: [0.51611985 0.         0.43875   ] angle 0
+time=1796221191.0261986 Pos: [0.53009609 0.         0.43875   ] angle 0
+time=1796221191.0647435 Pos: [0.54407233 0.         0.43875   ] angle 0
+time=1796221191.1059604 Pos: [0.55804857 0.         0.43875   ] angle 0
+time=1796221191.1497347 Pos: [0.57202481 0.         0.43875   ] angle 0
+time=1796221191.186904 Pos: [0.58600105 0.         0.43875   ] angle 0
+time=1796221191.2242053 Pos: [0.59997729 0.         0.43875   ] angle 0
+time=1796221191.2632396 Pos: [0.61395353 0.         0.43875   ] angle 0
+time=1796221191.3041897 Pos: [0.62792977 0.         0.43875   ] angle 0
+time=1796221191.3438845 Pos: [0.64190601 0.         0.43875   ] angle 0
+time=1796221191.388545 Pos: [0.65588225 0.         0.43875   ] angle 0
+time=1796221191.4291017 Pos: [0.66985849 0.         0.43875   ] angle 0
+time=1796221191.4677093 Pos: [0.68383473 0.         0.43875   ] angle 0
+time=1796221191.5048566 Pos: [0.69781097 0.         0.43875   ] angle 0
+time=1796221191.5441291 Pos: [0.71178721 0.         0.43875   ] angle 0
+time=1796221191.5827098 Pos: [0.72576345 0.         0.43875   ] angle 0
+time=1796221191.6199772 Pos: [0.73973969 0.         0.43875   ] angle 0
+time=1796221191.6572616 Pos: [0.75371593 0.         0.43875   ] angle 0
+time=1796221191.694134 Pos: [0.76769217 0.         0.43875   ] angle 0
+time=1796221191.7313836 Pos: [0.78166841 0.         0.43875   ] angle 0
+time=1796221191.7683363 Pos: [0.79564465 0.         0.43875   ] angle 0
+time=1796221191.8050737 Pos: [0.80962089 0.         0.43875   ] angle 0
+time=1796221191.8449495 Pos: [0.82359713 0.         0.43875   ] angle 0
+time=1796221191.8841026 Pos: [0.83757338 0.         0.43875   ] angle 0
+time=1796221191.923766 Pos: [0.85154962 0.         0.43875   ] angle 0
+time=1796221191.9644222 Pos: [0.86552586 0.         0.43875   ] angle 0
+time=1796221192.002018 Pos: [0.8795021 0.        0.43875  ] angle 0
+time=1796221192.0404987 Pos: [0.89347834 0.         0.43875   ] angle 0
+time=1796221192.0778904 Pos: [0.90745458 0.         0.43875   ] angle 0
+time=1796221192.1184075 Pos: [0.92143082 0.         0.43875   ] angle 0
+time=1796221192.1562586 Pos: [0.93540706 0.         0.43875   ] angle 0
+time=1796221192.194915 Pos: [0.9493833 0.        0.43875  ] angle 0
+time=1796221192.232435 Pos: [0.96335954 0.         0.43875   ] angle 0
+time=1796221192.2737465 Pos: [0.97733578 0.         0.43875   ] angle 0
+time=1796221192.314697 Pos: [0.99131202 0.         0.43875   ] angle 0
+time=1796221192.3544936 Pos: [1.00528826 0.         0.43875   ] angle 0
+time=1796221192.3913321 Pos: [1.0192645 0.        0.43875  ] angle 0
+time=1796221192.4285073 Pos: [1.03324074 0.         0.43875   ] angle 0
+time=1796221192.468619 Pos: [1.04721698 0.         0.43875   ] angle 0
+time=1796221192.5058122 Pos: [1.06119322 0.         0.43875   ] angle 0
+time=1796221192.543502 Pos: [1.07516946 0.         0.43875   ] angle 0
+time=1796221192.5849643 Pos: [1.0891457 0.        0.43875  ] angle 0
+time=1796221192.6253088 Pos: [1.10312194 0.         0.43875   ] angle 0
+time=1796221192.665977 Pos: [1.11709818 0.         0.43875   ] angle 0
+time=1796221192.7057152 Pos: [1.13107442 0.         0.43875   ] angle 0
+time=1796221192.7456443 Pos: [1.14505066 0.         0.43875   ] angle 0
+time=1796221192.7866437 Pos: [1.1590269 0.        0.43875  ] angle 0
+time=1796221192.824163 Pos: [1.17300314 0.         0.43875   ] angle 0
+time=1796221192.8613224 Pos: [1.18697939 0.         0.43875   ] angle 0
+time=1796221192.8987105 Pos: [1.20095563 0.         0.43875   ] angle 0
+time=1796221192.9376915 Pos: [1.21493187 0.         0.43875   ] angle 0
+time=1796221192.978464 Pos: [1.22890811 0.         0.43875   ] angle 0
+time=1796221193.0173564 Pos: [1.24288435 0.         0.43875   ] angle 0
+time=1796221193.0548244 Pos: [1.25686059 0.         0.43875   ] angle 0
+time=1796221193.0919557 Pos: [1.27083683 0.         0.43875   ] angle 0
+time=1796221193.1287863 Pos: [1.28481307 0.         0.43875   ] angle 0
+time=1796221193.1658587 Pos: [1.29878931 0.         0.43875   ] angle 0
+time=1796221193.2048542 Pos: [1.31276555 0.         0.43875   ] angle 0
+time=1796221193.2440689 Pos: [1.32674179 0.         0.43875   ] angle 0
+time=1796221193.2834418 Pos: [1.34071803 0.         0.43875   ] angle 0
+time=1796221193.3207266 Pos: [1.35469427 0.         0.43875   ] angle 0
+time=1796221193.35808 Pos: [1.36867051 0.         0.43875   ] angle 0
+time=1796221193.3956852 Pos: [1.38264675 0.         0.43875   ] angle 0
+time=1796221193.4342349 Pos: [1.39662299 0.         0.43875   ] angle 0
+time=1796221193.47373 Pos: [1.41059923 0.         0.43875   ] angle 0
+time=1796221193.513611 Pos: [1.42457547 0.         0.43875   ] angle 0
+time=1796221193.5528424 Pos: [1.43855171 0.         0.43875   ] angle 0
+time=1796221193.59616 Pos: [1.45252795 0.         0.43875   ] angle 0
+time=1796221193.6338935 Pos: [1.46650419 0.         0.43875   ] angle 0
+time=1796221193.6714249 Pos: [1.48048043 0.         0.43875   ] angle 0
+time=1796221193.7103918 Pos: [1.49445667 0.         0.43875   ] angle 0
+time=1796221193.750531 Pos: [1.50843291 0.         0.43875   ] angle 0
+time=1796221193.7885506 Pos: [1.52240915 0.         0.43875   ] angle 0
+time=1796221193.8261821 Pos: [1.53638539 0.         0.43875   ] angle 0
+time=1796221193.8665812 Pos: [1.55036164 0.         0.43875   ] angle 0
+time=1796221193.9062161 Pos: [1.56433788 0.         0.43875   ] angle 0
+time=1796221193.9441433 Pos: [1.57831412 0.         0.43875   ] angle 0
+time=1796221193.9823027 Pos: [1.59229036 0.         0.43875   ] angle 0
+time=1796221194.0259812 Pos: [1.6062666 0.        0.43875  ] angle 0
+time=1796221194.0636032 Pos: [1.62024284 0.         0.43875   ] angle 0
+time=1796221194.1012702 Pos: [1.63421908 0.         0.43875   ] angle 0
+time=1796221194.1377106 Pos: [1.64819532 0.         0.43875   ] angle 0
+time=1796221194.176959 Pos: [1.66217156 0.         0.43875   ] angle 0
+time=1796221194.216456 Pos: [1.6761478 0.        0.43875  ] angle 0
+time=1796221194.2584932 Pos: [1.69012404 0.         0.43875   ] angle 0
+time=1796221194.2984 Pos: [1.70410028 0.         0.43875   ] angle 0
+time=1796221194.337396 Pos: [1.71807652 0.         0.43875   ] angle 0
+time=1796221194.374409 Pos: [1.73205276 0.         0.43875   ] angle 0
+time=1796221194.4123592 Pos: [1.746029 0.       0.43875 ] angle 0
+time=1796221194.449262 Pos: [1.76000524 0.         0.43875   ] angle 0
+time=1796221194.486773 Pos: [1.77398148 0.         0.43875   ] angle 0
+time=1796221194.5242305 Pos: [1.78795772 0.         0.43875   ] angle 0
+time=1796221194.5623722 Pos: [1.80193396 0.         0.43875   ] angle 0
+time=1796221194.601942 Pos: [1.8159102 0.        0.43875  ] angle 0
+time=1796221194.640678 Pos: [1.82988644 0.         0.43875   ] angle 0
+time=1796221194.6806376 Pos: [1.84386268 0.         0.43875   ] angle 0
+time=1796221194.718539 Pos: [1.85783892 0.         0.43875   ] angle 0
+time=1796221194.7584527 Pos: [1.87181516 0.         0.43875   ] angle 0
+time=1796221194.7976625 Pos: [1.8857914 0.        0.43875  ] angle 0
+time=1796221194.8350532 Pos: [1.89976765 0.         0.43875   ] angle 0
+time=1796221194.8755963 Pos: [1.91374389 0.         0.43875   ] angle 0
+time=1796221194.915688 Pos: [1.92772013 0.         0.43875   ] angle 0
+time=1796221194.9560313 Pos: [1.94169637 0.         0.43875   ] angle 0
+time=1796221194.9981003 Pos: [1.95567261 0.         0.43875   ] angle 0
+time=1796221195.0448196 Pos: [1.96964885 0.         0.43875   ] angle 0
+time=1796221195.0875835 Pos: [1.98362509 0.         0.43875   ] angle 0
+time=1796221195.1304436 Pos: [1.99760133 0.         0.43875   ] angle 0
+time=1796221195.1718554 Pos: [2.01157757 0.         0.43875   ] angle 0
+time=1796221195.2153513 Pos: [2.02555381 0.         0.43875   ] angle 0
+time=1796221195.2590897 Pos: [2.03953005 0.         0.43875   ] angle 0
+time=1796221195.3026226 Pos: [2.05350629 0.         0.43875   ] angle 0
+time=1796221195.3441582 Pos: [2.06748253 0.         0.43875   ] angle 0
+time=1796221195.3863 Pos: [2.08145877 0.         0.43875   ] angle 0
+time=1796221195.4280314 Pos: [2.09543501 0.         0.43875   ] angle 0
+time=1796221195.4832046 Pos: [2.10941125 0.         0.43875   ] angle 0
+time=1796221195.5285358 Pos: [2.12338749 0.         0.43875   ] angle 0
+time=1796221195.5673928 Pos: [2.13736373 0.         0.43875   ] angle 0
+time=1796221195.6114736 Pos: [2.15133997 0.         0.43875   ] angle 0
+time=1796221195.651197 Pos: [2.16531621 0.         0.43875   ] angle 0
+time=1796221195.6921883 Pos: [2.16531621 0.         0.43875   ] angle 0
+0.585
+0.2925 0.43875
+env.road_tile_size = 0.585
+Стартовый угол: 0.00 рад
+Шаг 0: расстояние = 2.22 м, угол = 0.00 рад
+Шаг 10: расстояние = 2.08 м, угол = 0.00 рад
+Шаг 20: расстояние = 1.94 м, угол = 0.00 рад
+Шаг 30: расстояние = 1.80 м, угол = 0.00 рад
+Шаг 40: расстояние = 1.66 м, угол = 0.00 рад
+Шаг 50: расстояние = 1.52 м, угол = 0.00 рад
+Шаг 60: расстояние = 1.38 м, угол = 0.00 рад
+Шаг 70: расстояние = 1.24 м, угол = 0.00 рад
+Шаг 80: расстояние = 1.10 м, угол = 0.00 рад
+Шаг 90: расстояние = 0.96 м, угол = 0.00 рад
+Шаг 100: расстояние = 0.82 м, угол = 0.00 рад
+Шаг 110: расстояние = 0.68 м, угол = 0.00 рад
+Шаг 120: расстояние = 0.54 м, угол = 0.00 рад
+Шаг 130: расстояние = 0.40 м, угол = 0.00 рад
+Достигнута дистанция остановки (0.35 м).
+False: Accepted
