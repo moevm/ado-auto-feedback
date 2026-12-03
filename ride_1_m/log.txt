@@ -1,0 +1,37 @@
+False: Incorrect solution execution: 'DuckietownEnv' object has no attribute 'get_agent_pos'
+time=1796318362.1928582 gym-duckietown 2019.0.0
+
+time=1796318362.276063 Registering gym environment id: Duckietown-4way-v0
+time=1796318362.2761545 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796318362.2761855 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796318362.2762113 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796318362.2762341 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796318362.276271 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796318362.2763016 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796318362.276395 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796318362.2764368 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796318362.2764819 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796318362.2765543 Registering gym environment id: Duckietown-small_loop-v0
+time=1796318362.276591 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796318362.2766294 Registering gym environment id: Duckietown-straight_road-v0
+time=1796318362.2766664 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796318362.2767026 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796318362.2767384 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796318362.2767732 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796318362.2768466 Registering gym environment id: Duckietown-udem1-v0
+time=1796318362.2768955 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796318363.5126784 Falling back to non-multisampled frame buffer
+time=1796318363.5149708 Falling back to non-multisampled frame buffer
+time=1796318363.5177336 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road.yaml"
+time=1796318363.5417516 loading mesh "duckiebot.obj"
+time=1796318363.5419052 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796318363.7462406 loading texture "straight_1.png"
+time=1796318363.761112 road_tile_size=0.585
+time=1796318363.7613602 Starting at [0.2925 0.     0.2925] 0
+time=1796318363.761558 Pos: [0.2925 0.     0.2925] angle 0
+time=1796318363.8669105 using DuckietownEnv
+time=1796318364.00715 Pos: [0.31579373 0.         0.2925    ] angle 0
+0.585
+0.2925 0.2925
+total reward =  -0.47118798043326304
+False: Incorrect solution execution: 'DuckietownEnv' object has no attribute 'get_agent_pos'
