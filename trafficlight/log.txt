@@ -1,0 +1,55 @@
+False: Incorrect solution execution: 'TrafficLightObj' object has no attribute 'position'
+time=1796382332.3566751 gym-duckietown 2019.0.0
+
+time=1796382332.4393225 Registering gym environment id: Duckietown-4way-v0
+time=1796382332.4394116 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796382332.439442 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796382332.439467 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796382332.4395115 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796382332.439537 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796382332.439602 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796382332.4396317 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796382332.4396687 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796382332.4397266 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796382332.4397876 Registering gym environment id: Duckietown-small_loop-v0
+time=1796382332.4398353 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796382332.439871 Registering gym environment id: Duckietown-straight_road-v0
+time=1796382332.439918 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796382332.4399636 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796382332.4400063 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796382332.4400463 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796382332.4400914 Registering gym environment id: Duckietown-udem1-v0
+time=1796382332.440135 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796382333.6335847 Falling back to non-multisampled frame buffer
+time=1796382333.6355202 Falling back to non-multisampled frame buffer
+time=1796382333.638262 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_trafficlight.yaml"
+time=1796382333.6437542 loading mesh "duckiebot.obj"
+time=1796382333.6438708 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796382333.8513563 loading mesh "trafficlight.obj"
+time=1796382333.8515027 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/trafficlight.mtl"
+time=1796382333.87207 loading texture "trafficlight_card.jpg"
+time=1796382334.945224 loading texture "trafficlight_cover.jpg"
+time=1796382336.048374 loading texture "trafficlight_card0.jpg"
+time=1796382337.0770025 loading texture "trafficlight_card1.jpg"
+time=1796382338.177296 loading texture "trafficlight_card0.jpg"
+time=1796382339.206801 loading texture "trafficlight_card1.jpg"
+time=1796382340.2466621 loading texture "trafficlight_card0.jpg"
+time=1796382341.3466434 loading texture "trafficlight_card1.jpg"
+time=1796382342.3726053 loading texture "trafficlight_card0.jpg"
+time=1796382343.3833616 loading texture "trafficlight_card1.jpg"
+time=1796382344.3843412 loading texture "trafficlight_card0.jpg"
+time=1796382345.3862333 loading texture "trafficlight_card1.jpg"
+time=1796382346.4459407 loading texture "trafficlight_card0.jpg"
+time=1796382347.5939152 loading texture "trafficlight_card1.jpg"
+time=1796382348.6777518 loading texture "straight_1.png"
+time=1796382348.685878 road_tile_size=0.585
+time=1796382348.6861463 Starting at [0.2925 0.     0.2925] 0
+time=1796382348.6863494 Pos: [0.2925 0.     0.2925] angle 0
+time=1796382348.8422053 using DuckietownEnv
+0.585
+0.2925 0.2925
+Initial position: [0.2925 0.     0.2925]
+Tile size: 0.585
+Goal: 11.9925
+total reward =  0
+False: Incorrect solution execution: 'TrafficLightObj' object has no attribute 'position'
