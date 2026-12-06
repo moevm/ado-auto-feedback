@@ -1,0 +1,53 @@
+False: Execution aborted by timeout\ntime=1796588022.6414459 gym-duckietown 2019.0.0
+
+time=1796588024.4403896 Registering gym environment id: Duckietown-4way-v0
+time=1796588024.440661 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796588024.4408374 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796588024.4410343 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796588024.4412029 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796588024.4413443 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796588024.4414334 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796588024.4415154 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796588024.4415941 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796588024.44167 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796588024.4417477 Registering gym environment id: Duckietown-small_loop-v0
+time=1796588024.4419262 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796588024.4420156 Registering gym environment id: Duckietown-straight_road-v0
+time=1796588024.4421527 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796588024.442334 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796588024.4424531 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796588024.442608 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796588024.442775 Registering gym environment id: Duckietown-udem1-v0
+time=1796588024.4429324 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796588030.1899428 Falling back to non-multisampled frame buffer
+time=1796588030.1930723 Falling back to non-multisampled frame buffer
+time=1796588030.1972544 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/zigzag_dists.yaml"
+time=1796588030.2198474 loading mesh "duckiebot.obj"
+time=1796588030.2199652 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796588030.4358854 loading mesh "bus.obj"
+time=1796588030.4643362 loading texture "bus.png"
+time=1796588030.835117 loading mesh "truck.obj"
+time=1796588030.8449519 loading texture "truck.png"
+time=1796588031.1495929 loading mesh "tree.obj"
+time=1796588031.149736 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/tree.mtl"
+time=1796588031.1661675 loading mesh "sign_blank.obj"
+time=1796588031.183785 loading texture "sign_blank.png"
+time=1796588031.2492926 loading texture "asphalt_1.png"
+time=1796588031.4008934 loading texture "curve_left_1.png"
+time=1796588031.4071953 loading texture "straight_1.png"
+time=1796588031.4309273 loading texture "curve_right_1.png"
+time=1796588031.4415858 using user tile start: (1, 1)
+time=1796588031.4422016 tile: {'coords': (1, 1), 'kind': 'curve_left', 'angle': 3, 'drivable': True, 'curves': array([[[1.17  , 0.    , 0.7605],
+        [0.8775, 0.    , 0.7605],
+        [0.7605, 0.    , 0.8775],
+        [0.7605, 0.    , 1.17  ]],
+
+       [[0.9945, 0.    , 1.17  ],
+        [0.9945, 0.    , 1.053 ],
+        [1.053 , 0.    , 0.9945],
+        [1.17  , 0.    , 0.9945]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x72d84ba57e20>, 'color': array([1, 1, 1])}
+time=1796588031.4430418 road_tile_size=0.585
+time=1796588031.4432385 Starting at [0.73828555 0.         0.93587001] -1.7997499607429697
+time=1796588031.4434252 Pos: [0.73828555 0.         0.93587001] angle -1.7997499607429697
+time=1796588031.6030684 using DuckietownEnv
+time=1796588031.8651795 Pos: [0.73828555 0.         0.93587001] angle -1.7997499607429697
