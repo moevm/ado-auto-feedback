@@ -1,0 +1,125 @@
+False: Non-zero return code, probably a syntax error occurred\ntime=1796634000.8104737 gym-duckietown 2019.0.0
+
+time=1796634000.8960812 Registering gym environment id: Duckietown-4way-v0
+time=1796634000.8961806 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796634000.8962116 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796634000.8962436 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796634000.8963375 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796634000.8964188 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796634000.8964858 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796634000.8965595 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796634000.8966324 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796634000.896692 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796634000.8967416 Registering gym environment id: Duckietown-small_loop-v0
+time=1796634000.8968203 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796634000.8968945 Registering gym environment id: Duckietown-straight_road-v0
+time=1796634000.8969421 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796634000.8969915 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796634000.8970463 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796634000.8970892 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796634000.8971348 Registering gym environment id: Duckietown-udem1-v0
+time=1796634000.897179 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796634002.2200956 Falling back to non-multisampled frame buffer
+time=1796634002.2224164 Falling back to non-multisampled frame buffer
+time=1796634002.2252152 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1796634002.23156 loading mesh "duckiebot.obj"
+time=1796634002.2317727 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796634002.4356153 loading texture "floor_1.png"
+time=1796634002.5039873 loading texture "curve_right_1.png"
+time=1796634002.5100744 loading texture "straight_1.png"
+time=1796634002.5156388 loading texture "curve_left_1.png"
+time=1796634002.5230818 loading texture "4way_1.png"
+time=1796634002.687206 loading texture "3way_left_1.png"
+time=1796634002.8444514 using user tile start: (2, 3)
+time=1796634002.8450537 tile: {'coords': (2, 3), 'kind': 'straight', 'angle': 2, 'drivable': True, 'curves': array([[[1.5795 , 0.     , 2.34   ],
+        [1.5795 , 0.     , 2.19375],
+        [1.5795 , 0.     , 1.90125],
+        [1.5795 , 0.     , 1.755  ]],
+
+       [[1.3455 , 0.     , 1.755  ],
+        [1.3455 , 0.     , 1.90125],
+        [1.3455 , 0.     , 2.19375],
+        [1.3455 , 0.     , 2.34   ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x732881dca130>, 'color': array([1, 1, 1])}
+time=1796634002.8459032 road_tile_size=0.585
+time=1796634002.8461137 Starting at [1.4765708  0.         2.06972339] 0.5845555849633921
+time=1796634002.8462849 Pos: [1.4765708  0.         2.06972339] angle 0.5845555849633921
+time=1796634002.9667366 using DuckietownEnv
+time=1796634002.9674275 Target tile: (4, 9)
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/random_map/checker.py", line 5, in <module>
+    verdict = SolutionEvaluator(
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 52, in evaluate_solution
+    verdict = self.run_solution(generated_task)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 62, in run_solution
+    solution = self.solution_class(generated_task_copy)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/random_map/solutions/solution.py", line 13, in __init__
+    t['coords'] for t in self.env.grid if t['drivable']
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/tracking_duckietown_env_with_rec.py", line 43, in __getattr__
+    return self.__wrapped.__getattribute__(item)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/simulator.py", line 605, in grid
+    return copy.deepcopy(self._grid)
+  File "/usr/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/usr/lib/python3.8/copy.py", line 205, in _deepcopy_list
+    append(deepcopy(a, memo))
+  File "/usr/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/usr/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/usr/lib/python3.8/copy.py", line 172, in deepcopy
+    y = _reconstruct(x, memo, *rv)
+  File "/usr/lib/python3.8/copy.py", line 270, in _reconstruct
+    state = deepcopy(state, memo)
+  File "/usr/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/usr/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/usr/lib/python3.8/copy.py", line 172, in deepcopy
+    y = _reconstruct(x, memo, *rv)
+  File "/usr/lib/python3.8/copy.py", line 270, in _reconstruct
+    state = deepcopy(state, memo)
+  File "/usr/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/usr/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/usr/lib/python3.8/copy.py", line 172, in deepcopy
+    y = _reconstruct(x, memo, *rv)
+  File "/usr/lib/python3.8/copy.py", line 270, in _reconstruct
+    state = deepcopy(state, memo)
+  File "/usr/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/usr/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/usr/lib/python3.8/copy.py", line 172, in deepcopy
+    y = _reconstruct(x, memo, *rv)
+  File "/usr/lib/python3.8/copy.py", line 270, in _reconstruct
+    state = deepcopy(state, memo)
+  File "/usr/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/usr/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/usr/lib/python3.8/copy.py", line 172, in deepcopy
+    y = _reconstruct(x, memo, *rv)
+  File "/usr/lib/python3.8/copy.py", line 270, in _reconstruct
+    state = deepcopy(state, memo)
+  File "/usr/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/usr/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/usr/lib/python3.8/copy.py", line 172, in deepcopy
+    y = _reconstruct(x, memo, *rv)
+  File "/usr/lib/python3.8/copy.py", line 270, in _reconstruct
+    state = deepcopy(state, memo)
+  File "/usr/lib/python3.8/copy.py", line 146, in deepcopy
+    y = copier(x, memo)
+  File "/usr/lib/python3.8/copy.py", line 230, in _deepcopy_dict
+    y[deepcopy(key, memo)] = deepcopy(value, memo)
+  File "/usr/lib/python3.8/copy.py", line 161, in deepcopy
+    rv = reductor(4)
+ValueError: ctypes objects containing pointers cannot be pickled
+0.585
+1.4765708047780892 2.069723394580765
