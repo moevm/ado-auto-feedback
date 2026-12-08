@@ -1,0 +1,47 @@
+False: Incorrect solution execution: name 'YELLOW_LOW' is not defined
+time=1796709455.8435452 gym-duckietown 2019.0.0
+
+time=1796709455.92737 Registering gym environment id: Duckietown-4way-v0
+time=1796709455.927454 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796709455.9274845 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796709455.9275444 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796709455.927614 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796709455.9276834 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796709455.9277525 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796709455.9278064 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796709455.9278715 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796709455.927908 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796709455.9279299 Registering gym environment id: Duckietown-small_loop-v0
+time=1796709455.9279506 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796709455.9279711 Registering gym environment id: Duckietown-straight_road-v0
+time=1796709455.9279912 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796709455.9280112 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796709455.928032 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796709455.9280515 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796709455.9280713 Registering gym environment id: Duckietown-udem1-v0
+time=1796709455.9280908 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796709457.1633394 Falling back to non-multisampled frame buffer
+time=1796709457.1656637 Falling back to non-multisampled frame buffer
+time=1796709457.1684391 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_no_start_tile.yaml"
+time=1796709457.1724415 loading mesh "duckiebot.obj"
+time=1796709457.172578 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796709457.37458 loading texture "straight_1.png"
+time=1796709457.3882647 using user tile start: [28, 0]
+time=1796709457.3887906 tile: {'coords': (28, 0), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[16.38   ,  0.     ,  0.4095 ],
+        [16.52625,  0.     ,  0.4095 ],
+        [16.81875,  0.     ,  0.4095 ],
+        [16.965  ,  0.     ,  0.4095 ]],
+
+       [[16.965  ,  0.     ,  0.1755 ],
+        [16.81875,  0.     ,  0.1755 ],
+        [16.52625,  0.     ,  0.1755 ],
+        [16.38   ,  0.     ,  0.1755 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x75a7f66d6370>, 'color': array([1, 1, 1])}
+time=1796709457.389575 road_tile_size=0.585
+time=1796709457.3897736 Starting at [16.90010778  0.          0.17307907] 3.5811303939206898
+time=1796709457.3899467 Pos: [16.90010778  0.          0.17307907] angle 3.5811303939206898
+time=1796709457.4939384 using DuckietownEnv
+time=1796709457.6297605 Pos: [16.90010778  0.          0.17307907] angle 3.6277178618918056
+0.585
+16.90010778463547 0.17307906841441809
+total reward =  -0.024209315855819584
+False: Incorrect solution execution: name 'YELLOW_LOW' is not defined
