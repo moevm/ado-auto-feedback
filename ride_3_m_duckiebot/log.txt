@@ -1,0 +1,38 @@
+False: Incorrect solution execution: local variable 'm' referenced before assignment
+time=1796743703.304682 gym-duckietown 2019.0.0
+
+time=1796743703.3877735 Registering gym environment id: Duckietown-4way-v0
+time=1796743703.3879004 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796743703.3879316 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796743703.387958 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796743703.3879817 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796743703.3880363 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796743703.3881135 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796743703.3881807 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796743703.388249 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796743703.388316 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796743703.3883672 Registering gym environment id: Duckietown-small_loop-v0
+time=1796743703.3884022 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796743703.3884397 Registering gym environment id: Duckietown-straight_road-v0
+time=1796743703.3884733 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796743703.3885126 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796743703.3885472 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796743703.3885846 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796743703.3886192 Registering gym environment id: Duckietown-udem1-v0
+time=1796743703.3886561 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796743704.61832 Falling back to non-multisampled frame buffer
+time=1796743704.6203272 Falling back to non-multisampled frame buffer
+time=1796743704.6233392 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_with_side_floor.yaml"
+time=1796743704.6305254 loading mesh "duckiebot.obj"
+time=1796743704.630648 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796743704.8378136 loading texture "floor_1.png"
+time=1796743704.9139633 loading texture "straight_1.png"
+time=1796743704.9259362 road_tile_size=0.585
+time=1796743704.9262395 Starting at [0.2925 0.     0.8775] 0
+time=1796743704.9263918 Pos: [0.2925 0.     0.8775] angle 0
+time=1796743705.0501566 using DuckietownEnv
+time=1796743705.2165697 Pos: [0.2925 0.     0.8775] angle 0
+0.585
+0.2925 0.8775
+total reward =  -2.9266496865122296
+False: Incorrect solution execution: local variable 'm' referenced before assignment
