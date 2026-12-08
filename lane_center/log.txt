@@ -1,0 +1,49 @@
+False: Incorrect solution execution: control() missing 1 required positional argument: 'heading'
+time=1796729804.8235998 gym-duckietown 2019.0.0
+
+time=1796729804.9062824 Registering gym environment id: Duckietown-4way-v0
+time=1796729804.9063807 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796729804.9064112 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796729804.9064357 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796729804.9064586 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796729804.9064946 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796729804.906564 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796729804.906635 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796729804.9067042 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796729804.906762 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796729804.9068375 Registering gym environment id: Duckietown-small_loop-v0
+time=1796729804.9068806 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796729804.906926 Registering gym environment id: Duckietown-straight_road-v0
+time=1796729804.9069712 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796729804.9070146 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796729804.907058 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796729804.9071023 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796729804.9071445 Registering gym environment id: Duckietown-udem1-v0
+time=1796729804.9071865 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796729806.125634 Falling back to non-multisampled frame buffer
+time=1796729806.1276221 Falling back to non-multisampled frame buffer
+time=1796729806.1303382 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_no_start_tile.yaml"
+time=1796729806.1340542 loading mesh "duckiebot.obj"
+time=1796729806.1341782 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796729806.336971 loading texture "straight_1.png"
+time=1796729806.350697 using user tile start: [30, 0]
+time=1796729806.351274 tile: {'coords': (30, 0), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[17.55   ,  0.     ,  0.4095 ],
+        [17.69625,  0.     ,  0.4095 ],
+        [17.98875,  0.     ,  0.4095 ],
+        [18.135  ,  0.     ,  0.4095 ]],
+
+       [[18.135  ,  0.     ,  0.1755 ],
+        [17.98875,  0.     ,  0.1755 ],
+        [17.69625,  0.     ,  0.1755 ],
+        [17.55   ,  0.     ,  0.1755 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x7c5bb57f5370>, 'color': array([1, 1, 1])}
+time=1796729806.3524988 road_tile_size=0.585
+time=1796729806.3526566 Starting at [17.78533099  0.          0.29351582] 2.3266029925483274
+time=1796729806.3528597 Pos: [17.78533099  0.          0.29351582] angle 2.3266029925483274
+time=1796729806.4562016 using DuckietownEnv
+time=1796729806.590599 Pos: [17.78533099  0.          0.29351582] angle 2.3266029925483274
+0.585
+17.785330994460885 0.29351581615255656
+0.585
+17.785330994460885 0.29351581615255656
+total reward =  -1.180158161525566
+False: Incorrect solution execution: control() missing 1 required positional argument: 'heading'
