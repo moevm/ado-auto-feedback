@@ -1,0 +1,51 @@
+False: Incorrect solution execution: name 'blur' is not defined
+time=1796714160.6938176 gym-duckietown 2019.0.0
+
+time=1796714160.7769926 Registering gym environment id: Duckietown-4way-v0
+time=1796714160.7770925 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796714160.7771232 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796714160.7771475 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796714160.7771943 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796714160.7772186 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796714160.7772572 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796714160.7773275 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796714160.7773528 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796714160.7773743 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796714160.7773962 Registering gym environment id: Duckietown-small_loop-v0
+time=1796714160.7774293 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796714160.7774491 Registering gym environment id: Duckietown-straight_road-v0
+time=1796714160.7774694 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796714160.77749 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796714160.7775104 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796714160.7775304 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796714160.77755 Registering gym environment id: Duckietown-udem1-v0
+time=1796714160.7775693 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796714162.004168 Falling back to non-multisampled frame buffer
+time=1796714162.0061157 Falling back to non-multisampled frame buffer
+time=1796714162.0089102 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_no_start_tile.yaml"
+time=1796714162.0128284 loading mesh "duckiebot.obj"
+time=1796714162.0129502 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796714162.2396276 loading texture "straight_1.png"
+time=1796714162.2533169 using user tile start: [25, 0]
+time=1796714162.2539096 tile: {'coords': (25, 0), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[14.625  ,  0.     ,  0.4095 ],
+        [14.77125,  0.     ,  0.4095 ],
+        [15.06375,  0.     ,  0.4095 ],
+        [15.21   ,  0.     ,  0.4095 ]],
+
+       [[15.21   ,  0.     ,  0.1755 ],
+        [15.06375,  0.     ,  0.1755 ],
+        [14.77125,  0.     ,  0.1755 ],
+        [14.625  ,  0.     ,  0.1755 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x7ff5a093d370>, 'color': array([1, 1, 1])}
+time=1796714162.2555847 road_tile_size=0.585
+time=1796714162.2557814 Starting at [15.10062389  0.          0.40713596] 2.536144128486907
+time=1796714162.2560444 Pos: [15.10062389  0.          0.40713596] angle 2.536144128486907
+time=1796714162.365939 using DuckietownEnv
+time=1796714162.5130641 Pos: [15.10062389  0.          0.40713596] angle 2.582731596458023
+0.585
+15.10062389230654 0.4071359622625389
+0.585
+15.10062389230654 0.4071359622625389
+0.585
+15.10062389230654 0.4071359622625389
+total reward =  -2.316359622625389
+False: Incorrect solution execution: name 'blur' is not defined
