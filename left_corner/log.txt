@@ -1,0 +1,52 @@
+False: Incorrect solution execution: can only concatenate str (not "list") to str
+time=1796762118.666385 gym-duckietown 2019.0.0
+
+time=1796762118.750353 Registering gym environment id: Duckietown-4way-v0
+time=1796762118.750431 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796762118.7504606 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796762118.7504845 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796762118.7505274 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796762118.7505627 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796762118.7506297 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796762118.7506816 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796762118.7507207 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796762118.750757 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796762118.7508323 Registering gym environment id: Duckietown-small_loop-v0
+time=1796762118.7508795 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796762118.750928 Registering gym environment id: Duckietown-straight_road-v0
+time=1796762118.7509723 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796762118.751018 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796762118.7510612 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796762118.7511036 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796762118.7511532 Registering gym environment id: Duckietown-udem1-v0
+time=1796762118.7511973 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796762119.961479 Falling back to non-multisampled frame buffer
+time=1796762119.9635212 Falling back to non-multisampled frame buffer
+time=1796762119.9662802 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796762119.972268 loading mesh "duckiebot.obj"
+time=1796762119.9723876 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796762120.1782494 loading mesh "sign_right_T_intersect.obj"
+time=1796762120.17846 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796762120.1812363 loading texture "sign_right_T_intersect.png"
+time=1796762120.4551368 loading texture "wood_osb.jpg"
+time=1796762120.5063746 loading mesh "sign_left_T_intersect.obj"
+time=1796762120.5065374 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796762120.511853 loading texture "sign_left_T_intersect.png"
+time=1796762120.793674 loading texture "wood_osb.jpg"
+time=1796762120.8472455 loading texture "floor_1.png"
+time=1796762120.9082298 loading texture "curve_left_1.png"
+time=1796762120.9140937 loading texture "straight_1.png"
+time=1796762120.919684 loading texture "3way_left_1.png"
+time=1796762121.0744529 loading texture "asphalt_1.png"
+time=1796762121.2274005 loading texture "grass_1.png"
+time=1796762121.4725468 loading texture "curve_right_1.png"
+time=1796762121.4807546 road_tile_size=0.585
+time=1796762121.4811037 Starting at [0.7839 0.     1.4625] -1.5707963267948966
+time=1796762121.4812837 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+time=1796762121.6534455 using DuckietownEnv
+time=1796762121.788137 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+0.585
+0.7839 1.4625
+env.road_tile_size = 0.585
+total reward =  -0.23400000000000087
+False: Incorrect solution execution: can only concatenate str (not "list") to str
