@@ -1,0 +1,48 @@
+
+time=1796714386.0990632 gym-duckietown 2019.0.0
+
+time=1796714386.1859314 Registering gym environment id: Duckietown-4way-v0
+time=1796714386.1860104 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796714386.186041 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796714386.1860893 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796714386.186125 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796714386.1861706 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796714386.1862404 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796714386.186312 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796714386.1863594 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796714386.1864054 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796714386.18645 Registering gym environment id: Duckietown-small_loop-v0
+time=1796714386.186492 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796714386.186534 Registering gym environment id: Duckietown-straight_road-v0
+time=1796714386.186579 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796714386.186626 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796714386.1866667 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796714386.186711 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796714386.1867511 Registering gym environment id: Duckietown-udem1-v0
+time=1796714386.1867976 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796714387.4217184 Falling back to non-multisampled frame buffer
+time=1796714387.423749 Falling back to non-multisampled frame buffer
+time=1796714387.4271734 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_no_start_tile.yaml"
+time=1796714387.4312115 loading mesh "duckiebot.obj"
+time=1796714387.4313731 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796714387.6360786 loading texture "straight_1.png"
+time=1796714387.64958 using user tile start: [32, 0]
+time=1796714387.6501544 tile: {'coords': (32, 0), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[18.72   ,  0.     ,  0.4095 ],
+        [18.86625,  0.     ,  0.4095 ],
+        [19.15875,  0.     ,  0.4095 ],
+        [19.305  ,  0.     ,  0.4095 ]],
+
+       [[19.305  ,  0.     ,  0.1755 ],
+        [19.15875,  0.     ,  0.1755 ],
+        [18.86625,  0.     ,  0.1755 ],
+        [18.72   ,  0.     ,  0.1755 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x71d937540370>, 'color': array([1, 1, 1])}
+time=1796714387.6510663 road_tile_size=0.585
+time=1796714387.651236 Starting at [19.14069513  0.          0.31986333] 3.7358942230187644
+time=1796714387.6514523 Pos: [19.14069513  0.          0.31986333] angle 3.7358942230187644
+time=1796714387.7566125 using DuckietownEnv
+time=1796714387.8935986 Pos: [19.14069513  0.          0.31986333] angle 3.78248169098988
+0.585
+19.140695126239738 0.31986332838511483
+total reward =  -1.443633283851148
+False: Incorrect solution execution: OpenCV(5.1.0) /io/opencv/modules/imgproc/src/color.cpp:199: error: (-215:Assertion failed) !_src.empty() in function 'cvtColor'
+
