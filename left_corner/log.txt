@@ -1,0 +1,592 @@
+False: Incorrect solution execution: Stopping the simulator because we are at an invalid pose.
+time=1796819195.0984325 gym-duckietown 2019.0.0
+
+time=1796819195.187575 Registering gym environment id: Duckietown-4way-v0
+time=1796819195.1876664 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796819195.187697 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796819195.1877224 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796819195.187745 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796819195.1877837 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796819195.1878495 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796819195.1879046 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796819195.1879375 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796819195.1879983 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796819195.1880317 Registering gym environment id: Duckietown-small_loop-v0
+time=1796819195.188055 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796819195.1880767 Registering gym environment id: Duckietown-straight_road-v0
+time=1796819195.1880982 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796819195.1881201 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796819195.1881409 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796819195.1881616 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796819195.1881824 Registering gym environment id: Duckietown-udem1-v0
+time=1796819195.1882029 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796819196.3751736 Falling back to non-multisampled frame buffer
+time=1796819196.3771455 Falling back to non-multisampled frame buffer
+time=1796819196.3799627 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796819196.3860888 loading mesh "duckiebot.obj"
+time=1796819196.3862536 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796819196.5851963 loading mesh "sign_right_T_intersect.obj"
+time=1796819196.5853477 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796819196.5885549 loading texture "sign_right_T_intersect.png"
+time=1796819196.8630316 loading texture "wood_osb.jpg"
+time=1796819196.9133148 loading mesh "sign_left_T_intersect.obj"
+time=1796819196.9134629 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796819196.9163303 loading texture "sign_left_T_intersect.png"
+time=1796819197.1875525 loading texture "wood_osb.jpg"
+time=1796819197.242496 loading texture "floor_1.png"
+time=1796819197.3068075 loading texture "curve_left_1.png"
+time=1796819197.3126678 loading texture "straight_1.png"
+time=1796819197.3187017 loading texture "3way_left_1.png"
+time=1796819197.4822938 loading texture "asphalt_1.png"
+time=1796819197.6343348 loading texture "grass_1.png"
+time=1796819197.8829074 loading texture "curve_right_1.png"
+time=1796819197.8912394 road_tile_size=0.585
+time=1796819197.8915 Starting at [0.7839 0.     1.4625] -1.5707963267948966
+time=1796819197.891753 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+time=1796819198.0683908 using DuckietownEnv
+time=1796819198.209859 Pos: [0.7839     0.         1.47181749] angle -1.5707963267948966
+time=1796819198.3830853 Pos: [0.784117   0.         1.48113162] angle -1.5242088588237808
+time=1796819198.4430037 Pos: [0.78476753 0.         1.49042553] angle -1.477621390852665
+time=1796819198.4927418 Pos: [0.78584903 0.         1.4996792 ] angle -1.4312806441295758
+time=1796819198.542246 Pos: [0.78734123 0.         1.50887572] angle -1.3886014437769028
+time=1796819198.5891178 Pos: [0.78920909 0.         1.51800346] angle -1.3492951593332492
+time=1796819198.6354861 Pos: [0.79142007 0.         1.5270543 ] angle -1.3131116604464073
+time=1796819198.68306 Pos: [0.79394409 0.         1.53602297] angle -1.2798191568278872
+time=1796819198.7285676 Pos: [0.79675338 0.         1.54490648] angle -1.2492030198216921
+time=1796819198.7755039 Pos: [0.79982242 0.         1.55370369] angle -1.2210645836696783
+time=1796819198.8229642 Pos: [0.80312777 0.         1.56241492] angle -1.1952200204686712
+time=1796819198.8723805 Pos: [0.80664799 0.         1.57104161] angle -1.1714992861517846
+time=1796819198.9188964 Pos: [0.81036344 0.         1.57958606] angle -1.1497451348331136
+time=1796819198.9708292 Pos: [0.81425619 0.         1.58805124] angle -1.1298121985364291
+time=1796819199.0216186 Pos: [0.81830982 0.         1.5964406 ] angle -1.1115661291367454
+time=1796819199.067131 Pos: [0.82250935 0.         1.60475791] angle -1.0948827992476664
+time=1796819199.1124752 Pos: [0.82684109 0.         1.61300716] angle -1.079647558764369
+time=1796819199.160495 Pos: [0.83129252 0.         1.62119245] angle -1.0657545438036717
+time=1796819199.2097638 Pos: [0.83585218 0.         1.62931797] angle -1.053106034854449
+time=1796819199.2574992 Pos: [0.8405096  0.         1.63738786] angle -1.0416118610522715
+time=1796819199.3078523 Pos: [0.84525517 0.         1.64540624] angle -1.0311888476127002
+time=1796819199.3595934 Pos: [0.85008011 0.         1.65337713] angle -1.0217603035912235
+time=1796819199.4074712 Pos: [0.85497632 0.         1.66130444] angle -1.0132555472790747
+time=1796819199.4567308 Pos: [0.8599364  0.         1.66919196] angle -1.0056094666890314
+time=1796819199.503228 Pos: [0.8649535  0.         1.67704333] angle -0.9987621127307236
+time=1796819199.5534158 Pos: [0.87002134 0.         1.68486205] angle -0.9926583228186738
+time=1796819199.6042295 Pos: [0.87511303 0.         1.69266528] angle -0.9926583228186738
+time=1796819199.6520293 Pos: [0.88020472 0.         1.70046851] angle -0.9926583228186738
+time=1796819199.6981723 Pos: [0.88529641 0.         1.70827174] angle -0.9926583228186738
+time=1796819199.74479 Pos: [0.8903881  0.         1.71607497] angle -0.9926583228186738
+time=1796819199.7906187 Pos: [0.89547979 0.         1.7238782 ] angle -0.9926583228186738
+time=1796819199.8404906 Pos: [0.90057148 0.         1.73168143] angle -0.9926583228186738
+time=1796819199.8873672 Pos: [0.90566316 0.         1.73948465] angle -0.9926583228186738
+time=1796819199.9340196 Pos: [0.91075485 0.         1.74728788] angle -0.9926583228186738
+time=1796819199.981962 Pos: [0.91584654 0.         1.75509111] angle -0.9926583228186738
+time=1796819200.029623 Pos: [0.92093823 0.         1.76289434] angle -0.9926583228186738
+time=1796819200.074713 Pos: [0.92602992 0.         1.77069757] angle -0.9926583228186738
+time=1796819200.1236205 Pos: [0.93112161 0.         1.7785008 ] angle -0.9926583228186738
+time=1796819200.1713066 Pos: [0.9362133  0.         1.78630403] angle -0.9926583228186738
+time=1796819200.219772 Pos: [0.94130499 0.         1.79410726] angle -0.9926583228186738
+time=1796819200.281814 Pos: [0.94639667 0.         1.80191049] angle -0.9926583228186738
+time=1796819200.3302722 Pos: [0.95148836 0.         1.80971372] angle -0.9926583228186738
+time=1796819200.37581 Pos: [0.95658005 0.         1.81751695] angle -0.9926583228186738
+time=1796819200.421348 Pos: [0.96167174 0.         1.82532018] angle -0.9926583228186738
+0.585
+0.7839 1.4625
+env.road_tile_size = 0.585
+Target: [1.5, 0, 2.17]
+Start: [0.7839 0.     1.4625]
+Initial angle: -1.5707963267948966
+target_dist_x: 0.7161
+target_dist_z: 0.7075
+target_dist: 1.006655581616672
+Moving to target
+Current pos: [0.7839     0.         1.47181749]
+Remaining distncae: 1.0001290028046645
+angular_velocity before clip 1.2363678040520945
+angular_velocity after clip 1.0
+Current pos: [0.784117   0.         1.48113162]
+Remaining distncae: 0.9934928880838048
+angular_velocity before clip 1.0740584956794674
+angular_velocity after clip 1.0
+Current pos: [0.78476753 0.         1.49042553]
+Remaining distncae: 0.9865996904791221
+angular_velocity before clip 0.9947041284111076
+angular_velocity after clip 0.9947041284111076
+Current pos: [0.78584903 0.         1.4996792 ]
+Remaining distncae: 0.9794598362613809
+angular_velocity before clip 0.9161090355701259
+angular_velocity after clip 0.9161090355701259
+Current pos: [0.78734123 0.         1.50887572]
+Remaining distncae: 0.9720945600729012
+angular_velocity before clip 0.8437093955830235
+angular_velocity after clip 0.8437093955830235
+Current pos: [0.78920909 0.         1.51800346]
+Remaining distncae: 0.9645326402898844
+angular_velocity before clip 0.7766788036060602
+angular_velocity after clip 0.7766788036060602
+Current pos: [0.79142007 0.         1.5270543 ]
+Remaining distncae: 0.9567991871843616
+angular_velocity before clip 0.7146235901715356
+angular_velocity after clip 0.7146235901715356
+Current pos: [0.79394409 0.         1.53602297]
+Remaining distncae: 0.9489161294011093
+angular_velocity before clip 0.6571753808379781
+angular_velocity after clip 0.6571753808379781
+Current pos: [0.79675338 0.         1.54490648]
+Remaining distncae: 0.9409026048752311
+angular_velocity before clip 0.6039915320029764
+angular_velocity after clip 0.6039915320029764
+Current pos: [0.79982242 0.         1.55370369]
+Remaining distncae: 0.9327753124917549
+angular_velocity before clip 0.5547535491096177
+angular_velocity after clip 0.5547535491096177
+Current pos: [0.80312777 0.         1.56241492]
+Remaining distncae: 0.9245488255526657
+angular_velocity before clip 0.5091655621119725
+angular_velocity after clip 0.5091655621119725
+Current pos: [0.80664799 0.         1.57104161]
+Remaining distncae: 0.9162358693409625
+angular_velocity before clip 0.4669528580552747
+angular_velocity after clip 0.4669528580552747
+Current pos: [0.81036344 0.         1.57958606]
+Remaining distncae: 0.9078475655893582
+angular_velocity before clip 0.42786047760833057
+angular_velocity after clip 0.42786047760833057
+Current pos: [0.81425619 0.         1.58805124]
+Remaining distncae: 0.8993936468850865
+angular_velocity before clip 0.39165187966421317
+angular_velocity after clip 0.39165187966421317
+Current pos: [0.81830982 0.         1.5964406 ]
+Remaining distncae: 0.8908826440696874
+angular_velocity before clip 0.3581076760690776
+angular_velocity after clip 0.3581076760690776
+Current pos: [0.82250935 0.         1.60475791]
+Remaining distncae: 0.8823220495942717
+angular_velocity before clip 0.3270244369739772
+angular_velocity after clip 0.3270244369739772
+Current pos: [0.82684109 0.         1.61300716]
+Remaining distncae: 0.8737184596164008
+angular_velocity before clip 0.29821356613136796
+angular_velocity after clip 0.29821356613136796
+Current pos: [0.83129252 0.         1.62119245]
+Remaining distncae: 0.8650776974088951
+angular_velocity before clip 0.2715002445950644
+angular_velocity after clip 0.2715002445950644
+Current pos: [0.83585218 0.         1.62931797]
+Remaining distncae: 0.856404920417067
+angular_velocity before clip 0.24672244066373786
+angular_velocity after clip 0.24672244066373786
+Current pos: [0.8405096  0.         1.63738786]
+Remaining distncae: 0.8477047130646461
+angular_velocity before clip 0.2237299834803996
+angular_velocity after clip 0.2237299834803996
+Current pos: [0.84525517 0.         1.64540624]
+Remaining distncae: 0.8389811671799478
+angular_velocity before clip 0.202383697420997
+angular_velocity after clip 0.202383697420997
+Current pos: [0.85008011 0.         1.65337713]
+Remaining distncae: 0.8302379516986357
+angular_velocity before clip 0.18255459424027148
+angular_velocity after clip 0.18255459424027148
+Current pos: [0.85497632 0.         1.66130444]
+Remaining distncae: 0.821478373101033
+angular_velocity before clip 0.1641231198652794
+angular_velocity after clip 0.1641231198652794
+Current pos: [0.8599364  0.         1.66919196]
+Remaining distncae: 0.8127054278617528
+angular_velocity before clip 0.14697845271507634
+angular_velocity after clip 0.14697845271507634
+Current pos: [0.8649535  0.         1.67704333]
+Remaining distncae: 0.8039218480276646
+angular_velocity before clip 0.13101785046214737
+angular_velocity after clip 0.13101785046214737
+Current pos: [0.87002134 0.         1.68486205]
+Remaining distncae: 0.7951301408963313
+angular_velocity before clip 0.11614604222396432
+angular_velocity after clip 0.11614604222396432
+Current pos: [0.87511303 0.         1.69266528]
+Remaining distncae: 0.7863409950343665
+angular_velocity before clip 0.11088380179381548
+angular_velocity after clip 0.11088380179381548
+Current pos: [0.88020472 0.         1.70046851]
+Remaining distncae: 0.7775641525656981
+angular_velocity before clip 0.1048750119216526
+angular_velocity after clip 0.1048750119216526
+Current pos: [0.88529641 0.         1.70827174]
+Remaining distncae: 0.7688000348676785
+angular_velocity before clip 0.09872903659351469
+angular_velocity after clip 0.09872903659351469
+Current pos: [0.8903881  0.         1.71607497]
+Remaining distncae: 0.7600490821280109
+angular_velocity before clip 0.09244133709864794
+angular_velocity after clip 0.09244133709864794
+Current pos: [0.89547979 0.         1.7238782 ]
+Remaining distncae: 0.7513117543659734
+angular_velocity before clip 0.08600718290642315
+angular_velocity after clip 0.08600718290642315
+Current pos: [0.90057148 0.         1.73168143]
+Remaining distncae: 0.7425885325178935
+angular_velocity before clip 0.07942164210146258
+angular_velocity after clip 0.07942164210146258
+Current pos: [0.90566316 0.         1.73948465]
+Remaining distncae: 0.733879919591371
+angular_velocity before clip 0.07267957129414454
+angular_velocity after clip 0.07267957129414454
+Current pos: [0.91075485 0.         1.74728788]
+Remaining distncae: 0.7251864418930847
+angular_velocity before clip 0.06577560497778437
+angular_velocity after clip 0.06577560497778437
+Current pos: [0.91584654 0.         1.75509111]
+Remaining distncae: 0.7165086503353777
+angular_velocity before clip 0.058704144302600396
+angular_velocity after clip 0.058704144302600396
+Current pos: [0.92093823 0.         1.76289434]
+Remaining distncae: 0.7078471218272018
+angular_velocity before clip 0.05145934523543168
+angular_velocity after clip 0.05145934523543168
+Current pos: [0.92602992 0.         1.77069757]
+Remaining distncae: 0.699202460755423
+angular_velocity before clip 0.04403510607309458
+angular_velocity after clip 0.04403510607309458
+Current pos: [0.93112161 0.         1.7785008 ]
+Remaining distncae: 0.6905753005629301
+angular_velocity before clip 0.03642505427628648
+angular_velocity after clip 0.03642505427628648
+Current pos: [0.9362133  0.         1.78630403]
+Remaining distncae: 0.6819663054304667
+angular_velocity before clip 0.028622532590101234
+angular_velocity after clip 0.028622532590101234
+Current pos: [0.94130499 0.         1.79410726]
+Remaining distncae: 0.6733761720696215
+angular_velocity before clip 0.020620584416550656
+angular_velocity after clip 0.020620584416550656
+Current pos: [0.94639667 0.         1.80191049]
+Remaining distncae: 0.6648056316349533
+angular_velocity before clip 0.012411938404050315
+angular_velocity after clip 0.012411938404050315
+Current pos: [0.95148836 0.         1.80971372]
+Remaining distncae: 0.6562554517638073
+angular_velocity before clip 0.003988992218686249
+angular_velocity after clip 0.003988992218686249
+Current pos: [0.95658005 0.         1.81751695]
+Remaining distncae: 0.647726438753001
+angular_velocity before clip -0.004656204537688935
+angular_velocity after clip -0.004656204537688935
+Current pos: [0.96167174 0.         1.82532018]
+Remaining distncae: 0.6392194398822115
+time=1796819200.4679475 Pos: [0.96676343 0.         1.83312341] angle -0.9926583228186738
+time=1796819200.5131366 Pos: [0.97185512 0.         1.84092664] angle -0.9926583228186738
+time=1796819200.5619795 Pos: [0.97694681 0.         1.84872987] angle -0.9926583228186738
+time=1796819200.6085052 Pos: [0.9820385 0.        1.8565331] angle -0.9926583228186738
+time=1796819200.6551383 Pos: [0.98713018 0.         1.86433633] angle -0.9926583228186738
+time=1796819200.7091298 Pos: [0.99222187 0.         1.87213956] angle -0.9926583228186738
+time=1796819200.755519 Pos: [0.99731356 0.         1.87994279] angle -0.9926583228186738
+time=1796819200.8032634 Pos: [1.00240525 0.         1.88774602] angle -0.9926583228186738
+time=1796819200.8498209 Pos: [1.00749694 0.         1.89554925] angle -0.9926583228186738
+time=1796819200.89769 Pos: [1.01258863 0.         1.90335248] angle -0.9926583228186738
+time=1796819200.945746 Pos: [1.01768032 0.         1.91115571] angle -0.9926583228186738
+time=1796819200.9974163 Pos: [1.02274849 0.         1.91897421] angle -0.9986769265254045
+time=1796819201.044224 Pos: [1.02776899 0.         1.92682342] angle -1.0048304503600878
+time=1796819201.090692 Pos: [1.03274039 0.         1.93470381] angle -1.0111614225447887
+time=1796819201.1359692 Pos: [1.03766106 0.         1.94261598] angle -1.0176826676384603
+time=1796819201.1831908 Pos: [1.04252921 0.         1.95056057] angle -1.024407395040976
+time=1796819201.2279036 Pos: [1.04734295 0.         1.95853823] angle -1.031349076756389
+time=1796819201.273427 Pos: [1.05210028 0.         1.96654967] angle -1.0385214738449728
+time=1796819201.319416 Pos: [1.05679905 0.         1.9745956 ] angle -1.0459386577925311
+time=1796819201.3645666 Pos: [1.06143695 0.         1.98267675] angle -1.0536150268941922
+time=1796819201.4107099 Pos: [1.06601158 0.         1.9907939 ] angle -1.0615653168400117
+time=1796819201.4581573 Pos: [1.07052035 0.         1.9989478 ] angle -1.069804604549445
+time=1796819201.5071685 Pos: [1.07496053 0.         2.00713926] angle -1.0783483041472837
+time=1796819201.5544884 Pos: [1.07932925 0.         2.01536904] angle -1.0872121538113135
+time=1796819201.601661 Pos: [1.08362346 0.         2.02363795] angle -1.0964121920555006
+time=1796819201.6474836 Pos: [1.08783996 0.         2.03194676] angle -1.1059647218476447
+time=1796819201.6933148 Pos: [1.09197534 0.         2.04029622] angle -1.1158862608051126
+time=1796819201.7453473 Pos: [1.09602607 0.         2.04868708] angle -1.126193475577257
+time=1796819201.7974267 Pos: [1.0999884  0.         2.05712004] angle -1.1369030984224457
+time=1796819201.8445792 Pos: [1.10385841 0.         2.06559576] angle -1.148031823938853
+time=1796819201.8911035 Pos: [1.10763201 0.         2.07411483] angle -1.159596183932694
+time=1796819201.9379594 Pos: [1.1113049  0.         2.08267781] angle -1.1716123985304603
+time=1796819201.9852688 Pos: [1.11487261 0.         2.09128513] angle -1.184096201891007
+time=1796819202.0330749 Pos: [1.11833052 0.         2.09993714] angle -1.1970626412790313
+time=1796819202.0783494 Pos: [1.12167378 0.         2.10863409] angle -1.2105258488531894
+time=1796819202.1241233 Pos: [1.12489743 0.         2.11737608] angle -1.224498786326205
+time=1796819202.1694453 Pos: [1.12799633 0.         2.12616306] angle -1.2389929636896044
+time=1796819202.2157447 Pos: [1.13096519 0.         2.13499482] angle -1.254018134468321
+time=1796819202.2606657 Pos: [1.13379864 0.         2.14387094] angle -1.2695819714677343
+time=1796819202.3083205 Pos: [1.13649117 0.         2.15279081] angle -1.285689728660468
+time=1796819202.3552213 Pos: [1.13903723 0.         2.16175358] angle -1.3023438966649685
+time=1796819202.4048848 Pos: [1.14143122 0.         2.17075815] angle -1.3195438610917285
+time=1796819202.4552772 Pos: [1.14366753 0.         2.17980317] angle -1.337285574741947
+time=1796819202.5026517 Pos: [1.1457406  0.         2.18888698] angle -1.3555612560754344
+angular_velocity before clip -0.01353196829679142
+angular_velocity after clip -0.01353196829679142
+Current pos: [0.96676343 0.         1.83312341]
+Remaining distncae: 0.63073534589459
+angular_velocity before clip -0.022647000413669228
+angular_velocity after clip -0.022647000413669228
+Current pos: [0.97185512 0.         1.84092664]
+Remaining distncae: 0.6222750936458606
+angular_velocity before clip -0.03201040700791933
+angular_velocity after clip -0.03201040700791933
+Current pos: [0.97694681 0.         1.84872987]
+Remaining distncae: 0.613839668933931
+angular_velocity before clip -0.04163171978457385
+angular_velocity after clip -0.04163171978457385
+Current pos: [0.9820385 0.        1.8565331]
+Remaining distncae: 0.605430109521841
+angular_velocity before clip -0.05152091785900677
+angular_velocity after clip -0.05152091785900677
+Current pos: [0.98713018 0.         1.86433633]
+Remaining distncae: 0.5970475083677137
+angular_velocity before clip -0.06168845060511853
+angular_velocity after clip -0.06168845060511853
+Current pos: [0.99222187 0.         1.87213956]
+Remaining distncae: 0.5886930170762339
+angular_velocity before clip -0.07214526153945111
+angular_velocity after clip -0.07214526153945111
+Current pos: [0.99731356 0.         1.87994279]
+Remaining distncae: 0.5803678495870525
+angular_velocity before clip -0.08290281324549242
+angular_velocity after clip -0.08290281324549242
+Current pos: [1.00240525 0.         1.88774602]
+Remaining distncae: 0.5720732861164178
+angular_velocity before clip -0.0939731133318968
+angular_velocity after clip -0.0939731133318968
+Current pos: [1.00749694 0.         1.89554925]
+Remaining distncae: 0.5638106773692131
+angular_velocity before clip -0.10536874140528044
+angular_velocity after clip -0.10536874140528044
+Current pos: [1.01258863 0.         1.90335248]
+Remaining distncae: 0.555581449039456
+angular_velocity before clip -0.11710287702215884
+angular_velocity after clip -0.11710287702215884
+Current pos: [1.01768032 0.         1.91115571]
+Remaining distncae: 0.5473871066181495
+angular_velocity before clip -0.12918932856497306
+angular_velocity after clip -0.12918932856497306
+Current pos: [1.02274849 0.         1.91897421]
+Remaining distncae: 0.5392429389932922
+angular_velocity before clip -0.1320853891114749
+angular_velocity after clip -0.1320853891114749
+Current pos: [1.02776899 0.         1.92682342]
+Remaining distncae: 0.5311656772120069
+angular_velocity before clip -0.13589431794460344
+angular_velocity after clip -0.13589431794460344
+Current pos: [1.03274039 0.         1.93470381]
+Remaining distncae: 0.5231594764336517
+angular_velocity before clip -0.1399785259356589
+angular_velocity after clip -0.1399785259356589
+Current pos: [1.03766106 0.         1.94261598]
+Remaining distncae: 0.5152288745609696
+angular_velocity before clip -0.14434627369499803
+angular_velocity after clip -0.14434627369499803
+Current pos: [1.04252921 0.         1.95056057]
+Remaining distncae: 0.5073787472991765
+angular_velocity before clip -0.14900319802134382
+angular_velocity after clip -0.14900319802134382
+Current pos: [1.04734295 0.         1.95853823]
+Remaining distncae: 0.49961433138346545
+angular_velocity before clip -0.1539555035064521
+angular_velocity after clip -0.1539555035064521
+Current pos: [1.05210028 0.         1.96654967]
+Remaining distncae: 0.491941248435388
+angular_velocity before clip -0.15920985343434063
+angular_velocity after clip -0.15920985343434063
+Current pos: [1.05679905 0.         1.9745956 ]
+Remaining distncae: 0.4843655296583065
+angular_velocity before clip -0.16477326276715473
+angular_velocity after clip -0.16477326276715473
+Current pos: [1.06143695 0.         1.98267675]
+Remaining distncae: 0.47689364117488553
+angular_velocity before clip -0.17065297368701718
+angular_velocity after clip -0.17065297368701718
+Current pos: [1.06601158 0.         1.9907939 ]
+Remaining distncae: 0.4695325097435385
+angular_velocity before clip -0.17685631068298333
+angular_velocity after clip -0.17685631068298333
+Current pos: [1.07052035 0.         1.9989478 ]
+Remaining distncae: 0.46228954850967763
+angular_velocity before clip -0.18339051186760794
+angular_velocity after clip -0.18339051186760794
+Current pos: [1.07496053 0.         2.00713926]
+Remaining distncae: 0.4551726823520244
+angular_velocity before clip -0.19026253303839913
+angular_velocity after clip -0.19026253303839913
+Current pos: [1.07932925 0.         2.01536904]
+Remaining distncae: 0.44819037227302455
+angular_velocity before clip -0.19747882091147462
+angular_velocity after clip -0.19747882091147462
+Current pos: [1.08362346 0.         2.02363795]
+Remaining distncae: 0.44135163815495776
+angular_velocity before clip -0.20504505198837458
+angular_velocity after clip -0.20504505198837458
+Current pos: [1.08783996 0.         2.03194676]
+Remaining distncae: 0.4346660790597751
+angular_velocity before clip -0.21296583372204514
+angular_velocity after clip -0.21296583372204514
+Current pos: [1.09197534 0.         2.04029622]
+Remaining distncae: 0.4281438900922431
+angular_velocity before clip -0.22124436508407813
+angular_velocity after clip -0.22124436508407813
+Current pos: [1.09602607 0.         2.04868708]
+Remaining distncae: 0.421795874675308
+angular_velocity before clip -0.2298820543719808
+angular_velocity after clip -0.2298820543719808
+Current pos: [1.0999884  0.         2.05712004]
+Remaining distncae: 0.41563345090844084
+angular_velocity before clip -0.23887809320968065
+angular_velocity after clip -0.23887809320968065
+Current pos: [1.10385841 0.         2.06559576]
+Remaining distncae: 0.4096686505012444
+angular_velocity before clip -0.24822898726780057
+angular_velocity after clip -0.24822898726780057
+Current pos: [1.10763201 0.         2.07411483]
+Remaining distncae: 0.4039141086060861
+angular_velocity before clip -0.25792804634105415
+angular_velocity after clip -0.25792804634105415
+Current pos: [1.1113049  0.         2.08267781]
+Remaining distncae: 0.39838304272869207
+angular_velocity before clip -0.2679648391341381
+angular_velocity after clip -0.2679648391341381
+Current pos: [1.11487261 0.         2.09128513]
+Remaining distncae: 0.3930892187921259
+angular_velocity before clip -0.27832462146393977
+angular_velocity after clip -0.27832462146393977
+Current pos: [1.11833052 0.         2.09993714]
+Remaining distncae: 0.3880469023887528
+angular_velocity before clip -0.2889877505793048
+angular_velocity after clip -0.2889877505793048
+Current pos: [1.12167378 0.         2.10863409]
+Remaining distncae: 0.3832707933014161
+angular_velocity before clip -0.2999291028582787
+angular_velocity after clip -0.2999291028582787
+Current pos: [1.12489743 0.         2.11737608]
+Remaining distncae: 0.3787759415360261
+angular_velocity before clip -0.3111175171053731
+angular_velocity after clip -0.3111175171053731
+Current pos: [1.12799633 0.         2.12616306]
+Remaining distncae: 0.37457764341017485
+angular_velocity before clip -0.3225152907651493
+angular_velocity after clip -0.3225152907651493
+Current pos: [1.13096519 0.         2.13499482]
+Remaining distncae: 0.3706913167105006
+angular_velocity before clip -0.3340777611924068
+angular_velocity after clip -0.3340777611924068
+Current pos: [1.13379864 0.         2.14387094]
+Remaining distncae: 0.36713235458281285
+angular_velocity before clip -0.3457530081420284
+angular_velocity after clip -0.3457530081420284
+Current pos: [1.13649117 0.         2.15279081]
+Remaining distncae: 0.3639159586593787
+angular_velocity before clip -0.3574817162166012
+angular_velocity after clip -0.3574817162166012
+Current pos: [1.13903723 0.         2.16175358]
+Remaining distncae: 0.3610569529464998
+angular_velocity before clip -0.36919723642040125
+angular_velocity after clip -0.36919723642040125
+Current pos: [1.14143122 0.         2.17075815]
+Remaining distncae: 0.35856958116048265
+angular_velocity before clip -0.3808258835019399
+angular_velocity after clip -0.3808258835019399
+Current pos: [1.14366753 0.         2.17980317]
+Remaining distncae: 0.356467291454586
+angular_velocity before clip -0.39228749982330857
+angular_velocity after clip -0.39228749982330857
+Current pos: [1.1457406  0.         2.18888698]
+Remaining distncae: 0.35476251374159196
+angular_velocity before clip time=1796819202.5490115 Pos: [1.14764493 0.         2.19800765] angle -1.3743591273409137
+time=1796819202.596639 Pos: [1.14937517 0.         2.20716294] angle -1.393663206104517
+time=1796819202.6422098 Pos: [1.15092614 0.         2.21635029] angle -1.4134531634666545
+time=1796819202.6906073 Pos: [1.15229286 0.         2.22556684] angle -1.4337042609177915
+time=1796819202.7362432 Pos: [1.15347068 0.         2.23480942] angle -1.4543873755171588
+time=1796819202.782236 Pos: [1.15445524 0.         2.24407458] angle -1.4754691199431045
+time=1796819202.8276346 Pos: [1.1552426  0.         2.25335856] angle -1.4969120601158024
+time=1796819202.8744264 Pos: [1.15582923 0.         2.26265739] angle -1.5186750287796933
+time=1796819202.920033 Pos: [1.15621208 0.         2.27196682] angle -1.5407135289708562
+time=1796819202.9654162 Pos: [1.15638863 0.         2.28128245] angle -1.5629802170345803
+time=1796819203.012585 Pos: [1.15635689 0.         2.2905997 ] angle -1.5854254511441652
+time=1796819203.0598323 Pos: [1.15611546 0.         2.29991386] angle -1.6079978883966461
+time=1796819203.1055872 Pos: [1.15566351 0.         2.30922019] angle -1.6306451117324159
+time=1796819203.160613 Pos: [1.15500083 0.         2.31851389] angle -1.6533142672435313
+time=1796819203.2090504 Pos: [1.15412781 0.         2.32779019] angle -1.6759526928863098
+time=1796819203.2548726 Pos: [1.15304541 0.         2.3370444 ] angle -1.6985085210810247
+time=1796819203.300364 Pos: [1.15175517 0.         2.34627193] angle -1.7209312399687808
+time=1796819203.3463802 [1.22826428 0.         2.3446883 ] corresponds to tile at (2, 4) which is not drivable: {'coords': (2, 4), 'kind': 'grass', 'angle': 0, 'drivable': False, 'texture': <gym_duckietown.graphics.Texture object at 0x75dba5d4d2b0>, 'color': array([1, 1, 1])}
+time=1796819203.346701 Invalid pose. Collision free: True On drivable area: False
+time=1796819203.346749 safety_factor: 1.0
+time=1796819203.3469713 pos: [1.15437577 0.         2.33182404]
+time=1796819203.3471878 l_pos: [1.22826428 0.         2.3446883 ]
+time=1796819203.3473551 r_pos: [1.08048727 0.         2.31895977]
+time=1796819203.3475046 f_pos: [1.13893866 0.         2.42049024]
+time=1796819203.3475394 Stopping the simulator because we are at an invalid pose.
+time=1796819203.347711 Pos: [1.15025921 0.         2.35546836] angle -1.7431722009579163
+-0.403496306713514
+angular_velocity after clip -0.403496306713514
+Current pos: [1.14764493 0.         2.19800765]
+Remaining distncae: 0.3534664359823387
+angular_velocity before clip -0.41436205066074483
+angular_velocity after clip -0.41436205066074483
+Current pos: [1.14937517 0.         2.20716294]
+Remaining distncae: 0.35258878676163574
+angular_velocity before clip -0.4247914347782812
+angular_velocity after clip -0.4247914347782812
+Current pos: [1.15092614 0.         2.21635029]
+Remaining distncae: 0.35213763208915466
+angular_velocity before clip -0.4346898067886521
+angular_velocity after clip -0.4346898067886521
+Current pos: [1.15229286 0.         2.22556684]
+Remaining distncae: 0.35211919453753376
+angular_velocity before clip -0.4439630548754197
+angular_velocity after clip -0.4439630548754197
+Current pos: [1.15347068 0.         2.23480942]
+Remaining distncae: 0.35253770248718147
+angular_velocity before clip -0.4525196441029223
+angular_velocity after clip -0.4525196441029223
+Current pos: [1.15445524 0.         2.24407458]
+Remaining distncae: 0.3533952763573374
+angular_velocity before clip -0.4602727108069591
+angular_velocity after clip -0.4602727108069591
+Current pos: [1.1552426  0.         2.25335856]
+Remaining distncae: 0.35469185729260366
+angular_velocity before clip -0.46714212237042135
+angular_velocity after clip -0.46714212237042135
+Current pos: [1.15582923 0.         2.26265739]
+Remaining distncae: 0.3564251819291444
+angular_velocity before clip -0.4730564066033134
+angular_velocity after clip -0.4730564066033134
+Current pos: [1.15621208 0.         2.27196682]
+Remaining distncae: 0.3585908047230825
+angular_velocity before clip -0.47795445928783764
+angular_velocity after clip -0.47795445928783764
+Current pos: [1.15638863 0.         2.28128245]
+Remaining distncae: 0.36118216705997763
+angular_velocity before clip -0.4817869501622383
+angular_velocity after clip -0.4817869501622383
+Current pos: [1.15635689 0.         2.2905997 ]
+Remaining distncae: 0.3641907101679249
+angular_velocity before clip -0.48451736562450287
+angular_velocity after clip -0.48451736562450287
+Current pos: [1.15611546 0.         2.29991386]
+Remaining distncae: 0.36760602690717276
+angular_velocity before clip -0.48612264890229606
+angular_velocity after clip -0.48612264890229606
+Current pos: [1.15566351 0.         2.30922019]
+Remaining distncae: 0.37141604595333655
+angular_velocity before clip -0.48659342304608943
+angular_velocity after clip -0.48659342304608943
+Current pos: [1.15500083 0.         2.31851389]
+Remaining distncae: 0.3756072408276618
+angular_velocity before clip -0.4859338064222415
+angular_velocity after clip -0.4859338064222415
+Current pos: [1.15412781 0.         2.32779019]
+Remaining distncae: 0.3801648556980006
+angular_velocity before clip -0.4841608521995566
+angular_velocity after clip -0.4841608521995566
+Current pos: [1.15304541 0.         2.3370444 ]
+Remaining distncae: 0.38507313986424835
+angular_velocity before clip -0.48130366092568533
+angular_velocity after clip -0.48130366092568533
+Current pos: [1.15175517 0.         2.34627193]
+Remaining distncae: 0.39031558329094984
+angular_velocity before clip -0.4774022276317933
+angular_velocity after clip -0.4774022276317933
+total reward =  -188.37964865876435
+False: Incorrect solution execution: Stopping the simulator because we are at an invalid pose.
