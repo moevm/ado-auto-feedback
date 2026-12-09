@@ -1,0 +1,51 @@
+False: Incorrect solution execution: local variable 'linear_velocity' referenced before assignment
+time=1796818045.1937246 gym-duckietown 2019.0.0
+
+time=1796818045.27669 Registering gym environment id: Duckietown-4way-v0
+time=1796818045.2767682 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796818045.276805 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796818045.276831 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796818045.2768679 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796818045.276916 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796818045.2769444 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796818045.2769938 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796818045.2770514 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796818045.2771227 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796818045.277168 Registering gym environment id: Duckietown-small_loop-v0
+time=1796818045.277212 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796818045.2772624 Registering gym environment id: Duckietown-straight_road-v0
+time=1796818045.2773092 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796818045.2773547 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796818045.2773964 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796818045.277441 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796818045.277485 Registering gym environment id: Duckietown-udem1-v0
+time=1796818045.277528 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796818046.452065 Falling back to non-multisampled frame buffer
+time=1796818046.4539611 Falling back to non-multisampled frame buffer
+time=1796818046.4569247 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796818046.4638474 loading mesh "duckiebot.obj"
+time=1796818046.463971 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796818046.6701622 loading mesh "sign_right_T_intersect.obj"
+time=1796818046.670319 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796818046.6755214 loading texture "sign_right_T_intersect.png"
+time=1796818046.95201 loading texture "wood_osb.jpg"
+time=1796818047.005174 loading mesh "sign_left_T_intersect.obj"
+time=1796818047.00535 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796818047.00817 loading texture "sign_left_T_intersect.png"
+time=1796818047.2838798 loading texture "wood_osb.jpg"
+time=1796818047.3357575 loading texture "floor_1.png"
+time=1796818047.4005544 loading texture "curve_left_1.png"
+time=1796818047.4064445 loading texture "straight_1.png"
+time=1796818047.4121983 loading texture "3way_left_1.png"
+time=1796818047.5657752 loading texture "asphalt_1.png"
+time=1796818047.7222502 loading texture "grass_1.png"
+time=1796818047.9752858 loading texture "curve_right_1.png"
+time=1796818047.983704 road_tile_size=0.585
+time=1796818047.9840188 Starting at [0.7839 0.     1.4625] -1.5707963267948966
+time=1796818047.9842296 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+time=1796818048.1583083 using DuckietownEnv
+0.585
+0.7839 1.4625
+env.road_tile_size = 0.585
+total reward =  0
+False: Incorrect solution execution: local variable 'linear_velocity' referenced before assignment
