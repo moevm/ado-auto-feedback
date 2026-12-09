@@ -1,0 +1,106 @@
+False: Incorrect solution execution: Stopping the simulator because we are at an invalid pose.
+time=1796844319.312704 gym-duckietown 2019.0.0
+
+time=1796844319.397717 Registering gym environment id: Duckietown-4way-v0
+time=1796844319.3978138 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796844319.3978531 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796844319.3979037 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796844319.3979454 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796844319.3979912 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796844319.398022 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796844319.3980534 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796844319.3980982 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796844319.3981414 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796844319.3981905 Registering gym environment id: Duckietown-small_loop-v0
+time=1796844319.3982334 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796844319.3982818 Registering gym environment id: Duckietown-straight_road-v0
+time=1796844319.3983283 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796844319.3983788 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796844319.398422 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796844319.3984654 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796844319.3985054 Registering gym environment id: Duckietown-udem1-v0
+time=1796844319.3985467 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796844320.6397562 Falling back to non-multisampled frame buffer
+time=1796844320.6417625 Falling back to non-multisampled frame buffer
+time=1796844320.6446533 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796844320.6709428 loading mesh "duckiebot.obj"
+time=1796844320.6710966 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796844320.8785505 loading mesh "sign_right_T_intersect.obj"
+time=1796844320.8787088 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796844320.8814454 loading texture "sign_right_T_intersect.png"
+time=1796844321.1858964 loading texture "wood_osb.jpg"
+time=1796844321.2573166 loading mesh "sign_left_T_intersect.obj"
+time=1796844321.2574618 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796844321.2602367 loading texture "sign_left_T_intersect.png"
+time=1796844321.548955 loading texture "wood_osb.jpg"
+time=1796844321.616972 loading texture "floor_1.png"
+time=1796844321.7152138 loading texture "curve_left_1.png"
+time=1796844321.8127637 loading texture "straight_1.png"
+time=1796844321.828163 loading texture "3way_left_1.png"
+time=1796844321.9909918 loading texture "asphalt_1.png"
+time=1796844322.1649513 loading texture "grass_1.png"
+time=1796844322.6141481 loading texture "curve_right_1.png"
+time=1796844322.6374347 road_tile_size=0.585
+time=1796844322.6377163 Starting at [1.4274 0.     1.9188] 3.141592653589793
+time=1796844322.6379192 Pos: [1.4274 0.     1.9188] angle 3.141592653589793
+time=1796844322.8093774 using DuckietownEnv
+time=1796844322.9458563 Pos: [1.4274 0.     1.9188] angle 3.0950051856186773
+time=1796844323.1217313 Pos: [1.4274 0.     1.9188] angle 3.0484177176475615
+time=1796844323.179824 Pos: [1.4274 0.     1.9188] angle 3.0018302496764457
+time=1796844323.2241242 Pos: [1.4274 0.     1.9188] angle 2.95524278170533
+time=1796844323.2698472 Pos: [1.4274 0.     1.9188] angle 2.908655313734214
+time=1796844323.3132112 Pos: [1.4274 0.     1.9188] angle 2.8620678457630984
+time=1796844323.3581111 Pos: [1.4274 0.     1.9188] angle 2.8154803777919826
+time=1796844323.402617 Pos: [1.4274 0.     1.9188] angle 2.7688929098208668
+time=1796844323.4453912 Pos: [1.4274 0.     1.9188] angle 2.722305441849751
+time=1796844323.4875772 Pos: [1.4274 0.     1.9188] angle 2.675717973878635
+time=1796844323.5321646 Pos: [1.4274 0.     1.9188] angle 2.6291305059075194
+time=1796844323.5761278 Pos: [1.4274 0.     1.9188] angle 2.5825430379364036
+time=1796844323.624025 Pos: [1.4274 0.     1.9188] angle 2.535955569965288
+time=1796844323.668434 Pos: [1.4274 0.     1.9188] angle 2.489368101994172
+time=1796844323.7115507 Pos: [1.4274 0.     1.9188] angle 2.4427806340230562
+time=1796844323.7565742 Pos: [1.4274 0.     1.9188] angle 2.3961931660519404
+time=1796844323.8017979 Pos: [1.4274 0.     1.9188] angle 2.3496056980808246
+time=1796844323.8481174 Pos: [1.4274 0.     1.9188] angle 2.303018230109709
+time=1796844323.8921444 Pos: [1.4274 0.     1.9188] angle 2.256430762138593
+time=1796844323.9395952 Pos: [1.4274 0.     1.9188] angle 2.2098432941674773
+time=1796844323.984236 Pos: [1.4274 0.     1.9188] angle 2.1632558261963615
+time=1796844324.0306005 Pos: [1.4274 0.     1.9188] angle 2.1166683582252457
+time=1796844324.074303 Pos: [1.4274 0.     1.9188] angle 2.07008089025413
+time=1796844324.1207347 Pos: [1.4274 0.     1.9188] angle 2.023493422283014
+time=1796844324.1634903 Pos: [1.4274 0.     1.9188] angle 1.9769059543118983
+time=1796844324.2080526 Pos: [1.4274 0.     1.9188] angle 1.9303184863407825
+time=1796844324.2541213 Pos: [1.4274 0.     1.9188] angle 1.88616426051243
+time=1796844324.2974715 Pos: [1.4274 0.     1.9188] angle 1.8450389057612333
+time=1796844324.3407319 Pos: [1.42563684 0.         1.91203841] angle 1.8067168865137968
+time=1796844324.3865159 Pos: [1.42412754 0.         1.90521562] angle 1.770291710247913
+time=1796844324.4357343 Pos: [1.42286086 0.         1.89834361] angle 1.735857519392207
+time=1796844324.4831939 Pos: [1.42182506 0.         1.89143299] angle 1.703292050565217
+time=1796844324.5284135 Pos: [1.4210087 0.        1.884493 ] angle 1.672485823651778
+time=1796844324.5747151 Pos: [1.42040072 0.         1.87753163] angle 1.6433359522006075
+time=1796844324.6232479 Pos: [1.41999046 0.         1.87055578] angle 1.6157458382074785
+time=1796844324.6704028 Pos: [1.41976766 0.         1.86357141] angle 1.5896247552871883
+time=1796844324.7153897 Pos: [1.41972252 0.         1.85658362] angle 1.56488746594019
+time=1796844324.7618275 Pos: [1.41984568 0.         1.84959674] angle 1.5414538664779702
+time=1796844324.8082926 Pos: [1.42012823 0.         1.84261448] angle 1.5192486572677613
+time=1796844324.857185 Pos: [1.42056171 0.         1.83563995] angle 1.4982010361302784
+time=1796844324.9030163 Pos: [1.42113808 0.         1.82867575] angle 1.4782444129572774
+time=1796844324.9586687 Pos: [1.42184973 0.         1.82172407] angle 1.4593161438156885
+time=1796844325.0055816 [1.43120861 0.         1.74933881] corresponds to tile at (2, 2) which is not drivable: {'coords': (2, 2), 'kind': 'grass', 'angle': 0, 'drivable': False, 'texture': <gym_duckietown.graphics.Texture object at 0x73db0cac8e50>, 'color': array([1, 1, 1])}
+time=1796844325.0058901 Invalid pose. Collision free: True On drivable area: False
+time=1796844325.005924 safety_factor: 1.0
+time=1796844325.0060878 pos: [1.4195916  0.         1.83858591]
+time=1796844325.0062902 l_pos: [1.34521902 0.         1.82890506]
+time=1796844325.0064874 r_pos: [1.49396419 0.         1.84826675]
+time=1796844325.0066335 f_pos: [1.43120861 0.         1.74933881]
+time=1796844325.0066674 Stopping the simulator because we are at an invalid pose.
+time=1796844325.0068223 Pos: [1.42268947 0.         1.81478668] angle 1.4413572829790775
+0.585
+1.4273999999999998 1.9187999999999998
+env.road_tile_size = 0.585
+target:  [0.99, 0, 1.44]
+start_tile:  (2, 3)
+target_tile:  (2, 2)
+path: [(2, 3), (2, 2)]
+total reward =  -25.92721210704401
+False: Incorrect solution execution: Stopping the simulator because we are at an invalid pose.
