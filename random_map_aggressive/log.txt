@@ -1,0 +1,88 @@
+False: Incorrect solution execution: 'RandomMapAggressiveTaskSolution' object has no attribute 'step'
+time=1796830460.4666731 gym-duckietown 2019.0.0
+
+time=1796830460.550988 Registering gym environment id: Duckietown-4way-v0
+time=1796830460.551096 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796830460.5511274 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796830460.5511534 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796830460.5512035 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796830460.551297 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796830460.5513773 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796830460.5514338 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796830460.551479 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796830460.5515165 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796830460.5515673 Registering gym environment id: Duckietown-small_loop-v0
+time=1796830460.5516026 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796830460.5516365 Registering gym environment id: Duckietown-straight_road-v0
+time=1796830460.5516708 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796830460.551706 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796830460.5517406 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796830460.551775 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796830460.551881 Registering gym environment id: Duckietown-udem1-v0
+time=1796830460.5519304 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796830461.8966904 Falling back to non-multisampled frame buffer
+time=1796830461.8989263 Falling back to non-multisampled frame buffer
+time=1796830461.9020727 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1796830461.9087903 loading mesh "duckiebot_green.obj"
+time=1796830461.9089117 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot_green.mtl"
+time=1796830462.1108537 loading texture "floor_1.png"
+time=1796830462.179169 loading texture "curve_right_1.png"
+time=1796830462.1864324 loading texture "straight_1.png"
+time=1796830462.1922235 loading texture "curve_left_1.png"
+time=1796830462.199561 loading texture "4way_1.png"
+time=1796830462.3564823 loading texture "3way_left_1.png"
+time=1796830462.5132048 using user tile start: (5, 1)
+time=1796830462.513742 tile: {'coords': (5, 1), 'kind': 'curve_right', 'angle': 2, 'drivable': True, 'curves': array([[[3.3345, 0.    , 1.17  ],
+        [3.3345, 0.    , 0.9945],
+        [3.393 , 0.    , 0.9945],
+        [3.51  , 0.    , 0.9945]],
+
+       [[3.51  , 0.    , 0.7605],
+        [3.393 , 0.    , 0.7605],
+        [3.042 , 0.    , 0.8775],
+        [3.1005, 0.    , 1.17  ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x7e2d8f2f71c0>, 'color': array([1, 1, 1])}
+time=1796830462.5145054 road_tile_size=0.585
+time=1796830462.5146372 Starting at [3.33859933 0.         0.98416565] 1.5959920185919738
+time=1796830462.5147834 Pos: [3.33859933 0.         0.98416565] angle 1.5959920185919738
+time=1796830462.6528344 using DuckietownEnv
+time=1796830462.6534324 Target tile: (0, 7)
+time=1796830462.6534896 0 8 0 7
+time=1796830462.6535153 Placing an aggressive duckie on (0.25, 8.0) with 270 angle
+time=1796830462.65374 loading mesh "duckiebot.obj"
+time=1796830462.653918 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796830462.848018 2 7 1 7
+time=1796830462.8480988 Placing an aggressive duckie on (2.0, 7.75) with 0 angle
+time=1796830462.849026 4 8 4 9
+time=1796830462.8490837 Placing an aggressive duckie on (4.75, 9.0) with 90 angle
+time=1796830462.8501918 3 5 3 6
+time=1796830462.8502474 Placing an aggressive duckie on (3.25, 6.0) with 90 angle
+time=1796830462.8517687 6 9 5 9
+time=1796830462.851851 Placing an aggressive duckie on (6.0, 9.25) with 0 angle
+time=1796830462.853405 4 9 3 9
+time=1796830462.853439 Placing an aggressive duckie on (4.0, 9.75) with 0 angle
+time=1796830462.85494 5 6 4 6
+time=1796830462.8549879 Placing an aggressive duckie on (5.0, 6.75) with 0 angle
+time=1796830462.8568358 7 9 6 9
+time=1796830462.856884 Placing an aggressive duckie on (7.0, 9.75) with 0 angle
+time=1796830462.8587382 7 7 7 8
+time=1796830462.858786 Placing an aggressive duckie on (7.25, 8.0) with 90 angle
+time=1796830462.8608627 2 6 2 7
+time=1796830462.860911 Placing an aggressive duckie on (2.25, 7.0) with 90 angle
+time=1796830462.863227 7 5 7 4
+time=1796830462.863261 Placing an aggressive duckie on (7.25, 5.0) with 270 angle
+time=1796830462.8657506 4 6 3 6
+time=1796830462.8657846 Placing an aggressive duckie on (4.0, 6.25) with 0 angle
+time=1796830462.8685513 3 4 3 5
+time=1796830462.8685856 Placing an aggressive duckie on (3.25, 5.0) with 90 angle
+time=1796830462.8715413 1 9 0 9
+time=1796830462.8715754 Placing an aggressive duckie on (1.0, 9.75) with 0 angle
+time=1796830462.8748682 3 9 2 9
+time=1796830462.8749025 Placing an aggressive duckie on (3.0, 9.75) with 0 angle
+time=1796830462.878408 7 3 7 4
+time=1796830462.8784428 Placing an aggressive duckie on (7.75, 4.0) with 90 angle
+time=1796830463.0800717 Pos: [3.33859933 0.         0.98416565] angle 1.5959920185919738
+0.585
+3.338599329817748 0.9841656513871644
+amount: 0
+total reward =  -0.4961089109224638
+False: Incorrect solution execution: 'RandomMapAggressiveTaskSolution' object has no attribute 'step'
