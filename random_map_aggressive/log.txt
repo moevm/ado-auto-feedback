@@ -1,0 +1,107 @@
+False: Incorrect solution execution: name 'deque' is not defined
+time=1796881357.3705826 gym-duckietown 2019.0.0
+
+time=1796881357.4540534 Registering gym environment id: Duckietown-4way-v0
+time=1796881357.4541552 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796881357.4541857 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796881357.4542208 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796881357.4542453 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796881357.454329 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796881357.4543774 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796881357.454439 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796881357.4544802 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796881357.4545538 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796881357.4546008 Registering gym environment id: Duckietown-small_loop-v0
+time=1796881357.454648 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796881357.4546945 Registering gym environment id: Duckietown-straight_road-v0
+time=1796881357.4547412 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796881357.4547868 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796881357.4548469 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796881357.454892 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796881357.4549358 Registering gym environment id: Duckietown-udem1-v0
+time=1796881357.4549751 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796881358.785104 Falling back to non-multisampled frame buffer
+time=1796881358.7874599 Falling back to non-multisampled frame buffer
+time=1796881358.79039 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1796881358.7965238 loading mesh "duckiebot_green.obj"
+time=1796881358.7967296 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot_green.mtl"
+time=1796881358.9949157 loading texture "floor_1.png"
+time=1796881359.0626318 loading texture "curve_right_1.png"
+time=1796881359.0688283 loading texture "curve_left_1.png"
+time=1796881359.074892 loading texture "straight_1.png"
+time=1796881359.080375 loading texture "3way_left_1.png"
+time=1796881359.2343817 loading texture "4way_1.png"
+time=1796881359.3948836 using user tile start: (5, 7)
+time=1796881359.3956988 tile: {'coords': (5, 7), 'kind': '3way_left', 'angle': 0, 'drivable': True, 'curves': array([[[3.1005 , 0.     , 4.095  ],
+        [3.1005 , 0.     , 4.24125],
+        [3.1005 , 0.     , 4.53375],
+        [3.1005 , 0.     , 4.68   ]],
+
+       [[3.1005 , 0.     , 4.095  ],
+        [3.1005 , 0.     , 4.3875 ],
+        [3.2175 , 0.     , 4.5045 ],
+        [3.51   , 0.     , 4.5045 ]],
+
+       [[3.3345 , 0.     , 4.68   ],
+        [3.3345 , 0.     , 4.53375],
+        [3.3345 , 0.     , 4.24125],
+        [3.3345 , 0.     , 4.095  ]],
+
+       [[3.51   , 0.     , 4.2705 ],
+        [3.393  , 0.     , 4.2705 ],
+        [3.3345 , 0.     , 4.2705 ],
+        [3.3345 , 0.     , 4.095  ]],
+
+       [[3.3345 , 0.     , 4.68   ],
+        [3.3345 , 0.     , 4.5045 ],
+        [3.393  , 0.     , 4.5045 ],
+        [3.51   , 0.     , 4.5045 ]],
+
+       [[3.51   , 0.     , 4.2705 ],
+        [3.393  , 0.     , 4.2705 ],
+        [3.1005 , 0.     , 4.3875 ],
+        [3.1005 , 0.     , 4.68   ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x77c2329d9040>, 'color': array([1, 1, 1])}
+time=1796881359.396523 road_tile_size=0.585
+time=1796881359.3967242 Starting at [3.35908921 0.         4.48955423] 3.7118061680045358
+time=1796881359.3969173 Pos: [3.35908921 0.         4.48955423] angle 3.7118061680045358
+time=1796881359.5440426 using DuckietownEnv
+time=1796881359.544595 Target tile: (7, 1)
+time=1796881359.5446386 1 3 1 2
+time=1796881359.544664 Placing an aggressive duckie on (1.25, 3.0) with 270 angle
+time=1796881359.5448463 loading mesh "duckiebot.obj"
+time=1796881359.5449488 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796881359.7497654 1 4 2 4
+time=1796881359.7498312 Placing an aggressive duckie on (2.0, 4.25) with 180 angle
+time=1796881359.7505052 3 1 4 1
+time=1796881359.7505395 Placing an aggressive duckie on (4.0, 1.25) with 180 angle
+time=1796881359.7513444 7 4 7 3
+time=1796881359.7513776 Placing an aggressive duckie on (7.25, 4.0) with 270 angle
+time=1796881359.7525475 6 1 7 1
+time=1796881359.7525964 Placing an aggressive duckie on (7.0, 1.75) with -180 angle
+time=1796881359.7539654 1 2 2 2
+time=1796881359.7539995 Placing an aggressive duckie on (2.0, 2.25) with 180 angle
+time=1796881359.7555873 4 0 5 0
+time=1796881359.7556353 Placing an aggressive duckie on (5.0, 0.25) with 180 angle
+time=1796881359.7573328 3 4 4 4
+time=1796881359.7573671 Placing an aggressive duckie on (4.0, 4.25) with 180 angle
+time=1796881359.759322 3 8 3 7
+time=1796881359.7593553 Placing an aggressive duckie on (3.25, 8.0) with 270 angle
+time=1796881359.761611 3 5 3 4
+time=1796881359.7616587 Placing an aggressive duckie on (3.75, 5.0) with -90 angle
+time=1796881359.7639997 5 3 5 2
+time=1796881359.7640476 Placing an aggressive duckie on (5.75, 3.0) with -90 angle
+time=1796881359.7665985 2 1 3 1
+time=1796881359.766634 Placing an aggressive duckie on (3.0, 1.75) with -180 angle
+time=1796881359.7693515 3 9 4 9
+time=1796881359.7693858 Placing an aggressive duckie on (4.0, 9.25) with 180 angle
+time=1796881359.772344 7 3 7 2
+time=1796881359.772378 Placing an aggressive duckie on (7.25, 3.0) with 270 angle
+time=1796881359.7755518 2 4 3 4
+time=1796881359.775586 Placing an aggressive duckie on (3.0, 4.75) with -180 angle
+time=1796881359.7791328 7 2 7 1
+time=1796881359.7791672 Placing an aggressive duckie on (7.75, 2.0) with -90 angle
+time=1796881359.9880233 Pos: [3.35908921 0.         4.48955423] angle 3.7118061680045358
+0.585
+3.359089206207244 4.489554227001391
+total reward =  -1.577999115802045
+False: Incorrect solution execution: name 'deque' is not defined
