@@ -1,0 +1,46 @@
+False: Incorrect solution execution: index 2 is out of bounds for axis 0 with size 1
+time=1796878657.4678812 gym-duckietown 2019.0.0
+
+time=1796878661.1368463 Registering gym environment id: Duckietown-4way-v0
+time=1796878661.1372058 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796878661.1373596 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796878661.1375506 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796878661.1378238 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796878661.137967 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796878661.138077 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796878661.1381843 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796878661.1382892 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796878661.1383922 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796878661.1384952 Registering gym environment id: Duckietown-small_loop-v0
+time=1796878661.1385944 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796878661.1386929 Registering gym environment id: Duckietown-straight_road-v0
+time=1796878661.1388142 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796878661.1389232 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796878661.1390247 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796878661.1391227 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796878661.1392207 Registering gym environment id: Duckietown-udem1-v0
+time=1796878661.139318 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796878671.4087002 Falling back to non-multisampled frame buffer
+time=1796878671.411773 Falling back to non-multisampled frame buffer
+time=1796878671.4158568 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_10_tiles_no_start_tile.yaml"
+time=1796878671.4287176 loading mesh "duckiebot.obj"
+time=1796878671.4288924 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796878671.7786987 loading texture "straight_1.png"
+time=1796878671.9814498 using user tile start: [4, 0]
+time=1796878671.982235 tile: {'coords': (4, 0), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[2.34   , 0.     , 0.4095 ],
+        [2.48625, 0.     , 0.4095 ],
+        [2.77875, 0.     , 0.4095 ],
+        [2.925  , 0.     , 0.4095 ]],
+
+       [[2.925  , 0.     , 0.1755 ],
+        [2.77875, 0.     , 0.1755 ],
+        [2.48625, 0.     , 0.1755 ],
+        [2.34   , 0.     , 0.1755 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x778f556a99d0>, 'color': array([1, 1, 1])}
+time=1796878671.9835424 road_tile_size=0.585
+time=1796878671.9838367 Starting at [2.47032406 0.         0.36041686] 0.6598220048971946
+time=1796878671.9841173 Pos: [2.47032406 0.         0.36041686] angle 0.6598220048971946
+time=1796878672.1470404 using DuckietownEnv
+0.585
+2.4703240597993825 0.36041685735704304
+total reward =  0
+False: Incorrect solution execution: index 2 is out of bounds for axis 0 with size 1
