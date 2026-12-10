@@ -1,0 +1,52 @@
+False: Incorrect solution execution: 'builtin_function_or_method' object is not subscriptable
+time=1796929443.3130093 gym-duckietown 2019.0.0
+
+time=1796929444.2369213 Registering gym environment id: Duckietown-4way-v0
+time=1796929444.2371006 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796929444.2371762 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796929444.2372408 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796929444.237356 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796929444.2374818 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796929444.2375984 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796929444.2377133 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796929444.237834 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796929444.2379615 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796929444.238053 Registering gym environment id: Duckietown-small_loop-v0
+time=1796929444.238138 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796929444.2382212 Registering gym environment id: Duckietown-straight_road-v0
+time=1796929444.2383037 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796929444.238391 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796929444.2384753 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796929444.2385595 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796929444.2386506 Registering gym environment id: Duckietown-udem1-v0
+time=1796929444.2387335 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796929447.8276064 Falling back to non-multisampled frame buffer
+time=1796929447.831863 Falling back to non-multisampled frame buffer
+time=1796929447.8367636 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1796929447.8490207 loading mesh "duckiebot.obj"
+time=1796929447.8492317 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796929448.1340628 loading texture "floor_1.png"
+time=1796929448.2342517 loading texture "curve_right_1.png"
+time=1796929448.2404315 loading texture "straight_1.png"
+time=1796929448.2587593 loading texture "curve_left_1.png"
+time=1796929448.2658334 loading texture "4way_1.png"
+time=1796929448.453152 using user tile start: (5, 6)
+time=1796929448.4537506 tile: {'coords': (5, 6), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[2.925  , 0.     , 3.9195 ],
+        [3.07125, 0.     , 3.9195 ],
+        [3.36375, 0.     , 3.9195 ],
+        [3.51   , 0.     , 3.9195 ]],
+
+       [[3.51   , 0.     , 3.6855 ],
+        [3.36375, 0.     , 3.6855 ],
+        [3.07125, 0.     , 3.6855 ],
+        [2.925  , 0.     , 3.6855 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x7e49543f2130>, 'color': array([1, 1, 1])}
+time=1796929448.4549403 road_tile_size=0.585
+time=1796929448.455123 Starting at [3.20951936 0.         3.82137717] 5.420343901410762
+time=1796929448.455381 Pos: [3.20951936 0.         3.82137717] angle 5.420343901410762
+time=1796929448.5847619 using DuckietownEnv
+time=1796929448.5856917 Target tile: (6, 2)
+time=1796929448.759291 Pos: [3.20951936 0.         3.82137717] angle 5.420343901410762
+0.585
+3.2095193556401513 3.821377169068676
+total reward =  -0.9812283093132379
+False: Incorrect solution execution: 'builtin_function_or_method' object is not subscriptable
