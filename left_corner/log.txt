@@ -1,0 +1,60 @@
+False: Incorrect solution execution: tuple index out of range
+time=1796980987.3265872 gym-duckietown 2019.0.0
+
+time=1796980987.4090369 Registering gym environment id: Duckietown-4way-v0
+time=1796980987.4091377 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796980987.4091692 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796980987.4091942 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796980987.4092174 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796980987.4092636 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796980987.409299 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796980987.4093666 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796980987.4094129 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796980987.409458 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796980987.4094975 Registering gym environment id: Duckietown-small_loop-v0
+time=1796980987.4095483 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796980987.4095874 Registering gym environment id: Duckietown-straight_road-v0
+time=1796980987.4096253 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796980987.409663 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796980987.4096985 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796980987.4097338 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796980987.4097693 Registering gym environment id: Duckietown-udem1-v0
+time=1796980987.409843 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796980988.6283765 Falling back to non-multisampled frame buffer
+time=1796980988.630811 Falling back to non-multisampled frame buffer
+time=1796980988.6336684 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796980988.6401737 loading mesh "duckiebot.obj"
+time=1796980988.6402924 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796980988.841069 loading mesh "sign_right_T_intersect.obj"
+time=1796980988.8412902 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796980988.8447711 loading texture "sign_right_T_intersect.png"
+time=1796980989.1290452 loading texture "wood_osb.jpg"
+time=1796980989.1815932 loading mesh "sign_left_T_intersect.obj"
+time=1796980989.1817446 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796980989.1845765 loading texture "sign_left_T_intersect.png"
+time=1796980989.4597173 loading texture "wood_osb.jpg"
+time=1796980989.5159426 loading texture "floor_1.png"
+time=1796980989.5833497 loading texture "curve_left_1.png"
+time=1796980989.5905814 loading texture "straight_1.png"
+time=1796980989.5962186 loading texture "3way_left_1.png"
+time=1796980989.7563136 loading texture "asphalt_1.png"
+time=1796980989.9197178 loading texture "grass_1.png"
+time=1796980990.1996791 loading texture "curve_right_1.png"
+time=1796980990.2078147 road_tile_size=0.585
+time=1796980990.2081006 Starting at [0.7839 0.     1.4625] -1.5707963267948966
+time=1796980990.2083154 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+time=1796980990.3878617 using DuckietownEnv
+time=1796980990.5328481 Pos: [0.7839 0.     1.5025] angle -1.5707963267948966
+time=1796980990.7207093 Pos: [0.7839 0.     1.5425] angle -1.5707963267948966
+time=1796980990.7929204 Pos: [0.7839 0.     1.5825] angle -1.5707963267948966
+time=1796980990.851663 Pos: [0.7839 0.     1.6225] angle -1.5707963267948966
+time=1796980990.9224672 Pos: [0.7839 0.     1.6625] angle -1.5707963267948966
+0.585
+0.7839 1.4625
+env.road_tile_size = 0.585
+(512, 32)
+(523, 30)
+(534, 27)
+(547, 25)
+total reward =  4.830000000000001
+False: Incorrect solution execution: tuple index out of range
