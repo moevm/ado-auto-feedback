@@ -1,0 +1,57 @@
+False: Non-zero return code, probably a syntax error occurred\ntime=1796977197.2184868 gym-duckietown 2019.0.0
+
+time=1796977197.3014927 Registering gym environment id: Duckietown-4way-v0
+time=1796977197.301583 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796977197.301613 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796977197.3016376 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796977197.30166 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796977197.3017092 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796977197.3017848 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796977197.3018486 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796977197.3019116 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796977197.3019872 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796977197.3020258 Registering gym environment id: Duckietown-small_loop-v0
+time=1796977197.3020582 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796977197.302081 Registering gym environment id: Duckietown-straight_road-v0
+time=1796977197.3021028 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796977197.302125 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796977197.3021462 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796977197.3021672 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796977197.3021886 Registering gym environment id: Duckietown-udem1-v0
+time=1796977197.3022099 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796977198.610316 Falling back to non-multisampled frame buffer
+time=1796977198.612583 Falling back to non-multisampled frame buffer
+time=1796977198.6153772 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_10_tiles_no_start_tile.yaml"
+time=1796977198.6347017 loading mesh "duckiebot.obj"
+time=1796977198.6348815 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796977198.8413131 loading texture "straight_1.png"
+time=1796977198.8532014 using user tile start: [8, 0]
+time=1796977198.853857 tile: {'coords': (8, 0), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[4.68   , 0.     , 0.4095 ],
+        [4.82625, 0.     , 0.4095 ],
+        [5.11875, 0.     , 0.4095 ],
+        [5.265  , 0.     , 0.4095 ]],
+
+       [[5.265  , 0.     , 0.1755 ],
+        [5.11875, 0.     , 0.1755 ],
+        [4.82625, 0.     , 0.1755 ],
+        [4.68   , 0.     , 0.1755 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x79fe003d09d0>, 'color': array([1, 1, 1])}
+time=1796977198.854961 road_tile_size=0.585
+time=1796977198.8551872 Starting at [4.75265039 0.         0.26785583] 0.7079383609845888
+time=1796977198.8554153 Pos: [4.75265039 0.         0.26785583] angle 0.7079383609845888
+time=1796977198.95736 using DuckietownEnv
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/roundtrip/checker.py", line 26, in <module>
+    verdict = SolutionEvaluator(
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 52, in evaluate_solution
+    verdict = self.run_solution(generated_task)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 62, in run_solution
+    solution = self.solution_class(generated_task_copy)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/roundtrip/solutions/solution.py", line 11, in __init__
+    self.target_coords = generated_task.generate_target_coordinates()
+AttributeError: 'dict' object has no attribute 'generate_target_coordinates'
+0.585
+4.752650389470471 0.26785582608731057
