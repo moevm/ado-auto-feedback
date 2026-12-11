@@ -1,0 +1,62 @@
+False: Non-zero return code, probably a syntax error occurred\ntime=1796969690.139456 gym-duckietown 2019.0.0
+
+time=1796969690.2216492 Registering gym environment id: Duckietown-4way-v0
+time=1796969690.221739 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796969690.2217827 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796969690.2218413 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796969690.2218728 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796969690.221935 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796969690.2219756 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796969690.2220416 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796969690.2220984 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796969690.22216 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796969690.2222078 Registering gym environment id: Duckietown-small_loop-v0
+time=1796969690.222247 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796969690.2222908 Registering gym environment id: Duckietown-straight_road-v0
+time=1796969690.2223344 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796969690.2223852 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796969690.2224314 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796969690.2224712 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796969690.2225158 Registering gym environment id: Duckietown-udem1-v0
+time=1796969690.2225604 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796969691.3910074 Falling back to non-multisampled frame buffer
+time=1796969691.393025 Falling back to non-multisampled frame buffer
+time=1796969691.3958552 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796969691.4018836 loading mesh "duckiebot.obj"
+time=1796969691.402017 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796969691.5997407 loading mesh "sign_right_T_intersect.obj"
+time=1796969691.5999346 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796969691.6027234 loading texture "sign_right_T_intersect.png"
+time=1796969691.874586 loading texture "wood_osb.jpg"
+time=1796969691.925851 loading mesh "sign_left_T_intersect.obj"
+time=1796969691.9259892 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796969691.9288821 loading texture "sign_left_T_intersect.png"
+time=1796969692.2205276 loading texture "wood_osb.jpg"
+time=1796969692.2729561 loading texture "floor_1.png"
+time=1796969692.3372953 loading texture "curve_left_1.png"
+time=1796969692.3432677 loading texture "straight_1.png"
+time=1796969692.3488245 loading texture "3way_left_1.png"
+time=1796969692.5006425 loading texture "asphalt_1.png"
+time=1796969692.6549065 loading texture "grass_1.png"
+time=1796969692.9034948 loading texture "curve_right_1.png"
+time=1796969692.911706 road_tile_size=0.585
+time=1796969692.9119785 Starting at [1.4274 0.     1.9188] 3.141592653589793
+time=1796969692.9121747 Pos: [1.4274 0.     1.9188] angle 3.141592653589793
+time=1796969693.0818222 using DuckietownEnv
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/right_corner/checker.py", line 5, in <module>
+    verdict = SolutionEvaluator(
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 52, in evaluate_solution
+    verdict = self.run_solution(generated_task)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 62, in run_solution
+    solution = self.solution_class(generated_task_copy)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/right_corner/solutions/solution.py", line 3, in __init__
+    super().__init__(generated_task)
+TypeError: object.__init__() takes exactly one argument (the instance to initialize)
+0.585
+1.4273999999999998 1.9187999999999998
+env.road_tile_size = 0.585
