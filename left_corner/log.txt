@@ -1,0 +1,61 @@
+False: Incorrect solution execution: local variable 'ang_buff' referenced before assignment
+time=1796986168.2381258 gym-duckietown 2019.0.0
+
+time=1796986169.4477868 Registering gym environment id: Duckietown-4way-v0
+time=1796986169.4481645 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796986169.448335 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796986169.4485652 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796986169.4488661 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796986169.449137 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796986169.44938 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796986169.4495556 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796986169.4496772 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796986169.4500263 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796986169.4502811 Registering gym environment id: Duckietown-small_loop-v0
+time=1796986169.4505138 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796986169.450738 Registering gym environment id: Duckietown-straight_road-v0
+time=1796986169.4509835 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796986169.4512093 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796986169.4514437 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796986169.4516957 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796986169.4519684 Registering gym environment id: Duckietown-udem1-v0
+time=1796986169.45221 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796986175.9629042 Falling back to non-multisampled frame buffer
+time=1796986175.9657884 Falling back to non-multisampled frame buffer
+time=1796986175.9693975 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796986176.0385444 loading mesh "duckiebot.obj"
+time=1796986176.038829 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796986176.4185092 loading mesh "sign_right_T_intersect.obj"
+time=1796986176.4188304 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796986176.4610248 loading texture "sign_right_T_intersect.png"
+time=1796986176.8913357 loading texture "wood_osb.jpg"
+time=1796986176.962728 loading mesh "sign_left_T_intersect.obj"
+time=1796986176.9628868 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796986177.010751 loading texture "sign_left_T_intersect.png"
+time=1796986177.306159 loading texture "wood_osb.jpg"
+time=1796986177.3716288 loading texture "floor_1.png"
+time=1796986177.5054688 loading texture "curve_left_1.png"
+time=1796986177.54014 loading texture "straight_1.png"
+time=1796986177.573532 loading texture "3way_left_1.png"
+time=1796986177.7371325 loading texture "asphalt_1.png"
+time=1796986178.0296898 loading texture "grass_1.png"
+time=1796986178.338982 loading texture "curve_right_1.png"
+time=1796986178.4389722 road_tile_size=0.585
+time=1796986178.4395308 Starting at [0.7839 0.     1.4625] -1.5707963267948966
+time=1796986178.439942 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+time=1796986178.6226833 using DuckietownEnv
+time=1796986179.1447647 Pos: [0.7839     0.         1.47647624] angle -1.5707963267948966
+time=1796986179.5532742 Pos: [0.7839     0.         1.49045248] angle -1.5707963267948966
+time=1796986179.6256855 Pos: [0.7839     0.         1.50442872] angle -1.5707963267948966
+time=1796986179.6750998 Pos: [0.7839     0.         1.51840496] angle -1.5707963267948966
+time=1796986179.7202878 Pos: [0.7839    0.        1.5323812] angle -1.5707963267948966
+time=1796986179.7676654 Pos: [0.7839     0.         1.54635744] angle -1.5707963267948966
+time=1796986179.8127282 Pos: [0.7839     0.         1.56033368] angle -1.5707963267948966
+time=1796986179.861318 Pos: [0.7839     0.         1.57430992] angle -1.5707963267948966
+time=1796986179.9052336 Pos: [0.7839     0.         1.58828616] angle -1.5707963267948966
+time=1796986179.9497755 Pos: [0.7839    0.        1.6022624] angle -1.5707963267948966
+0.585
+0.7839 1.4625
+env.road_tile_size = 0.585
+total reward =  1.8528721174004392
+False: Incorrect solution execution: local variable 'ang_buff' referenced before assignment
