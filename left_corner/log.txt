@@ -1,0 +1,72 @@
+False: Incorrect solution execution: tuple index out of range
+time=1796982226.633959 gym-duckietown 2019.0.0
+
+time=1796982226.7158215 Registering gym environment id: Duckietown-4way-v0
+time=1796982226.7159317 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796982226.7159643 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796982226.7159889 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796982226.7160215 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796982226.7160852 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796982226.7161272 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796982226.716174 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796982226.716215 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796982226.7162526 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796982226.7162907 Registering gym environment id: Duckietown-small_loop-v0
+time=1796982226.7163274 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796982226.7163637 Registering gym environment id: Duckietown-straight_road-v0
+time=1796982226.7164016 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796982226.7164392 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796982226.7164752 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796982226.7165112 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796982226.7165465 Registering gym environment id: Duckietown-udem1-v0
+time=1796982226.716582 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796982227.903869 Falling back to non-multisampled frame buffer
+time=1796982227.9057705 Falling back to non-multisampled frame buffer
+time=1796982227.9090624 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796982227.9151998 loading mesh "duckiebot.obj"
+time=1796982227.9153135 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796982228.125048 loading mesh "sign_right_T_intersect.obj"
+time=1796982228.1251884 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796982228.127958 loading texture "sign_right_T_intersect.png"
+time=1796982228.4044101 loading texture "wood_osb.jpg"
+time=1796982228.455782 loading mesh "sign_left_T_intersect.obj"
+time=1796982228.4559436 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796982228.4586785 loading texture "sign_left_T_intersect.png"
+time=1796982228.7313788 loading texture "wood_osb.jpg"
+time=1796982228.78439 loading texture "floor_1.png"
+time=1796982228.8483193 loading texture "curve_left_1.png"
+time=1796982228.854173 loading texture "straight_1.png"
+time=1796982228.86 loading texture "3way_left_1.png"
+time=1796982229.0190103 loading texture "asphalt_1.png"
+time=1796982229.172536 loading texture "grass_1.png"
+time=1796982229.4479175 loading texture "curve_right_1.png"
+time=1796982229.4572616 road_tile_size=0.585
+time=1796982229.457525 Starting at [0.7839 0.     1.4625] -1.5707963267948966
+time=1796982229.4577801 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+time=1796982229.6328185 using DuckietownEnv
+time=1796982229.7709677 Pos: [0.7839 0.     1.5025] angle -1.5707963267948966
+time=1796982229.9453738 Pos: [0.7839 0.     1.5425] angle -1.5707963267948966
+time=1796982230.008493 Pos: [0.7839 0.     1.5825] angle -1.5707963267948966
+time=1796982230.057451 Pos: [0.7839 0.     1.6225] angle -1.5707963267948966
+time=1796982230.1053455 Pos: [0.7839 0.     1.6625] angle -1.5707963267948966
+0.585
+0.7839 1.4625
+env.road_tile_size = 0.585
+[[528.  50.]
+ [495.  50.]
+ [497.  14.]
+ [535.  10.]]
+[[540.  49.]
+ [504.  49.]
+ [507.  11.]
+ [547.   7.]]
+[[552.  48.]
+ [514.  47.]
+ [517.   8.]
+ [560.   3.]]
+[[566.  46.]
+ [526.  46.]
+ [529.   4.]
+ [570.   4.]]
+total reward =  4.830000000000001
+False: Incorrect solution execution: tuple index out of range
