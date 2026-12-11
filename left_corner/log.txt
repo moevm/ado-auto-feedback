@@ -1,0 +1,61 @@
+False: Incorrect solution execution: name 'np' is not defined
+time=1796984285.330016 gym-duckietown 2019.0.0
+
+time=1796984286.852199 Registering gym environment id: Duckietown-4way-v0
+time=1796984286.852299 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1796984286.8523421 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1796984286.8523798 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1796984286.8524446 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1796984286.8524868 Registering gym environment id: Duckietown-loop_empty-v0
+time=1796984286.852559 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1796984286.8526354 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1796984286.8526804 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1796984286.852728 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1796984286.8527677 Registering gym environment id: Duckietown-small_loop-v0
+time=1796984286.8528116 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1796984286.8528478 Registering gym environment id: Duckietown-straight_road-v0
+time=1796984286.8528848 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1796984286.8529222 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1796984286.8529625 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1796984286.853001 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1796984286.8530445 Registering gym environment id: Duckietown-udem1-v0
+time=1796984286.8530796 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1796984296.613403 Falling back to non-multisampled frame buffer
+time=1796984296.6174698 Falling back to non-multisampled frame buffer
+time=1796984296.6224072 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1796984296.649193 loading mesh "duckiebot.obj"
+time=1796984296.6493447 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1796984297.0284543 loading mesh "sign_right_T_intersect.obj"
+time=1796984297.0286753 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1796984297.0519443 loading texture "sign_right_T_intersect.png"
+time=1796984297.5044389 loading texture "wood_osb.jpg"
+time=1796984297.6109576 loading mesh "sign_left_T_intersect.obj"
+time=1796984297.6110911 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1796984297.6219344 loading texture "sign_left_T_intersect.png"
+time=1796984297.934391 loading texture "wood_osb.jpg"
+time=1796984298.0114899 loading texture "floor_1.png"
+time=1796984298.1073425 loading texture "curve_left_1.png"
+time=1796984298.2019901 loading texture "straight_1.png"
+time=1796984298.2195394 loading texture "3way_left_1.png"
+time=1796984298.4139776 loading texture "asphalt_1.png"
+time=1796984298.6296968 loading texture "grass_1.png"
+time=1796984298.92362 loading texture "curve_right_1.png"
+time=1796984298.9437776 road_tile_size=0.585
+time=1796984298.9440517 Starting at [0.7839 0.     1.4625] -1.5707963267948966
+time=1796984298.9442647 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+time=1796984299.1304505 using DuckietownEnv
+time=1796984299.7355204 Pos: [0.7839     0.         1.47647624] angle -1.5707963267948966
+time=1796984300.4745805 Pos: [0.7839     0.         1.49045248] angle -1.5707963267948966
+time=1796984300.5563128 Pos: [0.7839     0.         1.50442872] angle -1.5707963267948966
+time=1796984300.6117373 Pos: [0.7839     0.         1.51840496] angle -1.5707963267948966
+time=1796984300.659146 Pos: [0.7839    0.        1.5323812] angle -1.5707963267948966
+time=1796984300.7080896 Pos: [0.7839     0.         1.54635744] angle -1.5707963267948966
+time=1796984300.7594204 Pos: [0.7839     0.         1.56033368] angle -1.5707963267948966
+time=1796984300.8106608 Pos: [0.7839     0.         1.57430992] angle -1.5707963267948966
+time=1796984300.8609405 Pos: [0.7839     0.         1.58828616] angle -1.5707963267948966
+time=1796984300.906756 Pos: [0.7839    0.        1.6022624] angle -1.5707963267948966
+0.585
+0.7839 1.4625
+env.road_tile_size = 0.585
+total reward =  1.8528721174004392
+False: Incorrect solution execution: name 'np' is not defined
