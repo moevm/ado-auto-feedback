@@ -1,0 +1,51 @@
+False: Incorrect solution execution: too many values to unpack (expected 2)
+time=1797088405.0294957 gym-duckietown 2019.0.0
+
+time=1797088406.834272 Registering gym environment id: Duckietown-4way-v0
+time=1797088406.8346155 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797088406.834771 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797088406.835041 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797088406.835229 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797088406.835465 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797088406.8356788 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797088406.8359485 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797088406.8361301 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797088406.836303 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797088406.836472 Registering gym environment id: Duckietown-small_loop-v0
+time=1797088406.8366377 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797088406.8369424 Registering gym environment id: Duckietown-straight_road-v0
+time=1797088406.8371758 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797088406.8374119 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797088406.8376544 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797088406.8379292 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797088406.838147 Registering gym environment id: Duckietown-udem1-v0
+time=1797088406.8383384 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797088414.9609768 Falling back to non-multisampled frame buffer
+time=1797088414.9629416 Falling back to non-multisampled frame buffer
+time=1797088414.9656806 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1797088414.9862568 loading mesh "duckiebot.obj"
+time=1797088414.9863834 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797088415.2126963 loading mesh "sign_right_T_intersect.obj"
+time=1797088415.2129216 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1797088415.2493422 loading texture "sign_right_T_intersect.png"
+time=1797088415.8399339 loading texture "wood_osb.jpg"
+time=1797088415.9055119 loading mesh "sign_left_T_intersect.obj"
+time=1797088415.9056506 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1797088415.9292686 loading texture "sign_left_T_intersect.png"
+time=1797088416.2552323 loading texture "wood_osb.jpg"
+time=1797088416.306977 loading texture "floor_1.png"
+time=1797088416.417338 loading texture "curve_left_1.png"
+time=1797088416.4274943 loading texture "straight_1.png"
+time=1797088416.4461095 loading texture "3way_left_1.png"
+time=1797088416.6087275 loading texture "asphalt_1.png"
+time=1797088416.873541 loading texture "grass_1.png"
+time=1797088417.1602716 loading texture "curve_right_1.png"
+time=1797088417.2032595 road_tile_size=0.585
+time=1797088417.2036085 Starting at [0.7839 0.     1.4625] -1.5707963267948966
+time=1797088417.2038784 Pos: [0.7839 0.     1.4625] angle -1.5707963267948966
+time=1797088417.7712417 using DuckietownEnv
+0.585
+0.7839 1.4625
+env.road_tile_size = 0.585
+total reward =  0
+False: Incorrect solution execution: too many values to unpack (expected 2)
