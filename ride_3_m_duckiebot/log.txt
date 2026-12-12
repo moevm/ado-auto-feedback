@@ -1,0 +1,410 @@
+False: Incorrect solution execution: Stopping the simulator because we are at an invalid pose.
+time=1797066657.9375107 gym-duckietown 2019.0.0
+
+time=1797066659.228599 Registering gym environment id: Duckietown-4way-v0
+time=1797066659.2288313 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797066659.2289295 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797066659.2290602 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797066659.2291574 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797066659.2292285 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797066659.2292964 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797066659.2293618 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797066659.2294254 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797066659.2294912 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797066659.2295551 Registering gym environment id: Duckietown-small_loop-v0
+time=1797066659.229617 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797066659.229678 Registering gym environment id: Duckietown-straight_road-v0
+time=1797066659.2297392 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797066659.2298203 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797066659.229926 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797066659.229998 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797066659.2300618 Registering gym environment id: Duckietown-udem1-v0
+time=1797066659.2301233 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797066665.3153427 Falling back to non-multisampled frame buffer
+time=1797066665.317576 Falling back to non-multisampled frame buffer
+time=1797066665.320555 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_with_side_floor.yaml"
+time=1797066665.336764 loading mesh "duckiebot.obj"
+time=1797066665.3368924 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797066665.5768654 loading texture "floor_1.png"
+time=1797066666.1357198 loading texture "straight_1.png"
+time=1797066666.1489973 road_tile_size=0.585
+time=1797066666.1493359 Starting at [0.2925 0.     0.8775] 0
+time=1797066666.1495507 Pos: [0.2925 0.     0.8775] angle 0
+time=1797066666.2729306 using DuckietownEnv
+time=1797066666.572497 Pos: [0.2925 0.     0.8775] angle 0
+0.585
+0.2925 0.8775
+Red area: 91.188% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066666.9763477 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 93.378% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.0541985 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 85.217% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.138243 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 80.776% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.21349 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 78.743% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.2888982 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 72.196% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.356736 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 70.861% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.4338598 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 69.471% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.5017123 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 67.769% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.5683548 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 65.983% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.6369777 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 64.174% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.7091503 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 62.416% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.829302 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 60.658% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.9058747 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 58.947% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066667.9682827 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 57.301% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.0344162 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 55.706% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.2195344 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 54.236% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.2970357 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 52.651% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.3653035 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 51.163% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.4332576 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 50.126% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.5004115 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 49.377% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.5669641 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 48.172% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.637769 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 46.912% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.7188225 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 45.471% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.7973957 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 44.173% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.8685446 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 42.787% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066668.935198 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 41.588% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.0035381 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 40.193% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.0750937 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 39.137% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.1586254 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 37.756% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.2243857 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 36.575% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.2960465 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 35.589% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.3701262 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 34.342% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.437608 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 33.333% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.5610368 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 32.306% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.6362786 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 31.176% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.718614 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 30.162% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.793414 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 29.083% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.855715 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 28.009% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.9183009 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 27.023% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066669.9789355 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 26.079% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.0440986 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 25.172% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.1062493 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 24.340% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.1693368 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 23.433% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.2302773 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 22.535% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.2982175 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 21.661% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.3631442 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 20.652% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.4255607 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 19.861% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.5143228 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 18.810% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.581003 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 17.862% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.6467147 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 17.253% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.7085116 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 16.536% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.773408 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 16.030% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.835147 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 15.411% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.8953488 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 14.853% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066670.9734197 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 14.049% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066671.038214 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 13.314% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066671.106731 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 12.458% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066671.1718204 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 11.761% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066671.2333682 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 11.077% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066671.2935047 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 10.300% | Speed: 0.000 | Angular: 0.000 | Distance: 0.000 m
+time=1797066671.3566637 Pos: [0.2925 0.     0.8775] angle 0
+Red area: 9.663% | Speed: 0.034 | Angular: -0.016 | Distance: 0.000 m
+time=1797066671.4273942 Pos: [0.29406851 0.         0.8775006 ] angle -0.0007632389521147382
+Red area: 9.138% | Speed: 0.086 | Angular: -0.042 | Distance: 0.002 m
+time=1797066671.4899929 Pos: [0.29808512 0.         0.87750757] angle -0.0027056711923064145
+Red area: 8.966% | Speed: 0.103 | Angular: -0.048 | Distance: 0.006 m
+time=1797066671.5571282 Pos: [0.30290328 0.         0.87752594] angle -0.0049215604306013065
+Red area: 8.961% | Speed: 0.104 | Angular: -0.049 | Distance: 0.010 m
+time=1797066671.6244683 Pos: [0.30774305 0.         0.87755529] angle -0.007206943508535487
+Red area: 8.836% | Speed: 0.116 | Angular: -0.054 | Distance: 0.015 m
+time=1797066671.6937506 Pos: [0.31316766 0.         0.87760122] angle -0.009726223233003886
+Red area: 8.933% | Speed: 0.107 | Angular: -0.047 | Distance: 0.021 m
+time=1797066671.7651443 Pos: [0.31813722 0.         0.87765498] angle -0.011907490339339775
+Red area: 8.905% | Speed: 0.109 | Angular: -0.047 | Distance: 0.026 m
+time=1797066671.8931663 Pos: [0.32323662 0.         0.8777213 ] angle -0.01410220528746962
+Red area: 8.891% | Speed: 0.111 | Angular: -0.047 | Distance: 0.031 m
+time=1797066671.9603207 Pos: [0.32840086 0.         0.87779978] angle -0.0162900276561096
+Red area: 8.994% | Speed: 0.101 | Angular: -0.041 | Distance: 0.036 m
+time=1797066672.0308464 Pos: [0.33308837 0.         0.87788068] angle -0.01822250806441549
+Red area: 9.110% | Speed: 0.089 | Angular: -0.036 | Distance: 0.041 m
+time=1797066672.0946405 Pos: [0.33723421 0.         0.87795971] angle -0.01990187969514326
+Red area: 9.184% | Speed: 0.082 | Angular: -0.033 | Distance: 0.045 m
+time=1797066672.1661465 Pos: [0.34103336 0.         0.87803822] angle -0.02141806520061728
+Red area: 9.142% | Speed: 0.086 | Angular: -0.034 | Distance: 0.049 m
+time=1797066672.2287252 Pos: [0.34502732 0.         0.87812693] angle -0.0230000633038418
+Red area: 9.073% | Speed: 0.093 | Angular: -0.038 | Distance: 0.053 m
+time=1797066672.3098934 Pos: [0.349346   0.         0.87823014] angle -0.024788507324007523
+Red area: 9.152% | Speed: 0.085 | Angular: -0.033 | Distance: 0.057 m
+time=1797066672.54548 Pos: [0.35329633 0.         0.87833109] angle -0.02630948416338059
+Red area: 9.180% | Speed: 0.082 | Angular: -0.031 | Distance: 0.061 m
+time=1797066672.640407 Pos: [0.35711656 0.         0.87843434] angle -0.027732276354156274
+Red area: 9.342% | Speed: 0.066 | Angular: -0.024 | Distance: 0.065 m
+time=1797066672.7868488 Pos: [0.3601787 0.        0.878521 ] angle -0.02885163126331071
+Red area: 9.189% | Speed: 0.081 | Angular: -0.030 | Distance: 0.068 m
+time=1797066672.8834233 Pos: [0.36395535 0.         0.87863262] angle -0.030240156187606063
+Red area: 9.366% | Speed: 0.063 | Angular: -0.024 | Distance: 0.071 m
+time=1797066672.9467058 Pos: [0.366909  0.        0.8787236] angle -0.0313491849012928
+Red area: 9.245% | Speed: 0.076 | Angular: -0.029 | Distance: 0.074 m
+time=1797066673.0144432 Pos: [0.37042552 0.         0.87883622] angle -0.03267805602870952
+Red area: 9.342% | Speed: 0.066 | Angular: -0.024 | Distance: 0.078 m
+time=1797066673.254369 Pos: [0.3734872  0.         0.87893801] angle -0.03379189687427206
+Red area: 9.417% | Speed: 0.058 | Angular: -0.021 | Distance: 0.081 m
+time=1797066673.4819074 Pos: [0.37620234 0.         0.87903112] angle -0.03476829169058432
+Red area: 9.473% | Speed: 0.053 | Angular: -0.018 | Distance: 0.084 m
+time=1797066673.6392376 Pos: [0.37865758 0.         0.87911756] angle -0.035610715039640924
+Red area: 9.501% | Speed: 0.050 | Angular: -0.017 | Distance: 0.086 m
+time=1797066673.7490368 Pos: [0.38098284 0.         0.87920134] angle -0.036423922430825914
+Red area: 9.510% | Speed: 0.049 | Angular: -0.016 | Distance: 0.089 m
+time=1797066673.8981235 Pos: [0.38326474 0.         0.87928536] angle -0.037184994493735635
+Red area: 9.463% | Speed: 0.054 | Angular: -0.017 | Distance: 0.091 m
+time=1797066674.053388 Pos: [0.38576306 0.         0.87937932] angle -0.037998023802244506
+Red area: 9.538% | Speed: 0.046 | Angular: -0.015 | Distance: 0.093 m
+time=1797066674.1277132 Pos: [0.38791494 0.         0.87946187] angle -0.0386879914821886
+Red area: 9.621% | Speed: 0.038 | Angular: -0.012 | Distance: 0.095 m
+time=1797066674.1955268 Pos: [0.38967709 0.         0.87953059] angle -0.039258834850545724
+Red area: 9.626% | Speed: 0.037 | Angular: -0.013 | Distance: 0.097 m
+time=1797066674.3022337 Pos: [0.39141756 0.         0.87959946] angle -0.039846180113598535
+Red area: 9.668% | Speed: 0.033 | Angular: -0.011 | Distance: 0.099 m
+time=1797066674.4094427 Pos: [0.39296317 0.         0.87966148] angle -0.04036081694972712
+Red area: 9.812% | Speed: 0.019 | Angular: -0.006 | Distance: 0.100 m
+time=1797066674.5428421 Pos: [0.3938377  0.         0.87969692] angle -0.04064859855433262
+Red area: 9.877% | Speed: 0.012 | Angular: -0.004 | Distance: 0.101 m
+time=1797066674.62696 Pos: [0.39440917 0.         0.87972022] angle -0.04083219269429469
+Red area: 9.863% | Speed: 0.014 | Angular: -0.004 | Distance: 0.102 m
+time=1797066674.7364175 Pos: [0.39504557 0.         0.87974628] angle -0.041035121153414185
+Red area: 9.835% | Speed: 0.016 | Angular: -0.005 | Distance: 0.103 m
+time=1797066674.8062565 Pos: [0.39581185 0.         0.87977784] angle -0.04127854327331036
+Red area: 9.928% | Speed: 0.007 | Angular: -0.002 | Distance: 0.103 m
+time=1797066674.9394648 Pos: [0.3961452  0.         0.87979162] angle -0.04137963443916175
+Red area: 9.849% | Speed: 0.015 | Angular: -0.005 | Distance: 0.104 m
+time=1797066675.0082798 Pos: [0.39684652 0.         0.87982073] angle -0.04159147743107549
+Red area: 9.924% | Speed: 0.008 | Angular: -0.002 | Distance: 0.104 m
+time=1797066675.0793755 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.040% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.2441113 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.100% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.3302937 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.240% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.396479 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.421% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.4614036 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.552% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.5243704 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.645% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.5947325 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.807% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.6710389 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.896% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.772356 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.849% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.890207 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.835% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066675.9672215 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.775% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066676.0425477 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.658% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066676.109633 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.486% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066676.2399685 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.459% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066676.3285377 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.426% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066676.4007638 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 10.328% | Speed: 0.000 | Angular: 0.000 | Distance: 0.105 m
+time=1797066676.4747882 Pos: [0.39720151 0.         0.87983553] angle -0.04169796047240523
+Red area: 9.933% | Speed: 0.007 | Angular: -0.002 | Distance: 0.105 m
+time=1797066676.5623279 Pos: [0.39751321 0.         0.87984854] angle -0.04178163073296229
+Red area: 9.728% | Speed: 0.027 | Angular: -0.007 | Distance: 0.105 m
+time=1797066676.6273334 Pos: [0.39877731 0.         0.8799016 ] angle -0.04211374842455325
+Red area: 9.584% | Speed: 0.042 | Angular: -0.011 | Distance: 0.106 m
+time=1797066676.6915948 Pos: [0.40071238 0.         0.87998363] angle -0.04261518894441948
+Red area: 9.449% | Speed: 0.055 | Angular: -0.014 | Distance: 0.108 m
+time=1797066676.754591 Pos: [0.4032751  0.         0.88009375] angle -0.0432765958027603
+Red area: 9.408% | Speed: 0.059 | Angular: -0.015 | Distance: 0.111 m
+time=1797066676.876106 Pos: [0.40603254 0.         0.88021412] angle -0.04397047610208478
+Red area: 9.384% | Speed: 0.062 | Angular: -0.015 | Distance: 0.114 m
+time=1797066676.9411688 Pos: [0.40889811 0.         0.88034121] angle -0.044671796877599736
+Red area: 9.380% | Speed: 0.062 | Angular: -0.015 | Distance: 0.116 m
+time=1797066677.0072527 Pos: [0.41178524 0.         0.88047128] angle -0.04536974448125685
+Red area: 9.287% | Speed: 0.071 | Angular: -0.017 | Distance: 0.119 m
+time=1797066677.1795545 Pos: [0.4151051  0.         0.88062333] angle -0.046168343893506034
+Red area: 9.245% | Speed: 0.076 | Angular: -0.018 | Distance: 0.123 m
+time=1797066677.2571683 Pos: [0.41861961 0.         0.88078719] angle -0.04701485274512495
+Red area: 9.245% | Speed: 0.076 | Angular: -0.018 | Distance: 0.126 m
+time=1797066677.3310432 Pos: [0.42213397 0.         0.880954  ] angle -0.047843418142283115
+Red area: 9.231% | Speed: 0.077 | Angular: -0.018 | Distance: 0.130 m
+time=1797066677.4974241 Pos: [0.42571312 0.         0.88112685] angle -0.04866793963283252
+Red area: 9.142% | Speed: 0.086 | Angular: -0.019 | Distance: 0.133 m
+time=1797066677.5855503 Pos: [0.42970325 0.         0.88132295] angle -0.049542832523252145
+Red area: 9.315% | Speed: 0.069 | Angular: -0.014 | Distance: 0.137 m
+time=1797066677.675889 Pos: [0.43289263 0.         0.88148217] angle -0.050218227320846236
+Red area: 9.245% | Speed: 0.076 | Angular: -0.016 | Distance: 0.140 m
+time=1797066677.8158343 Pos: [0.43640646 0.         0.88166005] angle -0.05094124298588233
+Red area: 9.212% | Speed: 0.079 | Angular: -0.016 | Distance: 0.144 m
+time=1797066678.2954009 Pos: [0.4400716  0.         0.88184828] angle -0.051682211204494025
+Red area: 9.194% | Speed: 0.081 | Angular: -0.016 | Distance: 0.148 m
+time=1797066678.3683627 Pos: [0.44382315 0.         0.88204376] angle -0.05243842174033309
+Red area: 9.240% | Speed: 0.076 | Angular: -0.015 | Distance: 0.151 m
+time=1797066678.4316351 Pos: [0.44735821 0.         0.88223055] angle -0.053140401551737035
+Red area: 9.147% | Speed: 0.085 | Angular: -0.016 | Distance: 0.155 m
+time=1797066678.4973524 Pos: [0.4513258  0.         0.88244308] angle -0.053891947491348034
+Red area: 9.008% | Speed: 0.099 | Angular: -0.018 | Distance: 0.159 m
+time=1797066678.5628076 Pos: [0.4559422 0.        0.8826941] angle -0.054751865838491225
+Red area: 8.915% | Speed: 0.109 | Angular: -0.020 | Distance: 0.164 m
+time=1797066678.6299658 Pos: [0.460991   0.         0.88297315] angle -0.05567720682132043
+Red area: 8.757% | Speed: 0.124 | Angular: -0.022 | Distance: 0.169 m
+time=1797066678.693008 Pos: [0.46677496 0.         0.88329845] angle -0.05668694469402017
+Red area: 8.854% | Speed: 0.115 | Angular: -0.020 | Distance: 0.174 m
+time=1797066678.7556841 Pos: [0.47210439 0.         0.8836034 ] angle -0.05762859389038635
+Red area: 8.766% | Speed: 0.123 | Angular: -0.021 | Distance: 0.180 m
+time=1797066678.8347647 Pos: [0.47784446 0.         0.88393734] angle -0.05859455592159995
+Red area: 8.696% | Speed: 0.130 | Angular: -0.021 | Distance: 0.185 m
+time=1797066678.9640691 Pos: [0.4839086  0.         0.88429609] angle -0.0595859538784067
+Red area: 8.724% | Speed: 0.128 | Angular: -0.021 | Distance: 0.192 m
+time=1797066679.0440798 Pos: [0.48984263 0.         0.88465296] angle -0.060549004192872104
+Red area: 8.770% | Speed: 0.123 | Angular: -0.020 | Distance: 0.198 m
+time=1797066679.1071599 Pos: [0.49556008 0.         0.88500223] angle -0.06147523948870251
+Red area: 8.794% | Speed: 0.121 | Angular: -0.019 | Distance: 0.203 m
+time=1797066679.1778145 Pos: [0.5011691  0.         0.88534993] angle -0.062345182460650204
+Red area: 8.612% | Speed: 0.139 | Angular: -0.021 | Distance: 0.209 m
+time=1797066679.2828646 Pos: [0.50762105 0.         0.88575581] angle -0.06330713048234668
+Red area: 8.552% | Speed: 0.145 | Angular: -0.021 | Distance: 0.215 m
+time=1797066679.345818 Pos: [0.51435367 0.         0.88618592] angle -0.06428872349297862
+Red area: 8.724% | Speed: 0.128 | Angular: -0.018 | Distance: 0.222 m
+time=1797066679.409703 Pos: [0.52028598 0.         0.88657033] angle -0.06512871737837345
+Red area: 8.836% | Speed: 0.116 | Angular: -0.015 | Distance: 0.228 m
+time=1797066679.4732342 Pos: [0.52569916 0.         0.88692532] angle -0.06584153683529667
+Red area: 8.891% | Speed: 0.111 | Angular: -0.014 | Distance: 0.233 m
+time=1797066679.5357864 Pos: [0.53085269 0.         0.88726678] angle -0.06647990993436159
+Red area: 8.891% | Speed: 0.111 | Angular: -0.014 | Distance: 0.239 m
+time=1797066679.606003 Pos: [0.536006   0.         0.88761153] angle -0.0671198324826961
+Red area: 8.891% | Speed: 0.111 | Angular: -0.014 | Distance: 0.244 m
+time=1797066679.6700633 Pos: [0.5411591  0.         0.88795957] angle -0.06775200778468271
+Red area: 8.924% | Speed: 0.108 | Angular: -0.012 | Distance: 0.249 m
+time=1797066679.7941852 Pos: [0.54616068 0.         0.88830039] angle -0.0683250141426242
+Red area: 8.915% | Speed: 0.109 | Angular: -0.013 | Distance: 0.254 m
+time=1797066679.871351 Pos: [0.55120528 0.         0.88864712] angle -0.06892572730524772
+Red area: 8.970% | Speed: 0.103 | Angular: -0.012 | Distance: 0.259 m
+time=1797066679.9393806 Pos: [0.55599033 0.         0.88897879] angle -0.06947972691216596
+Red area: 8.817% | Speed: 0.118 | Angular: -0.013 | Distance: 0.264 m
+time=1797066680.007198 Pos: [0.56148838 0.         0.88936308] angle -0.07008405892274797
+Red area: 8.501% | Speed: 0.150 | Angular: -0.016 | Distance: 0.269 m
+time=1797066680.0732863 Pos: [0.56845571 0.         0.88985473] angle -0.0708132567863798
+Red area: 8.315% | Speed: 0.169 | Angular: -0.017 | Distance: 0.276 m
+time=1797066680.1547723 Pos: [0.57628705 0.         0.89041342] angle -0.0716258597363648
+Red area: 8.384% | Speed: 0.162 | Angular: -0.015 | Distance: 0.284 m
+time=1797066680.2231038 Pos: [0.58379382 0.         0.89095474] angle -0.07234725250927586
+Red area: 8.315% | Speed: 0.169 | Angular: -0.015 | Distance: 0.292 m
+time=1797066680.3272247 Pos: [0.59162432 0.         0.891525  ] angle -0.07304561997208908
+Red area: 8.282% | Speed: 0.172 | Angular: -0.015 | Distance: 0.300 m
+time=1797066680.3935683 Pos: [0.59960567 0.         0.8921118 ] angle -0.07373346820821268
+Red area: 8.003% | Speed: 0.200 | Angular: -0.015 | Distance: 0.308 m
+time=1797066680.4826076 Pos: [0.60888291 0.         0.8928004 ] angle -0.07444512947780436
+Red area: 7.845% | Speed: 0.215 | Angular: -0.015 | Distance: 0.317 m
+time=1797066680.545535 Pos: [0.61889419 0.         0.89355071] angle -0.075166457257038
+Red area: 7.454% | Speed: 0.255 | Angular: -0.016 | Distance: 0.327 m
+time=1797066680.6498897 Pos: [0.63071955 0.         0.8944457 ] angle -0.07591358557639506
+Red area: 7.115% | Speed: 0.289 | Angular: -0.018 | Distance: 0.339 m
+time=1797066680.7162724 Pos: [0.64412109 0.         0.8954708 ] angle -0.07677244582646994
+Red area: 6.664% | Speed: 0.334 | Angular: -0.020 | Distance: 0.352 m
+time=1797066680.781466 Pos: [0.65961692 0.         0.89666992] angle -0.0776863245243502
+Red area: 6.166% | Speed: 0.383 | Angular: -0.017 | Distance: 0.368 m
+time=1797066680.8507905 Pos: [0.67742277 0.         0.89806299] angle -0.07846860402420046
+Red area: 5.673% | Speed: 0.433 | Angular: -0.014 | Distance: 0.386 m
+time=1797066681.015061 Pos: [0.69751695 0.         0.89964942] angle -0.07910354025760366
+Red area: 5.259% | Speed: 0.474 | Angular: -0.009 | Distance: 0.406 m
+time=1797066681.0975707 Pos: [0.71953239 0.         0.90139896] angle -0.07950106758614511
+Red area: 4.585% | Speed: 0.500 | Angular: -0.010 | Distance: 0.428 m
+time=1797066681.1729577 Pos: [0.74275212 0.         0.90325428] angle -0.07996577757915702
+Red area: 3.846% | Speed: 0.500 | Angular: -0.000 | Distance: 0.451 m
+time=1797066681.2480574 Pos: [0.7659714  0.         0.90511516] angle -0.07997975381954835
+Red area: 3.888% | Speed: 0.500 | Angular: -0.005 | Distance: 0.474 m
+time=1797066681.3191288 Pos: [0.78919047 0.         0.90697872] angle -0.08019638554561408
+Red area: 3.832% | Speed: 0.500 | Angular: -0.006 | Distance: 0.498 m
+time=1797066681.3967857 Pos: [0.81240907 0.         0.90884812] angle -0.08048289847363646
+Red area: 3.041% | Speed: 0.500 | Angular: 0.015 | Distance: 0.521 m
+time=1797066681.5301435 Pos: [0.83562807 0.         0.91071256] angle -0.0797701102136784
+Red area: 2.725% | Speed: 0.500 | Angular: 0.001 | Distance: 0.544 m
+time=1797066681.6006005 Pos: [0.85884776 0.         0.91256841] angle -0.07974215773289572
+Red area: 2.307% | Speed: 0.500 | Angular: 0.016 | Distance: 0.568 m
+time=1797066681.6688325 Pos: [0.88206816 0.         0.91441534] angle -0.07900141699215499
+Lines lost
+Red area: 1.921% | Speed: 0.000 | Angular: 0.000 | Distance: 0.591 m
+time=1797066681.7354257 Pos: [0.88206816 0.         0.91441534] angle -0.07900141699215499
+Lines lost
+Red area: 1.521% | Speed: 0.000 | Angular: 0.000 | Distance: 0.591 m
+time=1797066681.8062966 Pos: [0.88206816 0.         0.91441534] angle -0.07900141699215499
+Lines lost
+Red area: 1.223% | Speed: 0.000 | Angular: 0.000 | Distance: 0.591 m
+time=1797066681.8730001 Pos: [0.88206816 0.         0.91441534] angle -0.07900141699215499
+Lines lost
+Red area: 0.977% | Speed: 0.000 | Angular: 0.000 | Distance: 0.591 m
+time=1797066681.961763 Pos: [0.88206816 0.         0.91441534] angle -0.07900141699215499
+Lines lost
+Red area: 0.749% | Speed: 0.000 | Angular: 0.000 | Distance: 0.591 m
+time=1797066682.0448236 Pos: [0.88206816 0.         0.91441534] angle -0.07900141699215499
+Lines lost
+Red area: 0.558% | Speed: 0.000 | Angular: 0.000 | Distance: 0.591 m
+time=1797066682.1164827 Pos: [0.88206816 0.         0.91441534] angle -0.07900141699215499
+Lines lost
+Red area: 0.405% | Speed: 0.000 | Angular: 0.000 | Distance: 0.591 m
+time=1797066682.186919 Pos: [0.88206816 0.         0.91441534] angle -0.07900141699215499
+Red area: 0.284% | Speed: 0.500 | Angular: 0.015 | Distance: 0.591 m
+time=1797066682.2695992 Invalid pose. Collision free: False On drivable area: True
+time=1797066682.2696602 safety_factor: 1.0
+time=1797066682.269867 pos: [0.88136343 0.         0.91436803]
+time=1797066682.270114 l_pos: [0.88723117 0.         0.83959792]
+time=1797066682.2702713 r_pos: [0.87549569 0.         0.98913815]
+time=1797066682.270487 f_pos: [0.97108756 0.         0.92140932]
+time=1797066682.2705228 Stopping the simulator because we are at an invalid pose.
+time=1797066682.2706919 Pos: [0.90528987 0.         0.91624571] angle -0.07831658121297956
+total reward =  -184.57969573989598
+False: Incorrect solution execution: Stopping the simulator because we are at an invalid pose.
