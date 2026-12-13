@@ -1,0 +1,97 @@
+False: Non-zero return code, probably a syntax error occurred\ntime=1797144187.272727 gym-duckietown 2019.0.0
+
+time=1797144187.357645 Registering gym environment id: Duckietown-4way-v0
+time=1797144187.357744 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797144187.3577845 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797144187.357854 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797144187.3578784 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797144187.3579266 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797144187.3579512 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797144187.3580148 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797144187.3580525 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797144187.3581293 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797144187.3581755 Registering gym environment id: Duckietown-small_loop-v0
+time=1797144187.3582027 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797144187.3582454 Registering gym environment id: Duckietown-straight_road-v0
+time=1797144187.3582814 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797144187.3583286 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797144187.3583705 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797144187.358415 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797144187.3584573 Registering gym environment id: Duckietown-udem1-v0
+time=1797144187.3585043 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797144188.9491477 Falling back to non-multisampled frame buffer
+time=1797144188.9511607 Falling back to non-multisampled frame buffer
+time=1797144188.9539456 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1797144188.9602606 loading mesh "duckiebot_green.obj"
+time=1797144188.9604218 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot_green.mtl"
+time=1797144189.1912718 loading texture "floor_1.png"
+time=1797144189.2650208 loading texture "curve_right_1.png"
+time=1797144189.2710578 loading texture "straight_1.png"
+time=1797144189.2765458 loading texture "curve_left_1.png"
+time=1797144189.2839608 loading texture "3way_left_1.png"
+time=1797144189.4582617 loading texture "4way_1.png"
+time=1797144189.61678 using user tile start: (0, 6)
+time=1797144189.6173544 tile: {'coords': (0, 6), 'kind': 'curve_right', 'angle': 3, 'drivable': True, 'curves': array([[[0.585 , 0.    , 3.6855],
+        [0.4095, 0.    , 3.6855],
+        [0.4095, 0.    , 3.627 ],
+        [0.4095, 0.    , 3.51  ]],
+
+       [[0.1755, 0.    , 3.51  ],
+        [0.1755, 0.    , 3.627 ],
+        [0.2925, 0.    , 3.978 ],
+        [0.585 , 0.    , 3.9195]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x7273a3822c70>, 'color': array([1, 1, 1])}
+time=1797144189.6182008 road_tile_size=0.585
+time=1797144189.6184182 Starting at [0.4420723  0.         3.95361369] 5.7828864477731265
+time=1797144189.6185508 Pos: [0.4420723  0.         3.95361369] angle 5.7828864477731265
+time=1797144189.7412217 using DuckietownEnv
+time=1797144189.7418442 Target tile: (6, 1)
+time=1797144189.7418826 4 4 5 4
+time=1797144189.7419086 Placing an aggressive duckie on (5.0, 4.75) with -180 angle
+time=1797144189.7421718 loading mesh "duckiebot.obj"
+time=1797144189.7423258 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797144189.9436514 5 6 5 5
+time=1797144189.943727 Placing an aggressive duckie on (5.75, 6.0) with -90 angle
+time=1797144189.944376 7 2 7 1
+time=1797144189.9444237 Placing an aggressive duckie on (7.75, 2.0) with -90 angle
+time=1797144189.945238 5 3 5 2
+time=1797144189.9452856 Placing an aggressive duckie on (5.75, 3.0) with -90 angle
+time=1797144189.9466834 3 5 3 4
+time=1797144189.94674 Placing an aggressive duckie on (3.75, 5.0) with -90 angle
+time=1797144189.9484758 7 9 7 8
+time=1797144189.9485319 Placing an aggressive duckie on (7.25, 9.0) with 270 angle
+time=1797144189.950554 2 3 3 3
+time=1797144189.950608 Placing an aggressive duckie on (3.0, 3.75) with -180 angle
+time=1797144189.9526696 7 8 7 7
+time=1797144189.9527173 Placing an aggressive duckie on (7.25, 8.0) with 270 angle
+time=1797144189.9546828 7 6 7 5
+time=1797144189.954717 Placing an aggressive duckie on (7.25, 6.0) with 270 angle
+time=1797144189.9568317 5 5 5 4
+time=1797144189.9568653 Placing an aggressive duckie on (5.75, 5.0) with -90 angle
+time=1797144189.959118 3 3 3 4
+time=1797144189.959151 Placing an aggressive duckie on (3.75, 4.0) with 90 angle
+time=1797144189.9616544 4 8 4 7
+time=1797144189.961688 Placing an aggressive duckie on (4.25, 8.0) with 270 angle
+time=1797144189.9643886 7 4 7 3
+time=1797144189.964423 Placing an aggressive duckie on (7.75, 4.0) with -90 angle
+time=1797144189.96734 6 9 7 9
+time=1797144189.9673736 Placing an aggressive duckie on (7.0, 9.75) with -180 angle
+time=1797144189.9706504 7 3 7 2
+time=1797144189.9706836 Placing an aggressive duckie on (7.25, 3.0) with 270 angle
+time=1797144189.9741259 4 9 4 8
+time=1797144189.97416 Placing an aggressive duckie on (4.75, 9.0) with -90 angle
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/random_map_aggressive/checker.py", line 5, in <module>
+    verdict = SolutionEvaluator(
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 52, in evaluate_solution
+    verdict = self.run_solution(generated_task)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 62, in run_solution
+    solution = self.solution_class(generated_task_copy)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/random_map_aggressive/solutions/solution.py", line 9, in __init__
+    self.logger = logger
+NameError: name 'logger' is not defined
+0.585
+0.44207229685853056 3.9536136920123197
