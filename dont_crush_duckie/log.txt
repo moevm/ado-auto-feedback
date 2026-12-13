@@ -1,0 +1,40 @@
+False: Incorrect solution execution: name 'np' is not defined
+time=1797132203.470895 gym-duckietown 2019.0.0
+
+time=1797132203.554188 Registering gym environment id: Duckietown-4way-v0
+time=1797132203.5542786 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797132203.5543098 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797132203.5543447 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797132203.554402 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797132203.5544415 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797132203.5545106 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797132203.5545588 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797132203.5546014 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797132203.554646 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797132203.5546935 Registering gym environment id: Duckietown-small_loop-v0
+time=1797132203.554755 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797132203.5548062 Registering gym environment id: Duckietown-straight_road-v0
+time=1797132203.554857 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797132203.5548973 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797132203.5549364 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797132203.5549743 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797132203.555013 Registering gym environment id: Duckietown-udem1-v0
+time=1797132203.5550485 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797132204.7599092 Falling back to non-multisampled frame buffer
+time=1797132204.7618518 Falling back to non-multisampled frame buffer
+time=1797132204.764632 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road.yaml"
+time=1797132204.7686229 loading mesh "duckiebot.obj"
+time=1797132204.7687664 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797132204.9726605 loading texture "straight_1.png"
+time=1797132204.987187 road_tile_size=0.585
+time=1797132204.9874656 Starting at [0.2925  0.      0.43875] 0
+time=1797132204.987713 Pos: [0.2925  0.      0.43875] angle 0
+time=1797132205.0984428 using DuckietownEnv
+time=1797132205.0992198 loading mesh "duckie.obj"
+time=1797132205.151736 loading texture "duckie.png"
+time=1797132205.608596 Pos: [0.2925  0.      0.43875] angle 0
+0.585
+0.2925 0.43875
+env.road_tile_size = 0.585
+total reward =  -0.2925
+False: Incorrect solution execution: name 'np' is not defined
