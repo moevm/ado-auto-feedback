@@ -1,0 +1,59 @@
+False: Incorrect solution execution: ctypes objects containing pointers cannot be pickled
+time=1797200335.6311054 gym-duckietown 2019.0.0
+
+time=1797200335.7151418 Registering gym environment id: Duckietown-4way-v0
+time=1797200335.715241 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797200335.7152956 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797200335.715325 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797200335.7153566 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797200335.7153947 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797200335.7154417 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797200335.715483 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797200335.7155068 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797200335.715542 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797200335.7155871 Registering gym environment id: Duckietown-small_loop-v0
+time=1797200335.7156231 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797200335.7156575 Registering gym environment id: Duckietown-straight_road-v0
+time=1797200335.715692 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797200335.715728 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797200335.7157629 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797200335.715856 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797200335.7159166 Registering gym environment id: Duckietown-udem1-v0
+time=1797200335.715957 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797200338.150041 Falling back to non-multisampled frame buffer
+time=1797200338.1528647 Falling back to non-multisampled frame buffer
+time=1797200338.156944 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1797200338.1643643 loading mesh "duckiebot.obj"
+time=1797200338.1645002 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797200338.4220848 loading texture "floor_1.png"
+time=1797200338.637326 loading texture "curve_right_1.png"
+time=1797200338.7436264 loading texture "straight_1.png"
+time=1797200338.7824295 loading texture "curve_left_1.png"
+time=1797200338.814468 loading texture "4way_1.png"
+time=1797200338.9960952 loading texture "3way_left_1.png"
+time=1797200339.1814125 using user tile start: (2, 7)
+time=1797200339.1819663 tile: {'coords': (2, 7), 'kind': 'straight', 'angle': 2, 'drivable': True, 'curves': array([[[1.5795 , 0.     , 4.68   ],
+        [1.5795 , 0.     , 4.53375],
+        [1.5795 , 0.     , 4.24125],
+        [1.5795 , 0.     , 4.095  ]],
+
+       [[1.3455 , 0.     , 4.095  ],
+        [1.3455 , 0.     , 4.24125],
+        [1.3455 , 0.     , 4.53375],
+        [1.3455 , 0.     , 4.68   ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x70b23a144af0>, 'color': array([1, 1, 1])}
+time=1797200339.183216 road_tile_size=0.585
+time=1797200339.1833608 Starting at [1.48222516 0.         4.36648262] 1.1053345836716877
+time=1797200339.1835494 Pos: [1.48222516 0.         4.36648262] angle 1.1053345836716877
+time=1797200339.3033924 using DuckietownEnv
+time=1797200339.3040981 Target tile: (6, 4)
+time=1797200339.798775 Pos: [1.48473438 0.         4.36148688] angle 1.1053345836716877
+time=1797200339.9966085 Pos: [1.48724359 0.         4.35649113] angle 1.1053345836716877
+time=1797200340.076149 Pos: [1.48724359 0.         4.35649113] angle 1.1286283176572456
+time=1797200340.1276424 Pos: [1.48724359 0.         4.35649113] angle 1.1519220516428035
+time=1797200340.183624 Pos: [1.48724359 0.         4.35649113] angle 1.1752157856283614
+0.585
+1.4822251630516676 4.366482624362911
+0.585
+1.4822251630516676 4.366482624362911
+total reward =  -4.338167803452471
+False: Incorrect solution execution: ctypes objects containing pointers cannot be pickled
