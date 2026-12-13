@@ -1,0 +1,84 @@
+False: Accepted
+time=1797153922.31569 gym-duckietown 2019.0.0
+
+time=1797153922.3993173 Registering gym environment id: Duckietown-4way-v0
+time=1797153922.3994136 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797153922.399461 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797153922.399502 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797153922.3995516 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797153922.3995917 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797153922.3996396 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797153922.3996809 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797153922.3997161 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797153922.3997507 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797153922.399818 Registering gym environment id: Duckietown-small_loop-v0
+time=1797153922.399877 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797153922.3999162 Registering gym environment id: Duckietown-straight_road-v0
+time=1797153922.3999572 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797153922.3999937 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797153922.4000285 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797153922.4000626 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797153922.4000978 Registering gym environment id: Duckietown-udem1-v0
+time=1797153922.4001334 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797153923.6549895 Falling back to non-multisampled frame buffer
+time=1797153923.6572967 Falling back to non-multisampled frame buffer
+time=1797153923.6602464 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1797153923.6666572 loading mesh "duckiebot.obj"
+time=1797153923.6668777 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797153923.8663583 loading texture "floor_1.png"
+time=1797153923.9340725 loading texture "curve_right_1.png"
+time=1797153923.9403563 loading texture "straight_1.png"
+time=1797153923.9463587 loading texture "curve_left_1.png"
+time=1797153923.9534504 loading texture "4way_1.png"
+time=1797153924.1220708 using user tile start: (4, 4)
+time=1797153924.1226573 tile: {'coords': (4, 4), 'kind': 'curve_left', 'angle': 2, 'drivable': True, 'curves': array([[[2.7495, 0.    , 2.925 ],
+        [2.7495, 0.    , 2.6325],
+        [2.6325, 0.    , 2.5155],
+        [2.34  , 0.    , 2.5155]],
+
+       [[2.34  , 0.    , 2.7495],
+        [2.457 , 0.    , 2.7495],
+        [2.5155, 0.    , 2.808 ],
+        [2.5155, 0.    , 2.925 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x719d76cf7f10>, 'color': array([1, 1, 1])}
+time=1797153924.1235104 road_tile_size=0.585
+time=1797153924.1237152 Starting at [2.6153542  0.         2.63484798] 1.6743040903909494
+time=1797153924.1238859 Pos: [2.6153542  0.         2.63484798] angle 1.6743040903909494
+time=1797153924.2430265 using DuckietownEnv
+time=1797153924.2437117 Target tile: (1, 1)
+time=1797153924.3866556 Pos: [2.6153542  0.         2.63484798] angle 1.6743040903909494
+time=1797153924.5776076 Pos: [2.6153542  0.         2.63484798] angle 1.7208915583620652
+time=1797153924.6258526 Pos: [2.6153542  0.         2.63484798] angle 1.767479026333181
+time=1797153924.6615806 Pos: [2.6153542  0.         2.63484798] angle 1.8140664943042968
+time=1797153924.6982906 Pos: [2.6153542  0.         2.63484798] angle 1.8606539622754126
+time=1797153924.732585 Pos: [2.6153542  0.         2.63484798] angle 1.9063062600937801
+time=1797153924.7671435 Pos: [2.6153542  0.         2.63484798] angle 1.9477049079873057
+time=1797153924.8013947 Pos: [2.6153542  0.         2.63484798] angle 1.985246239515257
+time=1797153924.8355627 Pos: [2.6153542  0.         2.63484798] angle 2.0192896598829053
+time=1797153924.8696384 Pos: [2.6153542  0.         2.63484798] angle 2.0501610867385436
+time=1797153924.9034278 Pos: [2.6153542  0.         2.63484798] angle 2.0781560703744626
+time=1797153924.9383261 Pos: [2.6153542  0.         2.63484798] angle 2.103542623203401
+time=1797153924.9721255 Pos: [2.6153542  0.         2.63484798] angle 2.1265637855987087
+time=1797153925.008722 Pos: [2.6153542  0.         2.63484798] angle 2.147439952662518
+time=1797153925.0435922 Pos: [2.6153542  0.         2.63484798] angle 2.166370984197438
+time=1797153925.0775256 Pos: [2.6153542  0.         2.63484798] angle 2.183538118081771
+time=1797153925.1170225 Pos: [2.6153542  0.         2.63484798] angle 2.1991057053661196
+time=1797153925.1516302 Pos: [2.6153542  0.         2.63484798] angle 2.213222783702474
+time=1797153925.1946828 Pos: [2.6153542  0.         2.63484798] angle 2.226024504169147
+time=1797153925.2404156 Pos: [2.6153542  0.         2.63484798] angle 2.2376334251513876
+time=1797153925.2746491 Pos: [2.6153542  0.         2.63484798] angle 2.2481606856647494
+time=1797153925.3087466 Pos: [2.6153542  0.         2.63484798] angle 2.2577070693541317
+time=1797153925.343882 Pos: [2.6153542  0.         2.63484798] angle 2.2663639693547757
+time=1797153925.377713 Pos: [2.6153542  0.         2.63484798] angle 2.2742142632524014
+time=1797153925.4113455 Pos: [2.6153542  0.         2.63484798] angle 2.281333106518988
+time=1797153925.4468749 Pos: [2.6153542  0.         2.63484798] angle 2.2877886520202275
+time=1797153925.4876456 Pos: [2.6153542  0.         2.63484798] angle 2.293642702482917
+time=1797153925.5212944 Pos: [2.6153542  0.         2.63484798] angle 2.2989513021687427
+time=1797153925.5566738 Pos: [2.6153542  0.         2.63484798] angle 2.303765273418899
+time=1797153925.5910547 Pos: [2.6153542  0.         2.63484798] angle 2.303765273418899
+0.585
+2.6153541954418094 2.6348479844973967
+Target:  [0.8775, 0, 0.8775]
+Start:  [2.6153542  0.         2.63484798]
+Target angle:  2.3506172486110435
+Робот повернулся на цель. Угол: 2.303765273418899
+False: Accepted
