@@ -1,0 +1,52 @@
+False: Incorrect solution execution: 'RandomMapTaskSolution' object has no attribute '_point_xz'
+time=1797149531.5878372 gym-duckietown 2019.0.0
+
+time=1797149531.6753736 Registering gym environment id: Duckietown-4way-v0
+time=1797149531.6754677 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797149531.6754992 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797149531.6755486 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797149531.6755998 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797149531.6756444 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797149531.6756895 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797149531.6757283 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797149531.6757748 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797149531.6758354 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797149531.6758761 Registering gym environment id: Duckietown-small_loop-v0
+time=1797149531.6759164 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797149531.6759605 Registering gym environment id: Duckietown-straight_road-v0
+time=1797149531.6760063 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797149531.6760511 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797149531.676114 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797149531.6761587 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797149531.6762094 Registering gym environment id: Duckietown-udem1-v0
+time=1797149531.6762543 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797149532.9113019 Falling back to non-multisampled frame buffer
+time=1797149532.9132788 Falling back to non-multisampled frame buffer
+time=1797149532.9166481 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1797149532.922813 loading mesh "duckiebot.obj"
+time=1797149532.9229593 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797149533.1293828 loading texture "floor_1.png"
+time=1797149533.197457 loading texture "curve_right_1.png"
+time=1797149533.2035716 loading texture "straight_1.png"
+time=1797149533.209219 loading texture "curve_left_1.png"
+time=1797149533.2156956 loading texture "4way_1.png"
+time=1797149533.3713017 loading texture "3way_left_1.png"
+time=1797149533.524671 using user tile start: (3, 8)
+time=1797149533.525235 tile: {'coords': (3, 8), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[1.755  , 0.     , 5.0895 ],
+        [1.90125, 0.     , 5.0895 ],
+        [2.19375, 0.     , 5.0895 ],
+        [2.34   , 0.     , 5.0895 ]],
+
+       [[2.34   , 0.     , 4.8555 ],
+        [2.19375, 0.     , 4.8555 ],
+        [1.90125, 0.     , 4.8555 ],
+        [1.755  , 0.     , 4.8555 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x7e8ca023b130>, 'color': array([1, 1, 1])}
+time=1797149533.5261004 road_tile_size=0.585
+time=1797149533.526281 Starting at [2.05978622 0.         4.99121257] 5.622975387414856
+time=1797149533.5264254 Pos: [2.05978622 0.         4.99121257] angle 5.622975387414856
+time=1797149533.6525548 using DuckietownEnv
+time=1797149533.6532886 Target tile: (6, 4)
+0.585
+2.059786222641485 4.991212571292729
+total reward =  0
+False: Incorrect solution execution: 'RandomMapTaskSolution' object has no attribute '_point_xz'
