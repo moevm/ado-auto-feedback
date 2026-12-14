@@ -1,0 +1,66 @@
+False: CorrectTrafficlightPassingChecker has failed
+time=1797243135.6752985 gym-duckietown 2019.0.0
+
+time=1797243142.2325106 Registering gym environment id: Duckietown-4way-v0
+time=1797243142.2326627 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797243142.2327313 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797243142.232829 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797243142.232921 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797243142.2330153 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797243142.2330863 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797243142.233166 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797243142.233245 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797243142.2333274 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797243142.2334077 Registering gym environment id: Duckietown-small_loop-v0
+time=1797243142.2334852 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797243142.2335613 Registering gym environment id: Duckietown-straight_road-v0
+time=1797243142.2336395 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797243142.2337177 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797243142.2338102 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797243142.2338972 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797243142.2339694 Registering gym environment id: Duckietown-udem1-v0
+time=1797243142.2340527 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797243147.3489738 Falling back to non-multisampled frame buffer
+time=1797243147.357878 Falling back to non-multisampled frame buffer
+time=1797243147.3707774 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_trafficlight.yaml"
+time=1797243147.4012759 loading mesh "duckiebot.obj"
+time=1797243147.4016294 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797243147.6158059 loading mesh "trafficlight.obj"
+time=1797243147.6159735 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/trafficlight.mtl"
+time=1797243147.6820884 loading texture "trafficlight_card.jpg"
+time=1797243148.857429 loading texture "trafficlight_cover.jpg"
+time=1797243149.9153345 loading texture "trafficlight_card0.jpg"
+time=1797243151.0532234 loading texture "trafficlight_card1.jpg"
+time=1797243152.0904894 loading texture "trafficlight_card0.jpg"
+time=1797243153.122723 loading texture "trafficlight_card1.jpg"
+time=1797243154.1521494 loading texture "trafficlight_card0.jpg"
+time=1797243155.200712 loading texture "trafficlight_card1.jpg"
+time=1797243156.2236903 loading texture "trafficlight_card0.jpg"
+time=1797243157.2650704 loading texture "trafficlight_card1.jpg"
+time=1797243158.307717 loading texture "trafficlight_card0.jpg"
+time=1797243159.335229 loading texture "trafficlight_card1.jpg"
+time=1797243160.4097576 loading texture "trafficlight_card0.jpg"
+time=1797243161.444563 loading texture "trafficlight_card1.jpg"
+time=1797243162.4886823 loading texture "straight_1.png"
+time=1797243162.5168796 road_tile_size=0.585
+time=1797243162.51713 Starting at [0.2925 0.     0.2925] 0
+time=1797243162.517293 Pos: [0.2925 0.     0.2925] angle 0
+time=1797243162.675724 using DuckietownEnv
+time=1797243162.913815 Pos: [0.2925 0.     0.2925] angle 0
+time=1797243163.0757608 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 1.5795
+time=1797243163.0759375 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 3.3345
+time=1797243163.076117 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 5.089499999999999
+time=1797243163.0762532 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 6.8445
+time=1797243163.0764143 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 8.599499999999999
+time=1797243163.076575 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 10.354499999999998
+time=1797243163.0767312 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 1.5795
+time=1797243163.076895 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 3.3345
+time=1797243163.077059 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 5.089499999999999
+time=1797243163.0772104 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 6.8445
+time=1797243163.077358 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 8.599499999999999
+time=1797243163.077505 CHECKER pos [0.2925 0.     0.2925] pattern 0 dist 10.354499999999998
+time=1797243163.077541 Min distance: 1.5795
+0.585
+0.2925 0.2925
+trip_data[-1].position.coordinates[0] = 0.2925
+False: CorrectTrafficlightPassingChecker has failed
