@@ -1,0 +1,85 @@
+False: Accepted
+time=1797270507.528527 gym-duckietown 2019.0.0
+
+time=1797270507.616699 Registering gym environment id: Duckietown-4way-v0
+time=1797270507.6167982 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797270507.616884 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797270507.6169274 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797270507.6169753 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797270507.617017 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797270507.6170545 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797270507.6171007 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797270507.617144 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797270507.6171734 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797270507.6172206 Registering gym environment id: Duckietown-small_loop-v0
+time=1797270507.617265 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797270507.6173124 Registering gym environment id: Duckietown-straight_road-v0
+time=1797270507.617353 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797270507.617399 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797270507.6174421 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797270507.617486 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797270507.6175258 Registering gym environment id: Duckietown-udem1-v0
+time=1797270507.617569 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797270509.2841563 Falling back to non-multisampled frame buffer
+time=1797270509.2861373 Falling back to non-multisampled frame buffer
+time=1797270509.289438 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/random_map.yaml"
+time=1797270509.295541 loading mesh "duckiebot_green.obj"
+time=1797270509.295675 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot_green.mtl"
+time=1797270509.5865345 loading texture "floor_1.png"
+time=1797270509.6601424 loading texture "curve_right_1.png"
+time=1797270509.666189 loading texture "straight_1.png"
+time=1797270509.6716912 loading texture "curve_left_1.png"
+time=1797270509.6790397 loading texture "3way_left_1.png"
+time=1797270509.836239 loading texture "4way_1.png"
+time=1797270510.0356605 using user tile start: (7, 7)
+time=1797270510.0362678 tile: {'coords': (7, 7), 'kind': 'curve_left', 'angle': 1, 'drivable': True, 'curves': array([[[4.095 , 0.    , 4.5045],
+        [4.3875, 0.    , 4.5045],
+        [4.5045, 0.    , 4.3875],
+        [4.5045, 0.    , 4.095 ]],
+
+       [[4.2705, 0.    , 4.095 ],
+        [4.2705, 0.    , 4.212 ],
+        [4.212 , 0.    , 4.2705],
+        [4.095 , 0.    , 4.2705]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x703f92c541c0>, 'color': array([1, 1, 1])}
+time=1797270510.0373757 road_tile_size=0.585
+time=1797270510.0375507 Starting at [4.46661897 0.         4.51615181] 3.420429043763548
+time=1797270510.0377324 Pos: [4.46661897 0.         4.51615181] angle 3.420429043763548
+time=1797270510.1579845 using DuckietownEnv
+time=1797270510.1587174 Target tile: (2, 1)
+time=1797270510.1587784 3 4 3 3
+time=1797270510.1588101 Placing an aggressive duckie on (3.25, 4.0) with 270 angle
+time=1797270510.159087 loading mesh "duckiebot.obj"
+time=1797270510.1592216 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797270510.3558857 0 8 0 7
+time=1797270510.3559608 Placing an aggressive duckie on (0.75, 8.0) with -90 angle
+time=1797270510.3566673 1 5 1 4
+time=1797270510.3567169 Placing an aggressive duckie on (1.25, 5.0) with 270 angle
+time=1797270510.357533 1 2 1 1
+time=1797270510.3575678 Placing an aggressive duckie on (1.25, 2.0) with 270 angle
+time=1797270510.3590462 3 8 4 8
+time=1797270510.3591056 Placing an aggressive duckie on (4.0, 8.25) with 180 angle
+time=1797270510.3610177 4 7 4 6
+time=1797270510.3610756 Placing an aggressive duckie on (4.25, 7.0) with 270 angle
+time=1797270510.362897 1 3 1 2
+time=1797270510.3629315 Placing an aggressive duckie on (1.25, 3.0) with 270 angle
+time=1797270510.3647456 1 9 0 9
+time=1797270510.3647804 Placing an aggressive duckie on (1.0, 9.25) with 0 angle
+time=1797270510.366873 2 8 3 8
+time=1797270510.3669078 Placing an aggressive duckie on (3.0, 8.25) with 180 angle
+time=1797270510.3692365 0 7 0 6
+time=1797270510.3692715 Placing an aggressive duckie on (0.25, 7.0) with 270 angle
+time=1797270510.3718925 5 4 4 4
+time=1797270510.3719268 Placing an aggressive duckie on (5.0, 4.25) with 0 angle
+time=1797270510.374476 3 1 2 1
+time=1797270510.37451 Placing an aggressive duckie on (3.0, 1.75) with 0 angle
+time=1797270510.3773549 5 5 5 4
+time=1797270510.3773897 Placing an aggressive duckie on (5.75, 5.0) with -90 angle
+time=1797270510.3805146 5 6 4 6
+time=1797270510.3805492 Placing an aggressive duckie on (5.0, 6.25) with 0 angle
+time=1797270510.3839967 0 5 1 5
+time=1797270510.384031 Placing an aggressive duckie on (1.0, 5.75) with -180 angle
+time=1797270510.3876946 3 6 3 5
+time=1797270510.3877294 Placing an aggressive duckie on (3.75, 6.0) with -90 angle
+0.585
+4.466618969828091 4.516151808979213
+False: Accepted
