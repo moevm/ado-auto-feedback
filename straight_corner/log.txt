@@ -1,0 +1,40 @@
+False: Non-zero return code, probably a syntax error occurred\ntime=1797259707.5099838 gym-duckietown 2019.0.0
+
+time=1797259707.9419098 Registering gym environment id: Duckietown-4way-v0
+time=1797259707.9420004 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797259707.9420304 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797259707.942055 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797259707.9420922 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797259707.9421277 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797259707.9421718 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797259707.942218 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797259707.9422877 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797259707.9423287 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797259707.9424012 Registering gym environment id: Duckietown-small_loop-v0
+time=1797259707.9424472 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797259707.9424803 Registering gym environment id: Duckietown-straight_road-v0
+time=1797259707.9425247 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797259707.942567 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797259707.9426112 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797259707.942653 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797259707.9426951 Registering gym environment id: Duckietown-udem1-v0
+time=1797259707.942736 Registering gym environment id: Duckietown-zigzag_dists-v0
+Traceback (most recent call last):
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 44, in __get_solution_class
+    return getattr(solution_file_as_module, solution_class_name)
+AttributeError: module 'gym_duckietown.tasks.straight_corner.solutions.solution' has no attribute 'StraightCornerTaskSolution'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/straight_corner/checker.py", line 5, in <module>
+    verdict = SolutionEvaluator(
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 36, in __init__
+    self.solution_class = self.__get_solution_class(solution_file_as_module, solution_class_name)
+  File "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/tasks/solution_evaluator.py", line 46, in __get_solution_class
+    return getattr(solution_file_as_module, self.DEFAULT_SOLUTION_CLASS)
+AttributeError: module 'gym_duckietown.tasks.straight_corner.solutions.solution' has no attribute 'Solution'
