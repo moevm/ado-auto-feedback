@@ -1,0 +1,83 @@
+True: Accepted
+time=1797256405.3558547 gym-duckietown 2019.0.0
+
+time=1797256405.442612 Registering gym environment id: Duckietown-4way-v0
+time=1797256405.4426885 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797256405.442719 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797256405.4428842 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797256405.4429615 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797256405.4430113 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797256405.4430573 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797256405.4431376 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797256405.4431822 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797256405.443225 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797256405.4432707 Registering gym environment id: Duckietown-small_loop-v0
+time=1797256405.4433153 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797256405.4433587 Registering gym environment id: Duckietown-straight_road-v0
+time=1797256405.443404 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797256405.4434505 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797256405.443496 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797256405.4435413 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797256405.443583 Registering gym environment id: Duckietown-udem1-v0
+time=1797256405.4436262 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797256406.6866996 Falling back to non-multisampled frame buffer
+time=1797256406.688899 Falling back to non-multisampled frame buffer
+time=1797256406.691781 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/straight_road_no_start_tile.yaml"
+time=1797256406.6965394 loading mesh "duckiebot.obj"
+time=1797256406.6966667 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797256406.9072168 loading texture "straight_1.png"
+time=1797256406.9227796 using user tile start: [4, 0]
+time=1797256406.9233036 tile: {'coords': (4, 0), 'kind': 'straight', 'angle': 1, 'drivable': True, 'curves': array([[[2.34   , 0.     , 0.4095 ],
+        [2.48625, 0.     , 0.4095 ],
+        [2.77875, 0.     , 0.4095 ],
+        [2.925  , 0.     , 0.4095 ]],
+
+       [[2.925  , 0.     , 0.1755 ],
+        [2.77875, 0.     , 0.1755 ],
+        [2.48625, 0.     , 0.1755 ],
+        [2.34   , 0.     , 0.1755 ]]]), 'texture': <gym_duckietown.graphics.Texture object at 0x720b87a9e370>, 'color': array([1, 1, 1])}
+time=1797256406.9246109 road_tile_size=0.585
+time=1797256406.924854 Starting at [2.83236354 0.         0.28332707] 5.24291965197939
+time=1797256406.9250565 Pos: [2.83236354 0.         0.28332707] angle 5.24291965197939
+time=1797256407.0356925 using DuckietownEnv
+time=1797256407.18224 Pos: [2.83236354 0.         0.28332707] angle 5.24291965197939
+time=1797256407.3734765 Pos: [2.83236354 0.         0.28332707] angle 5.289507119950506
+time=1797256407.4254677 Pos: [2.83236354 0.         0.28332707] angle 5.336094587921622
+time=1797256407.4672918 Pos: [2.83236354 0.         0.28332707] angle 5.3826820558927375
+time=1797256407.506831 Pos: [2.83236354 0.         0.28332707] angle 5.429269523863853
+time=1797256407.5447562 Pos: [2.83236354 0.         0.28332707] angle 5.475856991834969
+time=1797256407.5841556 Pos: [2.83236354 0.         0.28332707] angle 5.522444459806085
+time=1797256407.626996 Pos: [2.83236354 0.         0.28332707] angle 5.569031927777201
+time=1797256407.667592 Pos: [2.83236354 0.         0.28332707] angle 5.6156193957483165
+time=1797256407.706381 Pos: [2.83236354 0.         0.28332707] angle 5.662206863719432
+time=1797256407.7463043 Pos: [2.83236354 0.         0.28332707] angle 5.708794331690548
+time=1797256407.7868397 Pos: [2.83236354 0.         0.28332707] angle 5.755381799661664
+time=1797256407.8235142 Pos: [2.83236354 0.         0.28332707] angle 5.80196926763278
+time=1797256407.8628585 Pos: [2.83236354 0.         0.28332707] angle 5.8480885720389
+time=1797256407.9013274 Pos: [2.83236354 0.         0.28332707] angle 5.889910713211281
+time=1797256407.9378273 Pos: [2.83236354 0.         0.28332707] angle 5.927836079058958
+time=1797256407.9748106 Pos: [2.83236354 0.         0.28332707] angle 5.962227751373192
+time=1797256408.0128636 Pos: [2.83236354 0.         0.28332707] angle 5.993414981822601
+time=1797256408.0503821 Pos: [2.83236354 0.         0.28332707] angle 6.02169634407267
+time=1797256408.0877125 Pos: [2.83236354 0.         0.28332707] angle 6.04734259220673
+time=1797256408.1249697 Pos: [2.83236354 0.         0.28332707] angle 6.070599252813741
+time=1797256408.1617765 Pos: [2.83236354 0.         0.28332707] angle 6.091688975558464
+time=1797256408.1984196 Pos: [2.83236354 0.         0.28332707] angle 6.110813664737407
+time=1797256408.2400002 Pos: [2.84155635 0.         0.28484552] angle 6.128156412227187
+time=1797256408.2857223 Pos: [2.85077289 0.         0.28621276] angle 6.143671027554615
+time=1797256408.326477 Pos: [2.86000855 0.         0.2874444 ] angle 6.15754898175606
+time=1797256408.3657377 Pos: [2.86925961 0.         0.28855454] angle 6.169961720900224
+time=1797256408.4042513 Pos: [2.8785231  0.         0.28955584] angle 6.181062748421813
+time=1797256408.4420345 Pos: [2.88779661 0.         0.29045969] angle 6.190989494232036
+time=1797256408.4797378 Pos: [2.89707822 0.         0.29127633] angle 6.199864991502832
+time=1797256408.5208306 Pos: [2.90636637 0.         0.29201492] angle 6.207799380242224
+time=1797256408.5585234 Pos: [2.91565981 0.         0.29268371] angle 6.2148912550699125
+time=1797256408.6003964 Pos: [2.92495753 0.         0.29329009] angle 6.221228872989956
+time=1797256408.6411564 Pos: [2.93425873 0.         0.29384066] angle 6.226891235454235
+time=1797256408.6832514 Pos: [2.94356275 0.         0.29434138] angle 6.231949057621664
+time=1797256408.732428 Pos: [2.95286907 0.         0.29479755] angle 6.236465636444005
+0.585
+2.832363539059102 0.2833270700054089
+0.585
+2.832363539059102 0.2833270700054089
+True: Accepted
