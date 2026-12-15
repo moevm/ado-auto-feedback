@@ -1,0 +1,51 @@
+False: Incorrect solution execution: ctypes objects containing pointers cannot be pickled
+time=1797323837.8072782 gym-duckietown 2019.0.0
+
+time=1797323837.8912592 Registering gym environment id: Duckietown-4way-v0
+time=1797323837.8913667 Registering gym environment id: Duckietown-ado_map_1-v0
+time=1797323837.8913987 Registering gym environment id: Duckietown-ado_map_2-v0
+time=1797323837.8914316 Registering gym environment id: Duckietown-ado_map_3-v0
+time=1797323837.8914986 Registering gym environment id: Duckietown-loop_dyn_duckiebots-v0
+time=1797323837.891549 Registering gym environment id: Duckietown-loop_empty-v0
+time=1797323837.891594 Registering gym environment id: Duckietown-loop_obstacles-v0
+time=1797323837.8916407 Registering gym environment id: Duckietown-loop_one_duckie-v0
+time=1797323837.891687 Registering gym environment id: Duckietown-loop_only_duckies-v0
+time=1797323837.8917332 Registering gym environment id: Duckietown-loop_pedestrians-v0
+time=1797323837.89178 Registering gym environment id: Duckietown-small_loop-v0
+time=1797323837.8918273 Registering gym environment id: Duckietown-small_loop_cw-v0
+time=1797323837.8918724 Registering gym environment id: Duckietown-straight_road-v0
+time=1797323837.8919165 Registering gym environment id: Duckietown-straight_road_10_tiles_no_start_tile-v0
+time=1797323837.891967 Registering gym environment id: Duckietown-straight_road_no_start_tile-v0
+time=1797323837.8920097 Registering gym environment id: Duckietown-straight_road_trafficlight-v0
+time=1797323837.8920507 Registering gym environment id: Duckietown-straight_road_with_side_floor-v0
+time=1797323837.8920865 Registering gym environment id: Duckietown-udem1-v0
+time=1797323837.892121 Registering gym environment id: Duckietown-zigzag_dists-v0
+time=1797323839.4911833 Falling back to non-multisampled frame buffer
+time=1797323839.4931378 Falling back to non-multisampled frame buffer
+time=1797323839.4965255 loading map file "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/maps/udem1.yaml"
+time=1797323839.5026805 loading mesh "duckiebot.obj"
+time=1797323839.502866 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/duckiebot.mtl"
+time=1797323839.7027662 loading mesh "sign_right_T_intersect.obj"
+time=1797323839.7029698 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_right_T_intersect.mtl"
+time=1797323839.7057266 loading texture "sign_right_T_intersect.png"
+time=1797323839.9806585 loading texture "wood_osb.jpg"
+time=1797323840.033719 loading mesh "sign_left_T_intersect.obj"
+time=1797323840.033923 loading materials from "/home/appuser/aido-auto/gym-duckietown/gym_duckietown/meshes/sign_left_T_intersect.mtl"
+time=1797323840.0366468 loading texture "sign_left_T_intersect.png"
+time=1797323840.3033462 loading texture "wood_osb.jpg"
+time=1797323840.3589258 loading texture "floor_1.png"
+time=1797323840.4219038 loading texture "curve_left_1.png"
+time=1797323840.4280527 loading texture "straight_1.png"
+time=1797323840.4335854 loading texture "3way_left_1.png"
+time=1797323840.586355 loading texture "asphalt_1.png"
+time=1797323840.7445111 loading texture "grass_1.png"
+time=1797323840.9967341 loading texture "curve_right_1.png"
+time=1797323841.0059602 road_tile_size=0.585
+time=1797323841.0062234 Starting at [1.4274 0.     1.9188] 3.141592653589793
+time=1797323841.0063834 Pos: [1.4274 0.     1.9188] angle 3.141592653589793
+time=1797323841.1790252 using DuckietownEnv
+0.585
+1.4273999999999998 1.9187999999999998
+env.road_tile_size = 0.585
+total reward =  0
+False: Incorrect solution execution: ctypes objects containing pointers cannot be pickled
